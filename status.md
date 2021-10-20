@@ -3,6 +3,9 @@
 - Where do you need help?
 - What do you plan on doing next week?
 
+### Oct 20
+- 
+
 
 ### Oct 13
 
