@@ -4,8 +4,13 @@
 - What do you plan on doing next week?
 
 ### Oct 20
-- 
-
+- Options for tonight
+- [x] Move mds to wiki
+- Look at status on backend - if not written, write tests
+- Review pull requests
+- Work on something on front-end
+- Review issues
+- What each of is working on and completed last week
 
 ### Oct 13
 
