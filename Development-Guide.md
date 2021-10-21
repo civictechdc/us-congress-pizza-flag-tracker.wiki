@@ -2,11 +2,11 @@
 
 ## Conda Environment
 
+Read this section if you are using Conda.
+
 If you have not created the conda environment for this project:
 
-```
-    conda create --name myenviii
-```    
+    conda create --name myenv 
 
 If the conda environment has been created:
 
@@ -17,7 +17,9 @@ Skip next section, go to section on pip install
 
 ## Python Environment without Conda
     
- If you have not created a Python environment for this project:
+Read this section if you are not using Conda.
+
+If you have not created a Python environment for this project:
 
    python3 -m venv myenv
     
@@ -65,23 +67,18 @@ After the database has been created:
 ./run.sh
 ```
 
-## Security Configuration
-All routes require log in except for create user, as this might get in the way of development.
-Adding an order requires, create_update_delete_orders option must be set to Y.
-To enable access to the routes, you can either: create an ADMIN account either with Add User option, 
-log in to ADMIN without creating an account and specify any password (works only once) or (3) populating
-with a script.  ADMIN options should have either ALL or Y specified.  At the time of this 
-readme.md, only add user enforces the security authorization rules.
+## Log In
 
-## Deploying to Heroku
+Accounts are auto populated with default passwords.  Accounts for federal offices include their accounts include FED-HOSS, FED-ADMIN, FED-AOC, FED-MAIL, FED-HOSS-ADMIN, FED-AOC-ADMIN, and FED-MAIL-ADMIN.  Accounts for state offices are in the form NY-02 and NY-02-ADMIN.  The password is the username plus -1010 (e.g., NY-02-1010).  See security for what these accounts are authorized to do.
 
-```heroku create
-heroku git:remote -a codefordc-flag
-heroku config:set FLASK_APP=app.py FLASK_ENV=development
-heroku run flask db init
-heroku run flask db migrate
-heroku run flask db upgrade
-```
+# Security
+When fully implemented:
+- Only FED accounts can add orders and view and update all orders regardless of the associated home office
+- State office accounts can view and update orders associated with their home office
+- Only accounts ending in ADMIN can change passwords for users associated with their home office, e.g. NY-02-ADMIN can change passwords for NY-02 and NY-02-ADMIN
+- Accounts not ending in ADMIN cannot change passwords
+- FED-ADMIN is unrestricted from doing any task.  As of when this is written, the only task that is restricted to just FED-ADMIN is maintaining users.
+
 # Running tests
 
     pytest -s --verbose
@@ -113,72 +110,6 @@ heroku run flask db upgrade
 - https://mobti.me/flagpizza
 - https://anydesk.com
 
-# Security
-
-## Resources used
-
-To implement security, two tutorials were used: https://www.bacancytechnology.com/blog/flask-jwt-authentication and 
-https://www.bezkoder.com/react-hooks-jwt-auth/.  Since the two tutorials were written separately, the flask app was tested 
-with postman and then the react tutorial was modified to match up with what the flask was expecting.  This took some work
-to do.
-
-## User Security Options
-Security is based on fields in users table:
-- office_code - home office code.  Each office will have two accounts, one that can change passwords and one that can't.
-For example, MA-01 and MA-01-ADMIN.  There will also be an account just called ADMIN with a home office of FED-ADMIN.
-- can_crate_update_delete_orders: Y or N.  If Y, the user can create
-orders and update and delete any orders.  This priv would be 
-given to FED-ADMIN, FED-HOSS, and FED-XX offices.
-- can_update_status_for: ALL, <office-code>, or NONE (might not need NONE).  If ALL, user can update any order.  
-This would apply to all FED accounts and ADMIN.  <office-code> would be given to normal office accounts and admin accounts
-(MA-01-ADMIN, MA-o1)
-- can_update_password_for: ALL, <office_code>, SELF, NONE
-- ALL would be given to ADMIN
-- <office_code> would be given to admin for an office (for instance, office code of MA-01-ADMIN would be MA-01) and 
-would allow that person to update their own password and the password for any user where office_code is MA-01.
-- SELF would be given to office if you want an account to be able to change their own password.  Recommend only letting 
-MA-01-ADMIN do that.
-- NONE Could be given to office account (MA-01): choose between SELF and NONE
-
-## Population
-Here are how sample accounts should be populated:
-
-ADMIN
-
-Username ADMIN
-office_code FED-ADMIN
-can_update_status_for ALL
-can_update_password_for NONE or SELF
-can_create_update_delete_orders Y
-is_admin Y
-
-Username FED-HOSS / FED-AOC
-office_code FED-HOSS / AOC-HOSS
-can_update_status_for ALL
-can_update_password_for NONE or SELF
-can_create_update_delete__orders Y
-is_admin N
-
-FED-HOSS-ADMIN / AOC-HOS-ADMIN - same as above (including office code) except can_update_password_for 
-would be FOS-HOSS or FED-AOC which would allow the admin to update password for FED-HOSS or FED-AOC
-
-NJ-02
-office_code NJ-o2
-can_update_status_for NJ-02
-can_update_password_for NONE or SELF
-can_create_update_delete__orders N
-is_admin N
-
-NJ-02-ADMIN - same as above (including office code) except can_update_password_for 
-would be FOS-HOSS or FED-AOC which would allow the admin to update password for NJ-02
-
-
-office_code FED-HOSS / AOC-HOSS
-can_update_status_for ALL
-can_update_password_for NONE or SELF
-can_create_update_delete__orders Y
-is_admin N
- 
 # Guidelines
 ## Proposed
 Backend
