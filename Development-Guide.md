@@ -4,10 +4,9 @@
 
 If you have not created the conda environment for this project:
 
-    ```
+```
     conda create --name myenv
-    ```
-    
+```    
 
 If the conda environment has been created:
 
