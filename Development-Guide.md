@@ -37,7 +37,7 @@ Then:
     See https://stackoverflow.com/questions/65122957/resolving-new-pip-backtracking-runtime-issue for one article on the issue.
     
 
-## The environment:
+## Create .env
 Copy .env.example to .env
 
 ## Creating the database:
