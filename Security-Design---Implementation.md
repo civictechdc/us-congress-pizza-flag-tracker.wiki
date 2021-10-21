@@ -1,0 +1,66 @@
+# Security
+
+## Resources used
+
+To implement security, two tutorials were used: https://www.bacancytechnology.com/blog/flask-jwt-authentication and 
+https://www.bezkoder.com/react-hooks-jwt-auth/.  Since the two tutorials were written separately, the flask app was tested 
+with postman and then the react tutorial was modified to match up with what the flask was expecting.  This took some work
+to do.
+
+## User Security Options
+Security is based on fields in users table:
+- office_code - home office code.  Each office will have two accounts, one that can change passwords and one that can't.
+For example, MA-01 and MA-01-ADMIN.  There will also be an account just called ADMIN with a home office of FED-ADMIN.
+- can_crate_update_delete_orders: Y or N.  If Y, the user can create
+orders and update and delete any orders.  This priv would be 
+given to FED-ADMIN, FED-HOSS, and FED-XX offices.
+- can_update_status_for: ALL, <office-code>, or NONE (might not need NONE).  If ALL, user can update any order.  
+This would apply to all FED accounts and ADMIN.  <office-code> would be given to normal office accounts and admin accounts
+(MA-01-ADMIN, MA-o1)
+- can_update_password_for: ALL, <office_code>, SELF, NONE
+- ALL would be given to ADMIN
+- <office_code> would be given to admin for an office (for instance, office code of MA-01-ADMIN would be MA-01) and 
+would allow that person to update their own password and the password for any user where office_code is MA-01.
+- SELF would be given to office if you want an account to be able to change their own password.  Recommend only letting 
+MA-01-ADMIN do that.
+- NONE Could be given to office account (MA-01): choose between SELF and NONE
+
+## Population
+Here are how sample accounts should be populated:
+
+ADMIN
+
+Username ADMIN
+office_code FED-ADMIN
+can_update_status_for ALL
+can_update_password_for NONE or SELF
+can_create_update_delete_orders Y
+is_admin Y
+
+Username FED-HOSS / FED-AOC
+office_code FED-HOSS / AOC-HOSS
+can_update_status_for ALL
+can_update_password_for NONE or SELF
+can_create_update_delete__orders Y
+is_admin N
+
+FED-HOSS-ADMIN / AOC-HOS-ADMIN - same as above (including office code) except can_update_password_for 
+would be FOS-HOSS or FED-AOC which would allow the admin to update password for FED-HOSS or FED-AOC
+
+NJ-02
+office_code NJ-o2
+can_update_status_for NJ-02
+can_update_password_for NONE or SELF
+can_create_update_delete__orders N
+is_admin N
+
+NJ-02-ADMIN - same as above (including office code) except can_update_password_for 
+would be FOS-HOSS or FED-AOC which would allow the admin to update password for NJ-02
+
+
+office_code FED-HOSS / AOC-HOSS
+can_update_status_for ALL
+can_update_password_for NONE or SELF
+can_create_update_delete__orders Y
+is_admin N
+ 
