@@ -12,6 +12,15 @@
 - Review issues
 - What each of is working on and completed last week
 
+Completed previous week
+Status model completed
+
+Next actions
+Aaron - incorporating status into front end
+Merritt - Looking through issues and finding a new task
+Ethan - Pull request, get tests working again, write more tests, refactoring, get it to work on my netlify
+Terence - Log table and issue
+
 ### Oct 13
 
 Rajinder
