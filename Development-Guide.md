@@ -5,7 +5,7 @@
 If you have not created the conda environment for this project:
 
 ```
-    conda create --name myenv
+    conda create --name myenviii
 ```    
 
 If the conda environment has been created:
