@@ -6,7 +6,6 @@ What are you working on and what did you complete?
 ### Oct 27
 
 What are you working on and what did you complete?
-- 
 
 ( Requests for help covered as part of agenda, next week will be discussed at end )
 
