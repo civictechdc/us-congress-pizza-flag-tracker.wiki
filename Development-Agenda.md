@@ -1,6 +1,6 @@
-#Attendees
-#Status - see status document
-#Proposed Agenda
+# Attendees
+# Status - see status document
+# Proposed Agenda
 - Round robin for additional items for 
   - demoing code (execute or show code), 
   - questions 
