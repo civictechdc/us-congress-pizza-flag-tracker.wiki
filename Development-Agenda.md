@@ -2,10 +2,12 @@
 # Status - see status document
 # Proposed Agenda
 - Round robin for additional items for 
-  - demoing code (execute or show code), 
+  - demoing code (execute or show code) 
   - questions 
   - troubleshooting
-  - main work project, etc and prioritization
+  - main work project
+  - other
+- Prioritize and time box
 - Discuss refactor proposal: 
   - create controller, actions, and models directory
   - create separate file for each model
