@@ -15,8 +15,8 @@
   - When user scans code, if user is not logged in, go to the log in screen and limit valid users where home office code starts with FED or matches the order.
   - After log in, display a screen that shows the details of the orders and prompts user to change status. Status will default to the next status. List will show the previous status, current status, and next status.
   - Requires a new screen on the frontend, a new route for that screen, and a route on the backend for only changing the status.
-- Main work project - ???
-- Plans for upcoming week (round robin)
-- Retro (round robin)
+# Main work project - ???
+# Plans for upcoming week (round robin)
+# Retro (round robin)
 
 
