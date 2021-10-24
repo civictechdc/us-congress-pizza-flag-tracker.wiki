@@ -1,7 +1,12 @@
 
-- What did you work on / complete?
-- Where do you need help?
-- What do you plan on doing next week?
+- What are you working on and what did you complete?
+
+( Requests for help covered as part of agenda, next week will be discussed at end )
+
+### Oct 27
+What are you working on and what did you complete?
+
+( Requests for help covered as part of agenda, next week will be discussed at end )
 
 ### Oct 20
 - Options for tonight
