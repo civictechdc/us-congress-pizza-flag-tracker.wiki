@@ -1,15 +1,18 @@
 
-What are you working on and what did you complete?
-- <name>:
+- What are you working on and what did you complete?
+  - <name>:
+- Pull request status
 
 ( Requests for help covered as part of agenda, next week will be discussed at end )
 
 ### Oct 27
 
-What are you working on and what did you complete?
-- <name>:
+- What are you working on and what did you complete?
+  - <name>:
+- Pull request status
 
 ( Requests for help covered as part of agenda, next week will be discussed at end )
+
 
 ### Oct 20
 - Options for tonight
