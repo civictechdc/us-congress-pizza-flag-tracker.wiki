@@ -1,6 +1,25 @@
-# Attendees
-# Status - see status document
-# Proposed Agenda
+# Default Agenda
+## Attendees
+## Status - see status document
+## Proposed Agenda
+- Round robin for additional discussion items for 
+  - demoing code (execute or show code) 
+  - questions 
+  - troubleshooting
+  - main work project
+  - other
+- Prioritize and time box
+- Discussion
+  - TBD
+
+## Main work project - ???
+## Plans for upcoming week (round robin) - update status doc
+## Retro (round robin) - see retro doc
+
+# Oct 27, 2021
+## Attendees
+## Status - see status document
+## Proposed Agenda
 - Round robin for additional items for 
   - demoing code (execute or show code) 
   - questions 
@@ -20,8 +39,8 @@
 - demo: using table_record_to_json and table_to_json (Ethan)
 - demo: mocking
 
-# Main work project - ???
-# Plans for upcoming week (round robin)
-# Retro (round robin)
+## Main work project - ???
+## Plans for upcoming week (round robin)
+## Retro (round robin)
 
 
