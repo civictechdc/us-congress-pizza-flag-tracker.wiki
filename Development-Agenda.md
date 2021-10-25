@@ -1,7 +1,8 @@
-# Default Agenda
-## Attendees
-## Status - see status document
-## Proposed Agenda
+## Default Agenda
+## Date: Mmm dd, yyyy (e.g., Jan 12, 2021)
+### Attendees
+### Status - see status document
+### Proposed Agenda
 - Round robin for additional discussion items for 
   - demoing code (execute or show code) 
   - questions 
@@ -12,14 +13,14 @@
 - Discussion
   - TBD
 
-## Main work project - ???
-## Plans for upcoming week (round robin) - update status doc
-## Retro (round robin) - see retro doc
+### Main work project - ???
+### Plans for upcoming week (round robin) - update status doc
+### Retro (round robin) - see retro doc
 
-# Oct 27, 2021
-## Attendees
-## Status - see status document
-## Proposed Agenda
+## Oct 27, 2021
+### Attendees
+### Status - see status document
+### Proposed Agenda
 - Round robin for additional items for 
   - demoing code (execute or show code) 
   - questions 
