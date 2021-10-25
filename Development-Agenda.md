@@ -29,9 +29,11 @@
   - other
 - Prioritize and time box
 - Discuss refactor proposal: 
-  - create controller, actions, and models directory
-  - create separate file for each model
+  - create actions directory and move action files
+  - create controller file, move controller files, and make controllers into classes(??) *requires UI changes*
+  - create separate file for each model, create models directory, and move model files into model directory
   - rename class files to follow Python naming conventions, e.g. OrderActions.py to order_actions.py
+
 - Schedule time to do above refactoring
 - UI proposal:
   - When user scans code, if user is not logged in, go to the log in screen and limit valid users where home office code starts with FED or matches the order.
