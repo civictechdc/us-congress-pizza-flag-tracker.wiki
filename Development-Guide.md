@@ -30,18 +30,20 @@ Then:
     
 ## pip install
     
+
+    pip install -r requirements.txt (if this takes more than about 5 minutes, see note below)
+
+
+    If this takes a very long time, you can use alternative below.      See https://stackoverflow.com/questions/65122957/resolving-new-pip-backtracking-runtime-issue for one article on the issue.
+  
     pip install -r requirements.txt --use-deprecated=legacy-resolver (faster)
      
-        OR 
-        
-    pip install -r requirements.txt (takes a very long time - might be fixed in subsequent versions of pip)
-    See https://stackoverflow.com/questions/65122957/resolving-new-pip-backtracking-runtime-issue for one article on the issue.
-    
+            
 
 ## Create .env
 Copy .env.example to .env
 
-## Creating the database:
+## Creating the Database:
 
 ```
 rm -rf migrations
@@ -79,9 +81,13 @@ When fully implemented:
 - Accounts not ending in ADMIN cannot change passwords
 - FED-ADMIN is unrestricted from doing any task.  As of when this is written, the only task that is restricted to just FED-ADMIN is maintaining users.
 
-# Running tests
+# Running Tests
 
     pytest -s --verbose
+
+# Test Coverage
+     pytest --cov --cov-report html:coverage
+     open coverage/index.html
 
 # Viewing Data
 
