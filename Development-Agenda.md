@@ -12,11 +12,14 @@
   - create controller, actions, and models directory
   - create separate file for each model
   - rename class files to follow Python naming conventions, e.g. OrderActions.py to order_actions.py
-- Schedule time to do above
+- Schedule time to do above refactoring
 - UI proposal:
   - When user scans code, if user is not logged in, go to the log in screen and limit valid users where home office code starts with FED or matches the order.
   - After log in, display a screen that shows the details of the orders and prompts user to change status. Status will default to the next status. List will show the previous status, current status, and next status.
   - Requires a new screen on the frontend, a new route for that screen, and a route on the backend for only changing the status.
+- demo: using table_record_to_json and table_to_json (Ethan)
+- demo: mocking
+
 # Main work project - ???
 # Plans for upcoming week (round robin)
 # Retro (round robin)
