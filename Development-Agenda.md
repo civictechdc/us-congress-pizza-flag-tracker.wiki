@@ -30,7 +30,7 @@
 - Prioritize and time box
 - Discuss refactor proposal: 
   - create actions directory and move action files
-  - create controller file, move controller files, and make controllers into classes(??) ***requires UI changes***
+  - create controller directory, move controller files, and make controllers into classes(??) ***requires UI changes***
   - create separate file for each model, create models directory, and move model files into model directory
   - rename class files to follow Python naming conventions, e.g. OrderActions.py to order_actions.py
 
