@@ -8,8 +8,11 @@
 ### Oct 27
 
 - What are you working on and what did you complete?
+  - Merritt: completed basic UI Demo to present Drop-down vs Combobox implementation (Issue #17)
   - <name>:
 - Pull request status
+  - Merritt: none atm
+  - <name>:
 
 ( Requests for help covered as part of agenda, next week will be discussed at end )
 
