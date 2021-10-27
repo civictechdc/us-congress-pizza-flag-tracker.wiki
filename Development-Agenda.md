@@ -25,8 +25,12 @@
   - demoing code (execute or show code)
     - Drop-down vs Combobox UI Demo (Merritt)
   - questions 
+    - what are the levels of authorization? (Aaron)
+    - how does status link to a particular order? (Aaron)
+    - overall structure of the front end. A sitemap would be very helpfull. (Aaron)
   - troubleshooting
     - getting 404 errors from backend since last Friday, have tried running restart.sh (Merritt)
+    - cant makes calls to backend (Aaron)
 ```
 127.0.0.1 - - [25/Oct/2021 15:33:49] "←[33mPOST /undefined/api/signin HTTP/1.1←[0m" 404 -
 127.0.0.1 - - [25/Oct/2021 15:34:02] "←[33mPOST /orders/undefined/api/orders/create HTTP/1.1←[0m" 404 -
