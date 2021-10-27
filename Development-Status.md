@@ -9,7 +9,12 @@
 
 - What are you working on and what did you complete?
   - Merritt: completed basic UI Demo to present Drop-down vs Combobox implementation (Issue #17)
-  - <name>:
+  - Ethan: completed a bunch of tests and struggling to figure out how to test login, reviewed and merged 4 pull requests
+  - Aaron: looked at order status
+  - Rajinder: Reviewed and merged pull requests, implemented refactoring suggestions for past pull request
+  - Juan: None
+  - Thad: None
+
 - Pull request status
   - Merritt: none atm
   - <name>:
