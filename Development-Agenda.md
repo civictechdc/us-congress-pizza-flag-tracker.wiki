@@ -22,19 +22,25 @@
 ### Status - see status document
 ### Proposed Agenda
 - Round robin for additional items for 
-  - demoing code (execute or show code) 
+  - demoing code (execute or show code)
+    - Drop-down vs Combobox UI Demo (Merritt)
   - questions 
   - troubleshooting
+    - getting 404 errors from backend since last Friday, have tried running restart.sh (Merritt)
+```
+127.0.0.1 - - [25/Oct/2021 15:33:49] "←[33mPOST /undefined/api/signin HTTP/1.1←[0m" 404 -
+127.0.0.1 - - [25/Oct/2021 15:34:02] "←[33mPOST /orders/undefined/api/orders/create HTTP/1.1←[0m" 404 -
+```
   - main work project
   - other
 - Prioritize and time box
 - Discuss refactor proposal: 
   - create actions directory and move action files
   - create controller directory, move controller files, and make controllers into classes(??) ***requires UI changes***
-  - create separate file for each model, create models directory, and move model files into model directory
+  - create a separate file for each model, create models directory, and move model files into model directory
   - rename class files to follow Python naming conventions, e.g. OrderActions.py to order_actions.py
 
-- Schedule time to do above refactoring
+- Schedule time to do the above refactoring
 - UI proposal:
   - When user scans code, if user is not logged in, go to the log in screen and limit valid users where home office code starts with FED or matches the order.
   - After log in, display a screen that shows the details of the orders and prompts user to change status. Status will default to the next status. List will show the previous status, current status, and next status.
