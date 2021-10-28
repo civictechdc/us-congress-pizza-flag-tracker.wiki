@@ -38,6 +38,7 @@ Rachel
 - Agenda topic (questions, roadblocks, help requests, topics, demo): 
 - Plan (at end of meeting):
 
+### Agenda (decided at meeting)
 ### Code
 Round robin for coding proposals, then code
 
