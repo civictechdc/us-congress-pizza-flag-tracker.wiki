@@ -9,11 +9,20 @@
 
 - What are you working on and what did you complete?
   - Merritt: completed basic UI Demo to present Drop-down vs Combobox implementation (Issue #17)
+This week: Refine combobox and add to user account creation
   - Ethan: completed a bunch of tests and struggling to figure out how to test login, reviewed and merged 4 pull requests
+Controller tests which require figuring out log in, maybe some refactoring
   - Aaron: looked at order status
+This week: UI elements relating to update status
   - Rajinder: Reviewed and merged pull requests, implemented refactoring suggestions for past pull request
+This week: Status attribute to order query and merge Ethan's request
   - Juan: None
+Juan: Work with Rajinder
   - Thad: None
+Go through proposal in more detail
+Take a look at statusses
+  - Terence: Pull request for pip issue, continue looking into log table
+
 
 - Pull request status
   - Merritt: none atm
