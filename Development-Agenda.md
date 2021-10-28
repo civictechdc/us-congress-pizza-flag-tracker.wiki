@@ -3,6 +3,11 @@
 ### Attendees
 ### Status - see status document
 ### Proposed Agenda
+  - Reviewing development status (Thad, Aaron, Ethan)
+  - Looking at Merrit's combo box
+  - Reviewing Ethan's UI proposal
+  - Troubleshoot authorization issues
+
 - Round robin for additional discussion items for 
   - demoing code (execute or show code) 
   - questions 
