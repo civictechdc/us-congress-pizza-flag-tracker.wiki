@@ -62,15 +62,35 @@
 ## Main work project - ???
 
 # Agenda: Status and Plan
-## Default Agenda
+## Default Status and Plan Agenda
 ### Date
-Round Robin:
-Person 1
+#### Round Robin:
+Rajinder
 - Accomplished:
-- Agenda topic:
+- Agenda topic (questions, roadblocks, topics, demo):
+Thad
+- Accomplished:
+- Agenda topic (questions, roadblocks, topics, demo):
+Ethan
+- Accomplished:
+- Agenda topic (questions, roadblocks, topics, demo): 
+Terence
+- Accomplished:
+- Agenda topic (questions, roadblocks, topics, demo):
+Aaron
+- Accomplished:
+- Agenda topic (questions, roadblocks, topics, demo):
+Merritt
+- Accomplished:
+- Agenda topic (questions, roadblocks, topics, demo):
+Rachel
+- Accomplished (questions, roadblocks, topics, demo):
+- Agenda topic: 
+#### Final Agenda
+Topic (time box)
 
 # Agenda: Retro
-## Default Agenda
+## Default Retro Agenda
 ### Date
 - How do you feel (one to two words)
 - What did you like / learn?
