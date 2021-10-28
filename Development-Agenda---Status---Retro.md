@@ -1,28 +1,51 @@
 # Agenda
 ## Default Agenda
+### Date
+#### Pull Request Review
+#### Round Robin
+Rajinder
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting):
 
-## Date: Mmm dd, yyyy (e.g., Jan 12, 2021)
-### Attendees
-### Status - see status section
-### Proposed Agenda
-  - Reviewing development status (Thad, Aaron, Ethan)
-  - Looking at Merrit's combo box
-  - Reviewing Ethan's UI proposal
-  - Troubleshoot authorization issues
+Thad
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting):
 
-- Round robin for additional discussion items for 
-  - demoing code (execute or show code) 
-  - questions 
-  - troubleshooting
-  - main work project
-  - other
-- Prioritize and time box
-- Discussion
-  - TBD
+Ethan
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo): 
+- Plan (at end of meeting):
 
-### Main work project - ???
-### Plans for upcoming week (round robin) - update status doc
-### Retro (round robin) - see retro doc
+Terence
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting):
+
+Aaron
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting):
+
+Merritt
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting):
+
+Rachel
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo): 
+- Plan (at end of meeting):
+
+### Code
+Round robin for coding proposals, then code
+
+### Plans for upcoming week (round robin) - update above round robin
+### Retro (round robin, but not separate sections for each person)
+How do you feel?
+What did you like/learn?
+What would you do differently next time?
 
 ## Oct 27, 2021
 ### Attendees
@@ -60,41 +83,6 @@
 - demo: mocking
 
 ## Main work project - ???
-
-# Agenda: Status and Plan
-## Default Status and Plan Agenda
-### Date
-#### Round Robin:
-Rajinder
-- Accomplished:
-- Agenda topic (questions, roadblocks, topics, demo):
-Thad
-- Accomplished:
-- Agenda topic (questions, roadblocks, topics, demo):
-Ethan
-- Accomplished:
-- Agenda topic (questions, roadblocks, topics, demo): 
-Terence
-- Accomplished:
-- Agenda topic (questions, roadblocks, topics, demo):
-Aaron
-- Accomplished:
-- Agenda topic (questions, roadblocks, topics, demo):
-Merritt
-- Accomplished:
-- Agenda topic (questions, roadblocks, topics, demo):
-Rachel
-- Accomplished (questions, roadblocks, topics, demo):
-- Agenda topic: 
-#### Final Agenda
-Topic (time box)
-
-# Agenda: Retro
-## Default Retro Agenda
-### Date
-- How do you feel (one to two words)
-- What did you like / learn?
-- What would you do differently next time?
 
 
 
