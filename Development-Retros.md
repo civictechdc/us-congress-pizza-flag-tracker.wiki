@@ -5,6 +5,12 @@ Retro questions:
 - What would you do differently next time (process)
 - What would you like to do next time? (task)
 
+# Oct 27
+- How do you feel?
+- What did you like?
+- What would you do differently next time (process)
+- What would you like to do next time? (task)
+
 # Oct 20
 - How do you feel? Happy (Terence, Ethan), excited (Thad, Merrit), tired (Aaron), excited (Ethan)
 - What did you like? Most of the gang here, pushed statuses further (Terence), reminded of dictionary comprehension, interested to break out controllers (Thad), handed out requests (Aaron), learning about backend (Merrit), Wiki (Ethan)
