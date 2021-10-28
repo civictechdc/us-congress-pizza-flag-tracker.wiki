@@ -1,7 +1,9 @@
+# Agenda
 ## Default Agenda
+
 ## Date: Mmm dd, yyyy (e.g., Jan 12, 2021)
 ### Attendees
-### Status - see status document
+### Status - see status section
 ### Proposed Agenda
   - Reviewing development status (Thad, Aaron, Ethan)
   - Looking at Merrit's combo box
@@ -58,7 +60,21 @@
 - demo: mocking
 
 ## Main work project - ???
-## Plans for upcoming week (round robin)
-## Retro (round robin)
+
+# Agenda: Status and Plan
+## Default Agenda
+### Date
+Round Robin:
+Person 1
+- Accomplished:
+- Agenda topic:
+
+# Agenda: Retro
+## Default Agenda
+### Date
+- How do you feel (one to two words)
+- What did you like / learn?
+- What would you do differently next time?
+
 
 
