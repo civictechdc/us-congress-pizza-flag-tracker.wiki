@@ -43,9 +43,9 @@ Round robin for coding proposals, then code
 
 ### Plans for upcoming week (round robin) - update above round robin
 ### Retro (round robin, but not separate sections for each person)
-How do you feel?
-What did you like/learn?
-What would you do differently next time?
+- How do you feel?
+- What did you like/learn?
+- What would you do differently next time?
 
 ## Oct 27, 2021
 ### Attendees
