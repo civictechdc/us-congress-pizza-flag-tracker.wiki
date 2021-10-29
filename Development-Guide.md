@@ -21,7 +21,7 @@ Read this section if you are not using Conda.
 
 If you have not created a Python environment for this project:
 
-   python3 -m venv myenv
+    python3 -m venv myenv
     
 
 Then:
