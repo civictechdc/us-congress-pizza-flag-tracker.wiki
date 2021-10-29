@@ -1,7 +1,10 @@
 # Agenda
 ## Default Agenda
 ### Mon dd, yyyy
-#### Pull Request Review
+
+#### Review Pull Requests
+Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls)
+
 #### Round Robin
 Rajinder
 - Accomplished:
