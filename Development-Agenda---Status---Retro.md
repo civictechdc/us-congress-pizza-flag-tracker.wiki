@@ -1,6 +1,6 @@
 # Agenda
 ## Default Agenda
-### Date
+### Mon dd, yyyy
 #### Pull Request Review
 #### Round Robin
 Rajinder
@@ -38,15 +38,17 @@ Rachel
 - Agenda topic (questions, roadblocks, help requests, topics, demo): 
 - Plan (at end of meeting):
 
-### Agenda (decided at meeting)
+### Review Issues 
+Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
+
+### Agenda (decide at meeting)
 ### Code
 Round robin for coding proposals, then code
 
 ### Plans for upcoming week (round robin) - update above round robin
 ### Retro (round robin, but not separate sections for each person)
-- How do you feel?
-- What did you like/learn?
-- What would you do differently next time?
+Round robin, how do you feel?
+Round robin, what did you like/learn?  What would you do differently next time?
 
 ## Oct 27, 2021
 ### Attendees
