@@ -92,7 +92,7 @@ Merritt
 - Plan (at end of meeting):
 
 Rachel
-- Accomplished:
+- Accomplished: nothing (vacation!)
 - Agenda topic (questions, roadblocks, help requests, topics, demo): 
 - Plan (at end of meeting):
 
