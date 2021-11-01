@@ -1,11 +1,11 @@
 # Agenda
-## Default Agenda
-### Mon dd, yyyy
+# Default Agenda
+## Mon dd, yyyy
 
-#### Review Pull Requests
+### Review Pull Requests
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls)
 
-#### Round Robin
+### Round Robin
 Rajinder
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
@@ -19,6 +19,62 @@ Thad
 Ethan
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo): 
+- Plan (at end of meeting):
+
+Terence
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting):
+
+Aaron
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting):
+
+Merritt
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting):
+
+Rachel
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo): 
+- Plan (at end of meeting):
+
+### Review Issues 
+Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
+
+### Agenda (decide at meeting)
+### Code
+Round robin for coding proposals, then code
+
+### Plans for upcoming week (round robin) - update above round robin
+### Retro (round robin, but not separate sections for each person)
+Round robin, how do you feel?
+Round robin, what did you like/learn?  What would you do differently next time?
+
+## Nov 3, 2021
+
+### Review Pull Requests
+Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls)
+
+### Round Robin
+Rajinder
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting):
+
+Thad
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting):
+
+Ethan
+- Accomplished:
+  - Reviewed two pull requests
+  - Modified default agenda
+- Agenda topic (questions, roadblocks, help requests, topics, demo): 
+  - decide where to do queries: in services or in actions (which would mean deleting services)
 - Plan (at end of meeting):
 
 Terence
