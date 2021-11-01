@@ -1,4 +1,3 @@
-# Agenda
 # Default Agenda
 ## Mon dd, yyyy
 
