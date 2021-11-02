@@ -2,7 +2,7 @@
 ## Mon dd, yyyy
 
 ### Review Pull Requests
-Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls)
+Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) and [here](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls)
 
 ### Round Robin
 Rajinder
@@ -55,7 +55,7 @@ Round robin, what did you like/learn?  What would you do differently next time?
 ## Nov 3, 2021
 
 ### Review Pull Requests
-Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls)
+Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) and [here](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls)
 
 ### Round Robin
 Rajinder
