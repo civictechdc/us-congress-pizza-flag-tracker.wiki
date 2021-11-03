@@ -25,8 +25,7 @@ def view(product_id):
 ### Issue
 As Ethan started to code more security, if the pattern was followed, orders would be queried twice - in controller to check the security then in OrderActions to do the update.  Moving update code to the OrderModel would solve this.  I like having OrderModel be just the columns.
 
-### 
-Proposed solution: 
+### Proposed solution: 
 - modify OrderAction to extend OrderModel
 - create an instance method update that updates the current instance 
 - rename OrderAction to Order
