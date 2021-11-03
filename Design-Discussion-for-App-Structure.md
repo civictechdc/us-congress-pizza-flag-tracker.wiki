@@ -1,7 +1,7 @@
 ## Blueprints
 
 A big advantage of blueprint lets you treat the frontend and backend together as a unit.  
-Looked more at Blueprints.  The example I read combined two things into a route: the UI and the route using the bp equivalent of app.route.  Since we are using React, I don’t think Blueprint would be useful to us.  Example of a blueprint:
+Since we are using React, Blueprint may not be useful.  Example of a blueprint taken from a [Real Python tutorial](https://realpython.com/flask-blueprint/):
 
 ```
 from flask import Blueprint, render_template
@@ -21,6 +21,8 @@ def view(product_id):
     product = Product.query.get(product_id)
     return render_template('products/view.html', product=product)
 ```
-Issue: I also started to code more security and found that the way the code is structured it makes it awkward - if I followed the pattern, I would query orders twice - in controller to check the security then in OrderActions.  Moving update code to the OrderModel would solve this.  I like having OrderModel be just the columns.
-8:11
+## Problem with Current Structure
+### Issue
+As Ethan started to code more security, if the pattern was followed, orders would be queried twice - in controller to check the security then in OrderActions to do the update.  Moving update code to the OrderModel would solve this.  I like having OrderModel be just the columns.
+### 
 Propososed solution: create Order.py that extends OrderModel.  Move all the code from OrderActions into and create a regular method (not class method) for updating orders that updates the instance.  So, when updating you would not need to query.
