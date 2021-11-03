@@ -1,4 +1,6 @@
 # Default Agenda
+(include below line to make it easy to find)
+==================================================
 ## Mon dd, yyyy
 
 ### Review Pull Requests
