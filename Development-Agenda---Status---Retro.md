@@ -34,7 +34,9 @@ Aaron
 
 Merritt
 - Accomplished:
+  - implemented react-select comboboxes for OrderForm.js
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
+  - none this week
 - Plan (at end of meeting):
 
 Rachel
