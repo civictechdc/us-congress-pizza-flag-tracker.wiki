@@ -49,8 +49,7 @@ Round robin for coding proposals, then code
 
 ### Plans for upcoming week (round robin) - update above round robin
 ### Retro (round robin, but not separate sections for each person)
-Round robin, how do you feel?
-Round robin, what did you like/learn?  What would you do differently next time?
+Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
 ## Nov 3, 2021
 
@@ -72,8 +71,10 @@ Ethan
 - Accomplished:
   - Reviewed two pull requests
   - Modified default agenda
+  - Added tests for authorization and route
+  - WIP: update status code backend with authentication and tests
 - Agenda topic (questions, roadblocks, help requests, topics, demo): 
-  - decide where to do queries: in services or in actions (which would mean deleting services)
+  - schedule discussion on backend structure
 - Plan (at end of meeting):
 
 Terence
@@ -107,9 +108,11 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues)
 Round robin for coding proposals, then code
 
 ### Plans for upcoming week (round robin) - update above round robin
+**Needed: Volunteer for update status screen**
+
 ### Retro (round robin, but not separate sections for each person)
-Round robin, how do you feel?
-Round robin, what did you like/learn?  What would you do differently next time?
+Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+
 
 ## Oct 27, 2021
 ### Attendees
