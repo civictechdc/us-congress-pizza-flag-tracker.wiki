@@ -90,7 +90,7 @@ When fully implemented:
 
 # Viewing Data
 
-`pip install datasette` first if needed
+`pip install datasette` first if needed, then
 `datasette flag.db`
 
 
