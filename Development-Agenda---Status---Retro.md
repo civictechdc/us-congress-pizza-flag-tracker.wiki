@@ -81,7 +81,7 @@ Terence
   - With Rajinder and Juan, created status actions and controllers to send a status dictionary to frontend.
   - Created a document with options for BluePrints_backend Organization
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-  - Discussion on the BluePrints_backend Organization
+  - Discussion on the BluePrints_backend Organization (See Document [here](https://docs.google.com/document/d/16uZE1rwqLblMfJ0lS-AFluog8enWjVKw44wtxnSKjo8/edit?usp=sharing))
 - Plan (at end of meeting):
 
 Aaron
