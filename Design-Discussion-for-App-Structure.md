@@ -23,10 +23,10 @@ def view(product_id):
 ```
 ## Problem with Current Structure
 ### Issue
-As Ethan started to code more security, if the pattern was followed, orders would be queried twice - in controller to check the security then in OrderActions to do the update.  Moving update code to the OrderModel would solve this.  I like having OrderModel be just the columns.
+As Ethan started to code more security, if the pattern was followed, orders would be queried twice - in controller to check the security then in OrderActions to do the update.  Moving update code to the OrderModel would solve this.  
 
 ### Proposed solution: 
-- modify OrderAction to extend OrderModel
+- modify OrderAction to extend OrderModel (could also put code into OrderModel, but nice having schema and methods separate)
 - create an instance method update that updates the current instance 
 - rename OrderAction to Order
 - this will allow you to query an order and then update it.  Pseudo code:
