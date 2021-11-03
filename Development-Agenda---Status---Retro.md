@@ -51,6 +51,7 @@ Round robin for coding proposals, then code
 ### Retro (round robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
+=============================================================
 ## Nov 3, 2021
 
 ### Review Pull Requests
@@ -104,6 +105,7 @@ Rachel
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
 
 ### Agenda (decide at meeting)
+
 ### Code
 Round robin for coding proposals, then code
 
