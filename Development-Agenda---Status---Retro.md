@@ -78,7 +78,10 @@ Ethan
 
 Terence
 - Accomplished:
+  - With Rajinder and Juan, created status actions and controllers to send a status dictionary to frontend.
+  - Created a document with options for BluePrints_backend Organization
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
+  - Discussion on the BluePrints_backend Organization
 - Plan (at end of meeting):
 
 Aaron
