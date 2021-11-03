@@ -52,21 +52,25 @@ Round robin for coding proposals, then code
 ### Plans for upcoming week (round robin) - update above round robin
 ### Retro (round robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Design-Discussion-for-App-Structure
 
 =============================================================
 ## Nov 3, 2021
 
 ### Review Pull Requests
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) and [here](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls)
-
+https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Design-Discussion-for-App-Structure
 ### Round Robin
+Juan:
+- WOrked with Rajinder and Terence on sending status info to frontend
 Rajinder
-- Accomplished:
+- Accomplished: Pull request with Juan and Terence
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
+  - Review pull request issue
 - Plan (at end of meeting):
 
 Thad
-- Accomplished:
+- Accomplished: Emailed Anand so can surface questions
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
 - Plan (at end of meeting):
 
@@ -78,6 +82,7 @@ Ethan
   - WIP: update status code backend with authentication and tests
 - Agenda topic (questions, roadblocks, help requests, topics, demo): 
   - schedule discussion on backend structure
+  - review pull requests comment for backend pull request
 - Plan (at end of meeting):
 
 Terence
@@ -89,19 +94,20 @@ Terence
 - Plan (at end of meeting):
 
 Aaron
-- Accomplished:
+- Accomplished: Changed two lines of code for logging in protected routes
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
+  - Demo log in and code for protected routes  
 - Plan (at end of meeting):
 
 Merritt
 - Accomplished:
   - implemented react-select comboboxes for OrderForm.js
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-  - none this week
+  - demo react select
 - Plan (at end of meeting):
 
 Rachel
-- Accomplished: nothing (vacation!)
+- Accomplished: Made friendly error message
 - Agenda topic (questions, roadblocks, help requests, topics, demo): 
 - Plan (at end of meeting):
 
@@ -109,6 +115,11 @@ Rachel
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
 
 ### Agenda (decide at meeting)
+
+- Demo react select (and code?)
+- Demo protected routes and code
+- Review pull request for backend comments
+- Discuss app structure
 
 ### Code
 Round robin for coding proposals, then code
