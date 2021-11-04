@@ -7,40 +7,44 @@
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) and [here](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls)
 
 ### Round Robin
+Juan: 
+- Plan: Look at open issues or may join someone else
+- 
 Rajinder
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting):
-
+- Plan (at end of meeting): review ethan's pull request, refactor send status details to frontend
+, refactor to use util.table_xxxx function
 Thad
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting):
+- Plan (at end of meeting): Work with Ananda to get answers
 
 Ethan
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo): 
-- Plan (at end of meeting):
+- Plan (at end of meeting): WIP: update status route and privileges and test, remove openCV, gitpod.io
 
 Terence
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting):
+- Plan (at end of meeting): App structure for backend, log model
 
 Aaron
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting):
+- Plan (at end of meeting): Merge changes, UI changes, make responsive styling
 
 Merritt
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting):
+- Plan (at end of meeting): Make some improvements, update status screen when scan QRCode
 
 Rachel
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo): 
-- Plan (at end of meeting):
+- Plan (at end of meeting): Automatically populate with orders, work with Merrit on drop downs
+
 
 ### Review Issues 
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
@@ -129,6 +133,15 @@ Round robin for coding proposals, then code
 
 ### Retro (round robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+Rachel - Liked structure talk
+Juan - Liked doing Python
+Aaron - Feel good about how things went
+Rajinder - I wish I know more about JavaScript
+Thad - Let's do more programming on front end
+Merrit - Swap JavaScript for Python :-)
+Terence - +2 on Merritt
+Ethan - Glad we got through agenda, hopefully get to actual coding
+
 
 
 ## Oct 27, 2021
