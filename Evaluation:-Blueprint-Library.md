@@ -1,4 +1,4 @@
-Blueprints is a specific library.
+Blueprint is a specific library.
 
 A big advantage of blueprint lets you treat the frontend and backend together as a unit.  You can also put the routes in the blueprint as wel.
 
