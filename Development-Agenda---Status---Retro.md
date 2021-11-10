@@ -3,18 +3,142 @@
 ==================================================
 ## Mon dd, yyyy
 
-### Review Pull Requests
+### Review Pull Requests xxx
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) and [here](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls)
 
-### Round Robin
+### Round Robin xxx
+(Determine order using Mob Timer)
 Juan: 
-- Plan: Look at open issues or may join someone else
-- 
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting): 
+
+Rajinder xxx
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting): 
+
+Thad xxx
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting): 
+
+Ethan xxx
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo): 
+- Plan (at end of meeting): WIP: update status route and privileges and test, remove openCV, gitpod.io
+
+Terence xxx
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting): App structure for backend, log model
+
+Aaron xxx
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting): Merge changes, UI changes, make responsive styling
+
+Merritt xxx
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting): 
+
+Rachel xxx
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting): 
+
+### Review Issues xxx
+Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
+
+### Agenda (decide at meeting) xxx
+### Code
+Round robin for coding proposals, then code
+
+### Plans for upcoming week (round robin) - update above round robin
+### Retro (round robin, but not separate sections for each person)
+Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Design-Discussion-for-App-Structure
+
+=============================================================
+# Default Agenda
+(include below line to make it easy to find)
+==================================================
+## Nov 10, 2021
+
+### Review Pull Requests 
+Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) and [here](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls)
+
+### Round Robin 
+(Determine order using Mob Timer)
+Juan: 
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting): 
+
+Rajinder 
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting): 
+
+Thad 
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting): 
+
+Ethan 
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo): 
+- Plan (at end of meeting): WIP: update status route and privileges and test, remove openCV, gitpod.io
+
+Terence 
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting): App structure for backend, log model
+
+Aaron 
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting): Merge changes, UI changes, make responsive styling
+
+Merritt 
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting): 
+
+Rachel 
+- Accomplished:
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting): 
+
+### Review Issues 
+Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
+
+### Agenda (decide at meeting) 
+### Code
+Round robin for coding proposals, then code
+
+### Plans for upcoming week (round robin) - update above round robin
+### Retro (round robin, but not separate sections for each person)
+Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Design-Discussion-for-App-Structure
+
+=============================================================
+## Nov 3, 2021
+### Review Pull Requests
+Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) and [here](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls)
+https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Design-Discussion-for-App-Structure
+
+Juan: 
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Plan (at end of meeting): 
+
 Rajinder
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
 - Plan (at end of meeting): review ethan's pull request, refactor send status details to frontend
 , refactor to use util.table_xxxx function
+
 Thad
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
@@ -49,24 +173,6 @@ Rachel
 - Plan (at end of meeting): Automatically populate with orders, work with Merrit on drop downs
 
 
-### Review Issues 
-Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
-
-### Agenda (decide at meeting)
-### Code
-Round robin for coding proposals, then code
-
-### Plans for upcoming week (round robin) - update above round robin
-### Retro (round robin, but not separate sections for each person)
-Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
-https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Design-Discussion-for-App-Structure
-
-=============================================================
-## Nov 3, 2021
-
-### Review Pull Requests
-Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) and [here](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls)
-https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Design-Discussion-for-App-Structure
 ### Round Robin
 Juan:
 - WOrked with Rajinder and Terence on sending status info to frontend
