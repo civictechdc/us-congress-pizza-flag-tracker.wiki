@@ -37,8 +37,11 @@ Aaron
 
 Merritt
 - Accomplished:
+  - made improvements to React-select combo boxes, started QR Scan update screen
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): Make some improvements, update status screen when scan QRCode
+  - review Ethan's recent PR with status updates for backend
+- Plan (at end of meeting): 
+  - finish QR Scan update screen
 
 Rachel
 - Accomplished:
