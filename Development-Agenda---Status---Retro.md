@@ -61,9 +61,6 @@ Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?
 https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Design-Discussion-for-App-Structure
 
 =============================================================
-# Default Agenda
-(include below line to make it easy to find)
-==================================================
 ## Nov 10, 2021
 
 ### Review Pull Requests 
@@ -72,53 +69,59 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) 
 ### Round Robin 
 (Determine order using Mob Timer)
 Juan: 
-- Accomplished:
+- Accomplished:  Python related starting point this week.
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): 
+- Plan (at end of meeting): Looking for issues, maybe more on frontend.
 
 Rajinder 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Accomplished: Look things up to try to address the issue of querying the statuses into the JSON object (ORM)
+- Agenda topic (questions, roadblocks, help requests, topics, demo): Trialing a line that is suppose to return a good dictionary with status details from the database ORM.
 - Plan (at end of meeting): 
 
 Thad 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Accomplished: Contacted Ananda
+- Agenda topic (questions, roadblocks, help requests, topics, demo): Give flavors for Styling approach on frontend (timeboxed)
 - Plan (at end of meeting): 
 
 Ethan 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo): 
+- Accomplished: Hashing passwords. PR that has better error handing on the backend (refactoring).
+- Agenda topic (questions, roadblocks, help requests, topics, demo): Show the code that does the error handling. And if anyone interested, the hashing (bcrypt).
 - Plan (at end of meeting): WIP: update status route and privileges and test, remove openCV, gitpod.io
 
 Terence 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Accomplished: Backend structure is going to look like.
+- Agenda topic (questions, roadblocks, help requests, topics, demo): blocked by an error on backend login `OrdersList Error: Unhandled Rejection (TypeError): Cannot read properties of undefined (reading 'status')` (add ? after the word response)
 - Plan (at end of meeting): App structure for backend, log model
 
 Aaron 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Accomplished: Reviewing CSS frameworks that Thad set–Emotion and Tailwind inline styling or Bootstrap/SASS to componentize the styling.
+- Agenda topic (questions, roadblocks, help requests, topics, demo): Help on frontend styling effort.
 - Plan (at end of meeting): Merge changes, UI changes, make responsive styling
 
 Merritt 
 - Accomplished:
-  - made improvements to React-select combo boxes (thanks to Ethan and Rachel for reviewing), started QR Scan update screens
+  - made improvements to React-select combo boxes (thanks to Ethan and Rachel for reviewing),
+  - started QR Scan update and advance screens/route
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
   - review Ethan's recent PR with status updates for backend
 - Plan (at end of meeting): 
   - finish QR Scan update screen
   
-
 Rachel 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Accomplished: First lines of python to make semi-random entries. Rationale for not randomizing? 
+- Agenda topic (questions, roadblocks, help requests, topics, demo): 
+  - Set it so it only runs when the app is in DEVELOPMENT and/or DEBUG mode.
+  - Ethan asked not to randomize.
 - Plan (at end of meeting): 
 
 ### Review Issues 
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
 
 ### Agenda (decide at meeting) 
+- Trialing a line that is suppose to return a good dictionary with status details from the database ORM.
+- (merritt) review Ethan's recent PR with status updates for backend
+- Show the code that does the error handling. And if anyone interested, the hashing (bcrypt).
+- Give flavors for Styling approach on frontend (timeboxed)
 ### Code
 Round robin for coding proposals, then code
 
