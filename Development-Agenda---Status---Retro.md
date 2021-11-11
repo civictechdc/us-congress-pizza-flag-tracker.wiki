@@ -141,6 +141,7 @@ Aaron - good, feels like another day in the office
 Rachel - good, try to get handle on AnyDesk
 Terence - happy, good progress - quickly reminded of dict to dict frustration, set agenda timer
 Rajinder - excited that Thad is going to demo, time boxing
+Juan - feeling more confident, kind of understanding what a python dictionary
 
 Anyone can suggest switch topics
 
