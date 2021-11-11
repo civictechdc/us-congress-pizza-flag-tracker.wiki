@@ -119,6 +119,7 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues)
 
 ### Agenda (decide at meeting)
 - Testing data random or not?
+  - Stable is better by Ethan – whole idea is make it easier for the developer, if you know ahead of time, it's easier. For testing/CI, it DOES makes sense to be more random.
 - Trialing a line that is suppose to return a good dictionary with status details from the database ORM.
 - (merritt) review Ethan's recent PR with status updates for backend
 - Give flavors for Styling approach on frontend (timeboxed)
