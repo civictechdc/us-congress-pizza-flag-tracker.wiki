@@ -110,18 +110,21 @@ Merritt
 Rachel 
 - Accomplished: First lines of python to make semi-random entries. Rationale for not randomizing? 
 - Agenda topic (questions, roadblocks, help requests, topics, demo): 
-  - Set it so it only runs when the app is in DEVELOPMENT and/or DEBUG mode.
   - Ethan asked not to randomize.
 - Plan (at end of meeting): 
+  - Set it so it only runs when the app is in FLASK_ENV=DEVELOPMENT and/or DEBUG mode.
 
 ### Review Issues 
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
 
-### Agenda (decide at meeting) 
+### Agenda (decide at meeting)
+- Testing data random or not?
 - Trialing a line that is suppose to return a good dictionary with status details from the database ORM.
 - (merritt) review Ethan's recent PR with status updates for backend
-- Show the code that does the error handling. And if anyone interested, the hashing (bcrypt).
 - Give flavors for Styling approach on frontend (timeboxed)
+- Show the code that does the error handling. 
+- And if anyone interested, the hashing (bcrypt).
+
 ### Code
 Round robin for coding proposals, then code
 
