@@ -76,17 +76,17 @@ Juan:
 Rajinder 
 - Accomplished: Look things up to try to address the issue of querying the statuses into the JSON object (ORM)
 - Agenda topic (questions, roadblocks, help requests, topics, demo): Trialing a line that is suppose to return a good dictionary with status details from the database ORM.
-- Plan (at end of meeting): 
+- Plan (at end of meeting): Continue to work on status obj
 
 Thad 
 - Accomplished: Contacted Ananda
 - Agenda topic (questions, roadblocks, help requests, topics, demo): Give flavors for Styling approach on frontend (timeboxed)
-- Plan (at end of meeting): 
+- Plan (at end of meeting): Attend Friday meeting and give a demo
 
 Ethan 
 - Accomplished: Hashing passwords. PR that has better error handing on the backend (refactoring).
 - Agenda topic (questions, roadblocks, help requests, topics, demo): Show the code that does the error handling. And if anyone interested, the hashing (bcrypt).
-- Plan (at end of meeting): WIP: update status route and privileges and test, remove openCV, gitpod.io
+- Plan (at end of meeting): WIP: finish my pull request, table record to dict for things with objects, renew token if expires, tests, gitpod.io
 
 Terence 
 - Accomplished: Backend structure is going to look like.
@@ -96,7 +96,7 @@ Terence
 Aaron 
 - Accomplished: Reviewing CSS frameworks that Thad set–Emotion and Tailwind inline styling or Bootstrap/SASS to componentize the styling.
 - Agenda topic (questions, roadblocks, help requests, topics, demo): Help on frontend styling effort.
-- Plan (at end of meeting): Merge changes, UI changes, make responsive styling
+- Plan (at end of meeting): Merge changes, UI changes, make responsive styling, implement UI framework
 
 Merritt 
 - Accomplished:
@@ -133,6 +133,16 @@ Round robin for coding proposals, then code
 ### Retro (round robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Design-Discussion-for-App-Structure
+
+Ethan - interesting, relearned about the pain of sqlalchemy to dict, next time put in comments about why
+Thad - excited to demo, print of sub object
+Merrit - good to see status getting close on the frontend
+Aaron - good, feels like another day in the office
+Rachel - good, try to get handle on AnyDesk
+Terence - happy, good progress - quickly reminded of dict to dict frustration, set agenda timer
+Rajinder - excited that Thad is going to demo, time boxing
+
+Anyone can suggest switch topics
 
 =============================================================
 ## Nov 3, 2021
