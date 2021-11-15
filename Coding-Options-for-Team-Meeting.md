@@ -9,6 +9,6 @@ Below are some possible coding options.  Each item should have an issue unless n
 - Change password
 - Token refresh
 - Log table (no issue)
-- UI for error message - add button for dismissing
+- UI for error message - add button for dismissing (no issue)
 - Force change pw on first log in unless CHANGE_ON_FIRST_LOGIN is N
 - CRUD for user table (create done)
