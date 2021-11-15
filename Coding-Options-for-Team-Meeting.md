@@ -7,6 +7,6 @@ Below are some possible coding options.  Each item should have an issue unless n
 - File structure
 - Change password
 - Token refresh
-- Log table
+- Log table (no issue)
 - Force change pw on first log in unless CHANGE_ON_FIRST_LOGIN is N
 - CRUD for user table (create done)
