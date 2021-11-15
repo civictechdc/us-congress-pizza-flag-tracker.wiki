@@ -12,7 +12,6 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) 
 Juan: 
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): 
 
 Rajinder 
 - Accomplished:
@@ -23,34 +22,28 @@ Rajinder
 Thad 
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): 
 
 Ethan 
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo): 
-- Plan (at end of meeting): WIP: update status route and privileges and test, remove openCV, gitpod.io
 
 ****** DEFAULT AGENDA ******
 Terence
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): App structure for backend, log model
 
 Aaron
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): Merge changes, UI changes, make responsive styling
 
 ****** DEFAULT AGENDA ******
 Merritt 
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): 
 
 Rachel 
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): 
 
 ****** DEFAULT AGENDA ******
 ### Review Issues xxx
@@ -62,7 +55,11 @@ Round robin for coding proposals, then code
 
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.
 
-### Plans for upcoming week (round robin) - update above round robin
+### Plans for upcoming week (round robin)
+
+XXXX NOTE:
+XXXX UPDATE SECTION ABOVE THAT INCLUDES TASKS COMPLETED XXXX
+
 ****** DEFAULT AGENDA ******
 
 ### Retro (round robin, but not separate sections for each person)
@@ -90,17 +87,14 @@ Rajinder
 Thad 
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): 
 
 Ethan 
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo): 
-- Plan (at end of meeting): WIP: update status route and privileges and test, remove openCV, gitpod.io
 
 Terence
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): App structure for backend, log model
 
 Aaron
 - Accomplished:
@@ -110,12 +104,10 @@ Aaron
 Merritt 
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): 
 
 Rachel 
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): 
 
 ### Review Issues xxx
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
@@ -125,6 +117,9 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues)
 Round robin for coding proposals, then code
 
 ### Plans for upcoming week (round robin) - update above round robin
+
+XXXX NOTE:
+XXXX UPDATE SECTION ABOVE THAT INCLUDES TASKS COMPLETED AND AGENDA TOPICS XXXX
 
 ### Retro (round robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
