@@ -9,6 +9,7 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) 
 ****** DEFAULT AGENDA ******
 ### Round Robin
 (Determine order using Mob Timer)
+
 Juan: 
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
@@ -74,15 +75,14 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) 
 
 ### Round Robin
 (Determine order using Mob Timer)
+
 Juan: 
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): 
 
 Rajinder 
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): 
 
 Thad 
 - Accomplished:
@@ -99,7 +99,6 @@ Terence
 Aaron
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): Merge changes, UI changes, make responsive styling
 
 Merritt 
 - Accomplished:
