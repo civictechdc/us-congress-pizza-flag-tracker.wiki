@@ -1,4 +1,4 @@
-Welcome to the us-congress-pizza-flag-tracker wiki!  See sidebar on the right for more information.
+Welcome to the us-congress-pizza-flag-tracker wiki!  Project is built using Python, Flask, and ReactJS/TypeScript.  See sidebar on the right for more information.
 
 - [Hack night agenda](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Development-Agenda---Status---Retro) - Welcome to edit with your ideas/tasks before the Wednesday event
 - [Development Guide](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Development-Guide)
