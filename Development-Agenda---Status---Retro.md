@@ -59,17 +59,8 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues)
 ### Agenda (decide at meeting) 
 ### Code
 Round robin for coding proposals, then code
-- Screen after scan code
-- Add status code (BE, FE - look for "description", add status_code there
-- Add "Update" and "QR Code" buttons to FE.  
-- Remove side bar for mobile, maybe for desktop
-- File structure
-- Change password
-- Token
-- Change on first log in unless CHANGE_ON_FIRST_LOGIN is N
-- User CRUD
 
-
+Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.
 
 ### Plans for upcoming week (round robin) - update above round robin
 ****** DEFAULT AGENDA ******
