@@ -5,6 +5,7 @@ Below are some possible coding options.  Each item should have an issue unless n
 - Add "Update" and "QR Code" buttons to FE.  
 - Remove side bar for mobile when click on order, maybe for desktop (no issue)
 - Error handling: duplicate order
+- Route to login page if not logged in
 - File structure
 - Change password
 - Token refresh
