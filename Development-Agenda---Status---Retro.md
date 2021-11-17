@@ -105,8 +105,8 @@ Merritt
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
 
 Rachel 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Accomplished: Updated auto-seed db script
+- Agenda topic (questions, roadblocks, help requests, topics, demo): Did I do it right???
 
 ### Review Issues
 
