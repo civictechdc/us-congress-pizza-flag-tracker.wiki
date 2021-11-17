@@ -108,8 +108,13 @@ Rachel
 - Accomplished:
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
 
-### Review Issues xxx
-Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
+### Review Issues
+
+================================================================================
+
+CLICK [HERE](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
+
+================================================================================
 
 ### Agenda (decide at meeting) 
 ### Code
