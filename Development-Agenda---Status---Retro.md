@@ -89,8 +89,10 @@ Thad
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
 
 Ethan 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo): 
+- Accomplished: Refactoring, fixed tests to adjust for change in order status being added and change to how items are turned to json
+- Agenda topic (questions, roadblocks, help requests, topics, demo):
+  - Code!
+  - Demo Merrit's scan 
 
 Terence
 - Accomplished:
