@@ -122,8 +122,13 @@ Round robin for coding proposals, then code
 
 ### Plans for upcoming week (round robin) - update above round robin
 
-XXXX NOTE:
-XXXX UPDATE SECTION ABOVE THAT INCLUDES TASKS COMPLETED AND AGENDA TOPICS XXXX
+- Aaron:
+- Ethan:
+- Merrit:
+- Rachel:
+- Rajinder:
+- Terence:
+- Thad:
 
 ### Retro (round robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
