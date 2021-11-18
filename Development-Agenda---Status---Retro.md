@@ -77,40 +77,43 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) 
 (Determine order using Mob Timer)
 
 Juan: 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Accomplished: Worked with Rajinder on the back end dictionary.
+- Agenda topic (questions, roadblocks, help requests, topics, demo): None.
 
 Rajinder 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Accomplished: PR for the status that Ethan was going to review.
+- Agenda topic (questions, roadblocks, help requests, topics, demo): None.
 
 Thad 
-- Accomplished:
+- Accomplished: Got Heroku working again. 
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
+  - Quickly talk about that Heroku blocker.
+  - Talk about the front end style approach.
 
 Ethan 
-- Accomplished: Refactoring, fixed tests to adjust for change in order status being added and change to how items are turned to json
+- Accomplished: Refactoring, fixed tests to adjust for change in order status being added and change to how items are turned to json. Added environmental variables. Updated Heroku.
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
   - Code!
   - Demo Merrit's scan 
   - Q on lint
 
 Terence
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Accomplished: Researched flask logging for transactions/triggers.
+- Agenda topic (questions, roadblocks, help requests, topics, demo): None.
 
 Aaron
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
+- Accomplished: UI and style changes. 
+- Agenda topic (questions, roadblocks, help requests, topics, demo): Run through merge pull request about the status dictionary. See what the response is.
 
 Merritt 
 - Accomplished:
   - set up basic scan page
+  - 
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
   - none atm
 
 Rachel 
-- Accomplished: Updated auto-seed db script
+- Accomplished: Updated auto-seed db script. 
 - Agenda topic (questions, roadblocks, help requests, topics, demo): Did I do it right???
 
 ### Review Issues
@@ -122,6 +125,10 @@ CLICK [HERE](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues)
 ================================================================================
 
 ### Agenda (decide at meeting) 
+Thad: {Heroku blockers.
+Manage CSS on the front end.}
+Aaron: Back end status.
+
 ### Code
 Round robin for coding proposals, then code
 
