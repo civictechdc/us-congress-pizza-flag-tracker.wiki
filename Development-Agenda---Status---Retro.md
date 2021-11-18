@@ -93,6 +93,7 @@ Ethan
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
   - Code!
   - Demo Merrit's scan 
+  - Q on lint
 
 Terence
 - Accomplished:
