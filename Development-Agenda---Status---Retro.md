@@ -105,7 +105,9 @@ Aaron
 
 Merritt 
 - Accomplished:
+  - set up basic scan page
 - Agenda topic (questions, roadblocks, help requests, topics, demo):
+  - none atm
 
 Rachel 
 - Accomplished: Updated auto-seed db script
