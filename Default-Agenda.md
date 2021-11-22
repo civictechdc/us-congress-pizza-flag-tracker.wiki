@@ -6,50 +6,26 @@
 ### Review Pull Requests xxx
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) and [here](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls)
 
-### Round Robin
-(Determine order using Mob Timer)
-
-Juan: 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
-
-Rajinder 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): 
-
-Thad 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
-
-Ethan 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo): 
-
-Terence
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
-
-Aaron
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
-
-Merritt 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
-
-Rachel 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
-
 ### Review Issues
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
 
-### Agenda (decide at meeting) 
-### Code
-Round robin for coding proposals, then code
+### Accomplised - Round Robin
+- Juan:
+- Rajinder:
+- Thad:
+- Ethan:
+- Terence:
+- Aaron:
+- Merritt:
+- Rachel:
 
+### Coding Options
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.
+
+### Agenda Topics
+- Round Robin suggestions
+- Coding
+
 
 ### Plans for upcoming week (round robin)
 
@@ -63,7 +39,6 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Co
 
 ### Retro (round robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
-https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Design-Discussion-for-App-Structure
 
 - Thad:
 - Rajinder:
