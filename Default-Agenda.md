@@ -64,4 +64,13 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Co
 ### Retro (round robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Design-Discussion-for-App-Structure
+
+- Thad:
+- Rajinder:
+- Terence:
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan:
+
 ```
