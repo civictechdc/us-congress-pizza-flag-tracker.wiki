@@ -1,11 +1,14 @@
+
+=================================================================
+
 ## Nov 24, 2021
 
 ### Review Pull Requests xxx
 - https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
 - https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls
 
-### Review Issues
-- https://github.com/codefordc/us-congress-pizza-flag-tracker/issues
+### Review Zenhub In Progress
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Accomplised - Round Robin
 - Juan:
@@ -24,6 +27,8 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Co
 - Round Robin suggestions
 - Coding
 
+### Review Zenhub Assigned and Needs Assignments
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Plans for upcoming week (round robin)
 
@@ -46,9 +51,7 @@ Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?
 - Rachel:
 - Juan:
 
-### What to do differently next time (from retro):
-
-
+### What to do differently next time (from above):
 
 ==================================================
 ## Nov 17, 2021
