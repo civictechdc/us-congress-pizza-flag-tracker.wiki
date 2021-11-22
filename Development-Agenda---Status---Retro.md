@@ -1,74 +1,56 @@
-# Default Agenda
-(include below line to make it easy to find)
-==================================================
-## Mon dd, yyyy
+## Nov 24, 2021
 
 ### Review Pull Requests xxx
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) and [here](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls)
 
-****** DEFAULT AGENDA ******
-### Round Robin
-(Determine order using Mob Timer)
-
-Juan: 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
-
-Rajinder 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
-- Plan (at end of meeting): 
-
-****** DEFAULT AGENDA ******
-Thad 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
-
-Ethan 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo): 
-
-****** DEFAULT AGENDA ******
-Terence
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
-
-Aaron
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
-
-****** DEFAULT AGENDA ******
-Merritt 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
-
-Rachel 
-- Accomplished:
-- Agenda topic (questions, roadblocks, help requests, topics, demo):
-
-****** DEFAULT AGENDA ******
-### Review Issues xxx
+### Review Issues
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
 
-### Agenda (decide at meeting) 
-### Code
-Round robin for coding proposals, then code
+### Accomplised - Round Robin
+- Juan:
+- Rajinder:
+- Thad:
+- Ethan:
+- Terence:
+- Aaron:
+- Merritt:
+- Rachel:
 
+### Coding Options
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.
+
+### Agenda Topics
+- Round Robin suggestions
+- Coding
+
 
 ### Plans for upcoming week (round robin)
 
-XXXX NOTE:
-XXXX UPDATE SECTION ABOVE THAT INCLUDES TASKS COMPLETED XXXX
-
-****** DEFAULT AGENDA ******
+- Thad:
+- Rajinder:
+- Terence:
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan:
 
 ### Retro (round robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
-https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Design-Discussion-for-App-Structure
+
+- Thad:
+- Rajinder:
+- Terence:
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan:
+
+### What to do differently next time (from retro):
+
+
 
 ==================================================
-## Nov 17, 2921
+## Nov 17, 2021
 
 ### Review Pull Requests xxx
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) and [here](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls)
