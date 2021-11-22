@@ -1,6 +1,6 @@
 ## Nov 24, 2021
 
-### Review Pull Requests xxx
+### Review Pull Requests
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) and [here](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls)
 
 ### Review Issues
