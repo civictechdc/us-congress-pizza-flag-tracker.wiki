@@ -4,10 +4,11 @@
 ## Mon dd, yyyy
 
 ### Review Pull Requests xxx
-Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls) and [here](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls)
+- https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
+- https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls
 
 ### Review Issues
-Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/issues) 
+- https://github.com/codefordc/us-congress-pizza-flag-tracker/issues
 
 ### Accomplised - Round Robin
 - Juan:
