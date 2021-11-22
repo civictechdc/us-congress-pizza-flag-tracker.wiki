@@ -10,6 +10,9 @@
 ### Review Issues
 - https://github.com/codefordc/us-congress-pizza-flag-tracker/issues
 
+### Review Zenhub In Progress
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+
 ### Accomplised - Round Robin
 - Juan:
 - Rajinder:
@@ -27,6 +30,8 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Co
 - Round Robin suggestions
 - Coding
 
+### Review Zenhub Assigned and Needs Assignments
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Plans for upcoming week (round robin)
 
