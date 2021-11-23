@@ -14,11 +14,11 @@ If you have not created your Python or Conda env, see below.
 
 **Python:**
 
-    python3 -m venv myenv
-    
-    *OR*
-
     ./init_python.sh  # will also give you the option to call scripts to execute other steps
+
+***         OR***
+
+    python3 -m venv myenv
 
 **Conda:**
 
