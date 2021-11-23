@@ -1,69 +1,75 @@
 # Local Deployment
 
-## Conda Environment
 
-Read this section if you are using Conda.
+## Create .env
 
-If you have not created the conda environment for this project:
+**If you have not customized .env** then copy .env.example to .env
 
-    conda create --name myenv 
+**If you have customized .env** look to see if there are any changes to .env.example
 
-If the conda environment has been created:
+## Create Conda or Python Environment
 
-    conda activate myenv
-    
-Skip next section, go to section on pip install
-    
 
-## Python Environment without Conda
-    
-Read this section if you are not using Conda.
+If you have not created your Python or Conda env, see below.
 
-If you have not created a Python environment for this project:
+**Python:**
 
     python3 -m venv myenv
     
+    *OR*
 
-Then:
+    ./init_python.sh  # will also give you the option to call scripts to execute other steps
+
+**Conda:**
+
+    conda create --name myenv         
+
+    *OR*
+
+    ./init_conda.sh  # will also give you the option to call scripts to execute other steps
+
+## Activate Python or Conda
     
+**Python:**
+
     source myenv/bin/activate
+
+    *OR*
+
+    ./refresh_python.sh  # will also call scripts to execute other steps
+
+**Conda:**
+
+    conda activate myenv
+
+    *OR*
+
+    ./refresh_conda.sh  # will also call scripts to execute other steps
     
 ## pip install
     
+    pip install -r requirements.txt
 
-    pip install -r requirements.txt 
+    *OR*
+
+    ./refresh.sh  # will also call scripts to execute other steps 
 
 ***Note: if this takes more than about 5 minutes, you can use alternative below***. See https://stackoverflow.com/questions/65122957/resolving-new-pip-backtracking-runtime-issue for one article on the issue.
   
     pip install -r requirements.txt --use-deprecated=legacy-resolver (faster)
      
             
+## Create/Upgrade the Database:
 
-## Create .env
-Copy .env.example to .env
 
-## Creating the Database:
+    DEBUG=True FLASK_APP=app.py flask db upgrade
+    DEBUG=True FLASK_APP=app.py flask populate-db
 
-```
-rm -rf migrations
-rm flag*.db
-DEBUG=True FLASK_APP=app.py flask db init
-DEBUG=True FLASK_APP=app.py flask db migrate
-DEBUG=True FLASK_APP=app.py flask db upgrade
-DEBUG=True FLASK_APP=app.py flask init-db
-cp flag.db flagtests.db
-```
-
-*or run the restart script*
-```
-./restart.sh
-```
-
-After the database has been created:
+## Start the server
 
     FLASK_APP=app.py FLASK_ENV=development flask run
     
-*or run the run script*S    
+*or run the run script*    
 ```
 ./run.sh
 ```
