@@ -7,6 +7,10 @@
 
 **If you have customized .env** look to see if there are any changes to .env.example
 
+## Set Permissions of Shell Scripts
+From the Mac or git bash terminal:
+    chmod 777 *.sh
+
 ## Create Conda or Python Environment
 
 
