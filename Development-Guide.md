@@ -16,43 +16,45 @@ If you have not created your Python or Conda env, see below.
 
     ./init_python.sh  # will also give you the option to call scripts to execute other steps
 
-***         OR***
+=>            ***OR***
 
     python3 -m venv myenv
 
 **Conda:**
 
-    conda create --name myenv         
-
-    *OR*
-
     ./init_conda.sh  # will also give you the option to call scripts to execute other steps
+
+=>            ***OR***
+
+    conda create --name myenv         
 
 ## Activate Python or Conda
     
 **Python:**
 
+    ./refresh_python.sh  # will also call scripts to execute other steps
+
+=>            ***OR***
+
     source myenv/bin/activate
 
-***OR***
-
-    ./refresh_python.sh  # will also call scripts to execute other steps
 
 **Conda:**
 
+    ./refresh_conda.sh  # will also call scripts to execute other steps
+
+=>            ***OR***
+
     conda activate myenv
 
-    *OR*
-
-    ./refresh_conda.sh  # will also call scripts to execute other steps
     
 ## pip install
     
-    pip install -r requirements.txt
-
-    *OR*
-
     ./refresh.sh  # will also call scripts to execute other steps 
+
+=>            ***OR***
+
+    pip install -r requirements.txt
 
 ***Note: if this takes more than about 5 minutes, you can use alternative below***. See https://stackoverflow.com/questions/65122957/resolving-new-pip-backtracking-runtime-issue for one article on the issue.
   
@@ -61,19 +63,17 @@ If you have not created your Python or Conda env, see below.
             
 ## Create/Upgrade the Database:
 
-
     DEBUG=True FLASK_APP=app.py flask db upgrade
     DEBUG=True FLASK_APP=app.py flask populate-db
 
 ## Start the server
 
+    ./run.sh
+
+=>            ***OR***
+
     FLASK_APP=app.py FLASK_ENV=development flask run
     
-*or run the run script*    
-```
-./run.sh
-```
-
 ## Log In
 
 Accounts are auto populated with default passwords.  Accounts for federal offices include their accounts include FED-HOSS, FED-ADMIN, FED-AOC, FED-MAIL, FED-HOSS-ADMIN, FED-AOC-ADMIN, and FED-MAIL-ADMIN.  Accounts for state offices are in the form NY-02 and NY-02-ADMIN.  The password is the username plus -1010 (e.g., NY-02-1010).  See security for what these accounts are authorized to do.
