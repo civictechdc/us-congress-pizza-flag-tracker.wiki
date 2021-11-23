@@ -34,7 +34,7 @@ If you have not created your Python or Conda env, see below.
 
     source myenv/bin/activate
 
-    *OR*
+***OR***
 
     ./refresh_python.sh  # will also call scripts to execute other steps
 
