@@ -27,6 +27,9 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Co
 
 ### Agenda Topics
 - Round Robin suggestions
+  - is providing status dict with response.order.data worthwhile?  in my current PR, status dict is called separately once when
+    user gets to the ScanOrder view, but doesn't get called on subsequent rerenders; only gets called if the page is
+    reloaded. 
 - Coding
 
 ### Review Zenhub Assigned and Needs Assignments
