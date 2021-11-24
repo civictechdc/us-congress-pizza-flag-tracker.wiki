@@ -52,9 +52,15 @@ If you have not created your Python or Conda env, see below.
     conda activate myenv
 
     
-## pip install
-    
-    ./refresh.sh  # will also call scripts to execute other steps 
+## pip install 
+
+=>            ***RECOMMENDED**
+
+    ./refresh.sh # will also give option to execute other steps
+
+=>            ***OR***
+
+    ./refresh_pip_install.sh  
 
 =>            ***OR***
 
@@ -67,8 +73,20 @@ If you have not created your Python or Conda env, see below.
             
 ## Create/Upgrade the Database:
 
+    ./refresh_db_upgrade.sh 
+
+=>            ***OR***
+
     DEBUG=True FLASK_APP=app.py flask db upgrade
-    DEBUG=True FLASK_APP=app.py flask populate-db
+
+## Populating Seed Data:
+
+    ./populate_seed_data.sh 
+
+
+=>            ***OR***
+
+    python3 populate_seed_data.py
 
 ## Start the server
 
@@ -77,7 +95,15 @@ If you have not created your Python or Conda env, see below.
 =>            ***OR***
 
     FLASK_APP=app.py FLASK_ENV=development flask run
-    
+
+## Migrating/Making Model Changes
+
+After making changes to one or more models:
+
+./refresh_model_migrate.sh
+
+This should work great for new tables and new columns but may be problematic if you are renaming/dropping tables or columns.
+
 ## Log In
 
 Accounts are auto populated with default passwords.  Accounts for federal offices include their accounts include FED-HOSS, FED-ADMIN, FED-AOC, FED-MAIL, FED-HOSS-ADMIN, FED-AOC-ADMIN, and FED-MAIL-ADMIN.  Accounts for state offices are in the form NY-02 and NY-02-ADMIN.  The password is the username plus -1010 (e.g., NY-02-1010).  See security for what these accounts are authorized to do.
