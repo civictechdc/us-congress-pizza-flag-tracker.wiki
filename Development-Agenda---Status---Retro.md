@@ -31,6 +31,7 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Co
     user gets to the ScanOrder view, but doesn't get called on subsequent rerenders; only gets called if the page is
     reloaded. 
 - Coding
+  - EditOrder and ScanOrder changes are being sent to backend but not currently updating backend
 
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
