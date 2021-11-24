@@ -18,6 +18,8 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Terence:
 - Aaron:
 - Merritt:
+  - set up basic framework for view when user "scans" a QR code and wants to increment status once
+  - added ACTIVE_STATUS (OPEN, CLOSED, CANCELLED) and STATUS_CODE (description abbrs) to Backend 
 - Rachel:
 
 ### Coding Options
