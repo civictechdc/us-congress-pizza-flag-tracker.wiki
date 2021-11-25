@@ -1,7 +1,7 @@
 
 =================================================================
 
-## Nov 24, 2021
+## Dec 1, 2021
 
 ### Review Pull Requests xxx
 - https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
@@ -59,6 +59,12 @@ Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?
 - Juan:
 
 ### What to do differently next time (from above):
+
+=================================================================
+
+## Nov 24, 2021
+
+### Holiday
 
 ==================================================
 ## Nov 17, 2021
