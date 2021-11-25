@@ -64,7 +64,7 @@ Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?
 
 ## Nov 24, 2021
 
-### Holiday
+### Weekly Meeting adjourned - Thanksgiving Holiday
 
 ==================================================
 ## Nov 17, 2021
