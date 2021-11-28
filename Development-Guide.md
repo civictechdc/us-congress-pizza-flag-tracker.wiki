@@ -7,11 +7,12 @@
 
 ## Step 2 - Configure .env
 
-**If you have not customized .env** then copy .env.example to .env
+* If you have customized .env look to see if there are any changes to .env.example
+* If you have not customized .env then copy .env.example to .env
 
     cp .env.example
 
-**If you have customized .env** look to see if there are any changes to .env.example
+
 
 ## Step 3 Set Permissions of Shell Scripts
 From the Mac or git bash terminal:
@@ -22,101 +23,25 @@ From the Mac or git bash terminal:
 When you are setting up a new environment or working / creating a branch for the first time, execute ./init_python.sh or ./init_condia.sh.  The script also asks you if you want to run the next applicable script.
 
 **Primary Scripts**
+### ### 
+| Script |Purpose | Note |
+| ------ |------- | ----- | 
+| ./init_python.sh <br/>==== or ====<br/> ./init_conda.sh | Creates a python or conda environment and calls refresh_python or refresh_conda.sh |
+| ./refresh_python.sh or react_conda.sh | Activates python or conda environment and gives option to run ./refresh.sh.   IF PIP INARL TAKES MORE THAN 5 MINUTES, SEE NOTE IN SCRIPT.  | ./init_python or ./init_react runs one of these scripts.
+| ./refresh.sh | After running refresh_pip_install.sh provides option to run each auxillary script listed below and ./run.sh | ./refresh.sh automatically runs this script | Automatically run by ./refresh_python.sh or ./refresh_conda.sh |
+| ./run.sh |  Automatically run by ./refresh.sh |
 
-| Script | Purpose | Alternative |
-| ------ |-----| ------ |
-| ./init_python.sh <br/>==== or ====<br/> ./init_conda.sh | - Creates a python or conda environment and calls refresh_python or refresh_conda.sh |
-| ./refresh_python.sh or react_conda.sh | Activates python or conda environment and gives option to run ./refresh.sh |
-| ./refresh.sh | After running refresh_pip_insta..sh provides option to run each auxillary script listed below and ./run.sh||
-| ./run.sh | |
-
-**Auxilairry Scripts**
+**Auxilairy Scripts**
 
 These scripts are automatically run from ./refresh.sh and can also be run individually.
 
-| Script | Purpose | Alternative |
-| ------ |-----| ------ |
-| ./refresh_pip_install.sh |
+| Script | Purpose |
+| ------ | ----- | 
+| ./refresh_pip_install.sh | IF THIS TAKES MORE THAN 5 MINUTES, SEE NOTE IN SCRIPT |
 | ./refresh_db_upgrade.sh |
 | ./populate_seed_data.sh |
 
-    ./init_python.sh  # will also give you the option to call scripts to execute other steps
-
-=>            ***OR***
-
-    python3 -m venv myenv
-
-**Conda:**
-
-    ./init_conda.sh  # will also give you the option to call scripts to execute other steps
-
-=>            ***OR***
-
-    conda create --name myenv         
-
-## Activate Python or Conda
     
-**Python:**
-
-    ./refresh_python.sh  # will also call scripts to execute other steps
-
-=>            ***OR***
-
-    source myenv/bin/activate
-
-
-**Conda:**
-
-    ./refresh_conda.sh  # will also call scripts to execute other steps
-
-=>            ***OR***
-
-    conda activate myenv
-
-    
-## pip install 
-
-=>            ***RECOMMENDED**
-
-    ./refresh.sh # will also give option to execute other steps
-
-=>            ***OR***
-
-    ./refresh_pip_install.sh  
-
-=>            ***OR***
-
-    pip install -r requirements.txt
-
-***Note: if this takes more than about 5 minutes, you can use alternative below***. See https://stackoverflow.com/questions/65122957/resolving-new-pip-backtracking-runtime-issue for one article on the issue.
-  
-    pip install -r requirements.txt --use-deprecated=legacy-resolver (faster)
-     
-            
-## Create/Upgrade the Database:
-
-    ./refresh_db_upgrade.sh 
-
-=>            ***OR***
-
-    DEBUG=True FLASK_APP=app.py flask db upgrade
-
-## Populating Seed Data:
-
-    ./populate_seed_data.sh 
-
-
-=>            ***OR***
-
-    python3 populate_seed_data.py
-
-## Start the server
-
-    ./run.sh
-
-=>            ***OR***
-
-    FLASK_APP=app.py FLASK_ENV=development flask run
 
 ## Migrating/Making Model Changes
 
