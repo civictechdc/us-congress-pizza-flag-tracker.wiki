@@ -1,7 +1,11 @@
-# Local Deployment
+# Local Deployment with Scripts
 
+## Step 1 - git clone and/or checkout branch
 
-## Step 1 - Create .env
+* Clone this repository
+* Checkout a new branch if you are making changes
+
+## Step 2 - Configure .env
 
 **If you have not customized .env** then copy .env.example to .env
 
@@ -9,16 +13,15 @@
 
 **If you have customized .env** look to see if there are any changes to .env.example
 
-## 1. Set Permissions of Shell Scripts
+## Step 3 Set Permissions of Shell Scripts
 From the Mac or git bash terminal:
     chmod 777 *.sh
 
-## Create Conda or Python Environment
+## Step 4 - Excude Scripts
 
-
-If you have not created your Python or Conda env, see below.
-
-**Python:**
+|A|B|
+-----
+|C|D|
 
     ./init_python.sh  # will also give you the option to call scripts to execute other steps
 
