@@ -24,12 +24,12 @@ When you are setting up a new environment or working / creating a branch for the
 
 **Primary Scripts**
 ### ### 
-| Script |Purpose | Note |
-| ------ |------- | ----- | 
-| ./init_python.sh <br/>==== or ====<br/> ./init_conda.sh | Creates a python or conda environment and calls refresh_python or refresh_conda.sh |
-| ./refresh_python.sh or react_conda.sh | Activates python or conda environment and gives option to run ./refresh.sh.   IF PIP INARL TAKES MORE THAN 5 MINUTES, SEE NOTE IN SCRIPT.  | ./init_python or ./init_react runs one of these scripts.
-| ./refresh.sh | After running refresh_pip_install.sh provides option to run each auxillary script listed below and ./run.sh | ./refresh.sh automatically runs this script | Automatically run by ./refresh_python.sh or ./refresh_conda.sh |
-| ./run.sh |  Automatically run by ./refresh.sh | Automatically run by ./refresh.sh |
+| Script |Purpose | Note | When to Use |
+| ------ |------- | ---- | ----------- |
+| ./init_python.sh <br/>==== or ====<br/> ./init_conda.sh | Creates a python or conda environment and calls refresh_python or refresh_conda.sh | | Newly cloned repo, new branch, or checking out branch for first time |
+| ./refresh_python.sh or refresh_conda.sh | Activates python or conda environment and gives option to run ./refresh.sh.   IF PIP INSTALL STEP TAKES MORE THAN 5 MINUTES, SEE NOTE IN SCRIPT.  | ./init_python or ./init_react runs one of these scripts. |  Wrong or no env activated |
+| ./refresh.sh | After running refresh_pip_install.sh provides option to run each auxillary script listed below and ./run.sh | Automatically run by ./refresh_python.sh or ./refresh_conda.sh | New code pulled from github |
+| ./run.sh |  Automatically run by ./refresh.sh | | Server is not started |
 
 **Auxilairy Scripts**
 
@@ -41,9 +41,23 @@ These scripts are automatically run from ./refresh.sh and can also be run indivi
 | ./refresh_db_upgrade.sh |
 | ./populate_seed_data.sh |
 
-    
+To do the same without the scripts:
+```
+======================
+source myenv/bin/activate
+python3 -m venv myenv
 
-## Migrating/Making Model Changes
+        OR
+
+conda create --name myenv
+conda activate myenv
+=======================
+pip install -r requirements.txt
+DEBUG=True FLASK_APP=app.py flask db upgrade
+python3 populate_seed_data.py
+FLASK_APP=app.py FLASK_ENV=development flask runFLASK_APP=app.py FLASK_ENV=development flask db migrate(myenv)     
+
+# Migrating/Making Model Changes
 
 After making changes to one or more models:
 
