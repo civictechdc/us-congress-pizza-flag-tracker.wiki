@@ -18,6 +18,7 @@ From the Mac or git bash terminal:
 
 ## Step 4 - Execute Scripts
 <br/>
+
 **Primary Scripts**
 
 | Script |Purpose | Note | When to Use |
@@ -28,6 +29,7 @@ From the Mac or git bash terminal:
 | ./run.sh | | AUTOMATICALLY run by ./refresh.sh | Server is not started |
 
 <br/>
+
 **Auxiliary Scripts**
 
 These scripts are automatically run from ./refresh.sh and can also be run individually.
