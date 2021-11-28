@@ -29,6 +29,7 @@ From the Mac or git bash terminal:
 | ./run.sh | | AUTOMATICALLY run by ./refresh.sh | Server is not started |
 
 
+
 **Auxiliary Scripts**
 
 These scripts are automatically run from ./refresh.sh and can also be run individually.
