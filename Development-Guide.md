@@ -54,7 +54,9 @@ conda activate myenv
 pip install -r requirements.txt
 DEBUG=True FLASK_APP=app.py flask db upgrade
 python3 populate_seed_data.py
-FLASK_APP=app.py FLASK_ENV=development flask runFLASK_APP=app.py FLASK_ENV=development flask db migrate(myenv)     
+FLASK_APP=app.py FLASK_ENV=development flask run
+FLASK_APP=app.py FLASK_ENV=development flask db migrate
+```
 
 # Migrating/Making Model Changes
 
