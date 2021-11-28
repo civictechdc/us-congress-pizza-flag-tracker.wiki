@@ -1,5 +1,7 @@
 # Local Deployment with Scripts
 
+***The first time you pull from main after ethan/refreshtoken has been incorporated, rm flag.db and rm any files in migrations/versions before you pull from main.  If you have already pulled from main do git status and remove any untracked files in migratons/versions.***
+
 ## Step 1 - git clone and/or checkout branch
 
 * Clone this repository
