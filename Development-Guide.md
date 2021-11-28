@@ -1,13 +1,13 @@
 # Local Deployment
 
 
-## Create .env
+## 1. Create .env
 
 **If you have not customized .env** then copy .env.example to .env
 
 **If you have customized .env** look to see if there are any changes to .env.example
 
-## Set Permissions of Shell Scripts
+## 1. Set Permissions of Shell Scripts
 From the Mac or git bash terminal:
     chmod 777 *.sh
 
