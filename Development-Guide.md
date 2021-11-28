@@ -17,11 +17,28 @@
 From the Mac or git bash terminal:
     chmod 777 *.sh
 
-## Step 4 - Excude Scripts
+## Step 4 - Execute Scripts
 
-| A | B |
-| ====== |======|
-| C|D |
+When you are setting up a new environment or working / creating a branch for the first time, execute ./init_python.sh or ./init_condia.sh.  The script also asks you if you want to run the next applicable script.
+
+**Primary Scripts**
+
+| Script | Purpose | Alternative |
+| ------ |-----| ------ |
+| ./init_python.sh <br/>==== or ====<br/> ./init_conda.sh | - Creates a python or conda environment and calls refresh_python or refresh_conda.sh |
+| ./refresh_python.sh or react_conda.sh | Activates python or conda environment and gives option to run ./refresh.sh |
+| ./refresh.sh | After running refresh_pip_insta..sh provides option to run each auxillary script listed below and ./run.sh||
+| ./run.sh | |
+
+**Auxilairry Scripts**
+
+These scripts are automatically run from ./refresh.sh and can also be run individually.
+
+| Script | Purpose | Alternative |
+| ------ |-----| ------ |
+| ./refresh_pip_install.sh |
+| ./refresh_db_upgrade.sh |
+| ./populate_seed_data.sh |
 
     ./init_python.sh  # will also give you the option to call scripts to execute other steps
 
