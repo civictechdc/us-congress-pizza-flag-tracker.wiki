@@ -18,7 +18,9 @@ From the Mac or git bash terminal:
 
 ## Step 4 - Execute Scripts
 
+
 **Primary Scripts**
+
 | Script |Purpose | Note | When to Use |
 | ------ |------- | ---- | ----------- |
 | ./init_python.sh <br/>==== or ====<br/> ./init_conda.sh | Creates a python or conda environment and calls refresh_python.sh or refresh_conda.sh | | Newly cloned repo, new branch, or checking out branch for first time |
@@ -27,7 +29,7 @@ From the Mac or git bash terminal:
 | ./run.sh | | AUTOMATICALLY run by ./refresh.sh | Server is not started |
 
 
-**Auxilliary Scripts**
+**Auxiliary Scripts**
 
 These scripts are automatically run from ./refresh.sh and can also be run individually.
 
