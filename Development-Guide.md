@@ -57,6 +57,10 @@ python3 populate_seed_data.py
 FLASK_APP=app.py FLASK_ENV=development flask run
 FLASK_APP=app.py FLASK_ENV=development flask db migrate
 ```
+# Logging In
+
+Accounts are auto populated with default passwords.  Accounts for federal offices include their accounts include FED-HOSS, FED-ADMIN, FED-AOC, FED-MAIL, FED-HOSS-ADMIN, FED-AOC-ADMIN, and FED-MAIL-ADMIN.  Accounts for state offices are in the form NY-02 and NY-02-ADMIN.  The password is the username plus -1010 (e.g., NY-02-1010).  See security for what these accounts are authorized to do.
+
 
 # Migrating/Making Model Changes
 
@@ -65,10 +69,6 @@ After making changes to one or more models:
 ./refresh_model_migrate.sh
 
 This should work great for new tables and new columns but may be problematic if you are renaming/dropping tables or columns.
-
-## Log In
-
-Accounts are auto populated with default passwords.  Accounts for federal offices include their accounts include FED-HOSS, FED-ADMIN, FED-AOC, FED-MAIL, FED-HOSS-ADMIN, FED-AOC-ADMIN, and FED-MAIL-ADMIN.  Accounts for state offices are in the form NY-02 and NY-02-ADMIN.  The password is the username plus -1010 (e.g., NY-02-1010).  See security for what these accounts are authorized to do.
 
 # Security
 When fully implemented:
