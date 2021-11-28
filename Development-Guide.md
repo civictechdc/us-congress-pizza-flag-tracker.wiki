@@ -19,9 +19,9 @@ From the Mac or git bash terminal:
 
 ## Step 4 - Excude Scripts
 
-A|B
-=========
-C|D
+| A | B |
+| ====== |======|
+| C|D |
 
     ./init_python.sh  # will also give you the option to call scripts to execute other steps
 
