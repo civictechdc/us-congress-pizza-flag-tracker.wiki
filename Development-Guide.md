@@ -29,7 +29,7 @@ When you are setting up a new environment or working / creating a branch for the
 | ./init_python.sh <br/>==== or ====<br/> ./init_conda.sh | Creates a python or conda environment and calls refresh_python or refresh_conda.sh |
 | ./refresh_python.sh or react_conda.sh | Activates python or conda environment and gives option to run ./refresh.sh.   IF PIP INARL TAKES MORE THAN 5 MINUTES, SEE NOTE IN SCRIPT.  | ./init_python or ./init_react runs one of these scripts.
 | ./refresh.sh | After running refresh_pip_install.sh provides option to run each auxillary script listed below and ./run.sh | ./refresh.sh automatically runs this script | Automatically run by ./refresh_python.sh or ./refresh_conda.sh |
-| ./run.sh |  Automatically run by ./refresh.sh |
+| ./run.sh |  Automatically run by ./refresh.sh | Automatically run by ./refresh.sh |
 
 **Auxilairy Scripts**
 
