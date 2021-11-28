@@ -27,8 +27,8 @@ When you are setting up a new environment or working / creating a branch for the
 | Script |Purpose | Note | When to Use |
 | ------ |------- | ---- | ----------- |
 | ./init_python.sh <br/>==== or ====<br/> ./init_conda.sh | Creates a python or conda environment and calls refresh_python or refresh_conda.sh | | Newly cloned repo, new branch, or checking out branch for first time |
-| ./refresh_python.sh or refresh_conda.sh | Activates python or conda environment and gives option to run ./refresh.sh.   IF PIP INSTALL STEP TAKES MORE THAN 5 MINUTES, SEE NOTE IN SCRIPT.  | AUTOMATICALLY RUN BY ./init_python or ./init_react |  Wrong or no env activated |
-| ./refresh.sh | After running refresh_pip_install.sh provides option to run each auxillary script listed below and ./run.sh | AUTOMATICALLY run by ./refresh_python.sh <br/>==== or ====<br/> ./refresh_conda.sh | New code pulled from github |
+| ./refresh_python.sh <br/>==== or ====<br/> ./refresh_conda.sh refresh_conda.sh | Activates python or conda environment and gives option to run ./refresh.sh.   IF PIP INSTALL STEP TAKES MORE THAN 5 MINUTES, SEE NOTE IN SCRIPT.  | AUTOMATICALLY RUN BY ./init_python or ./init_react |  Wrong or no env activated |
+| ./refresh.sh | After running refresh_pip_install.sh provides option to run each auxillary script listed below and ./run.sh | AUTOMATICALLY run by ./refresh_python.sh | New code pulled from github |
 | ./run.sh | | AUTOMATICALLY run by ./refresh.sh | Server is not started |
 
 **Auxilairy Scripts**
