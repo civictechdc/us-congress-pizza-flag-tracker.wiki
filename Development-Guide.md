@@ -20,8 +20,6 @@ From the Mac or git bash terminal:
 
 ## Step 4 - Execute Scripts
 
-When you are setting up a new environment or working / creating a branch for the first time, execute ./init_python.sh or ./init_condia.sh.  The script also asks you if you want to run the next applicable script.
-
 **Primary Scripts**
 ### ### 
 | Script |Purpose | Note | When to Use |
