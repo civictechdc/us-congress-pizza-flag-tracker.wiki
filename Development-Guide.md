@@ -12,8 +12,6 @@
 
     cp .env.example
 
-
-
 ## Step 3 Set Permissions of Shell Scripts
 From the Mac or git bash terminal:
     chmod 777 *.sh
@@ -21,7 +19,6 @@ From the Mac or git bash terminal:
 ## Step 4 - Execute Scripts
 
 **Primary Scripts**
-### ### 
 | Script |Purpose | Note | When to Use |
 | ------ |------- | ---- | ----------- |
 | ./init_python.sh <br/>==== or ====<br/> ./init_conda.sh | Creates a python or conda environment and calls refresh_python.sh or refresh_conda.sh | | Newly cloned repo, new branch, or checking out branch for first time |
@@ -29,7 +26,8 @@ From the Mac or git bash terminal:
 | ./refresh.sh | After running refresh_pip_install.sh provides option to run each auxillary script listed below and ./run.sh | AUTOMATICALLY run by ./refresh_python.sh | New code pulled from github |
 | ./run.sh | | AUTOMATICALLY run by ./refresh.sh | Server is not started |
 
-**Auxilairy Scripts**
+
+**Auxilliary Scripts**
 
 These scripts are automatically run from ./refresh.sh and can also be run individually.
 
