@@ -4,6 +4,7 @@
 ## Step 1 - Create .env
 
 **If you have not customized .env** then copy .env.example to .env
+
   cp .env.example
 
 **If you have customized .env** look to see if there are any changes to .env.example
