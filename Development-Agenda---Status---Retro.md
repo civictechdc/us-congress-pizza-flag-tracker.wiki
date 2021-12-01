@@ -19,7 +19,8 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Aaron:
 - Merritt:
   - set up basic framework for view when user "scans" a QR code and wants to increment status once
-  - added ACTIVE_STATUS (OPEN, CLOSED, CANCELLED) and STATUS_CODE (description abbrs) to Backend 
+  - added ACTIVE_STATUS (OPEN, CLOSED, CANCELLED) and STATUS_CODE (description abbrs) to Backend
+  - fixed EditOrder and ScanOrder changes being sent to backend but not updating backend
 - Rachel:
 
 ### Coding Options
@@ -27,11 +28,9 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Co
 
 ### Agenda Topics
 - Round Robin suggestions
-  - is providing status dict with response.order.data worthwhile?  in my current PR, status dict is called separately once when
-    user gets to the ScanOrder view, but doesn't get called on subsequent rerenders; only gets called if the page is
-    reloaded. 
+  - is providing statuses definition table with response.order.data worthwhile?  in my current PR, statuses are called separately once when
+    user gets to the ScanOrder view, but doesn't get called on subsequent rerenders; only gets called if the page is reloaded. 
 - Coding
-  - EditOrder and ScanOrder changes are being sent to backend but not currently updating backend
 
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
