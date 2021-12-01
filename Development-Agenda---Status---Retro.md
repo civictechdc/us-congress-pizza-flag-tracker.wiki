@@ -41,7 +41,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Rajinder:
 - Terence:
 - Merritt:
-  - polish QR view  (clean up buttons, handle save confirmation / prevent accidental double click, handle setting Cancel status)
+  - polish QR view  (clean up buttons, handle save confirmation / prevent accidental double click, handle setting Cancel status, separate non-std lifecycle statuses out before calculating nextStatus)
 - Aaron:
 - Rachel:
 - Juan:
