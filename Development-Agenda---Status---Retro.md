@@ -3,7 +3,7 @@
 
 ## Dec 1, 2021
 
-### Review Pull Requests xxx
+### Review Pull Requests
 - https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
 - https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls
 
@@ -15,6 +15,8 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Rajinder:
 - Thad:
 - Ethan:
+  - Added logic to refresh token (paired with Rachel)
+  - Reviewed several pull requets
 - Terence:
 - Aaron:
 - Merritt:
@@ -23,14 +25,13 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
   - fixed EditOrder and ScanOrder changes being sent to backend but not updating backend
 - Rachel:
 
-### Coding Options
-Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.
-
 ### Agenda Topics
 - Round Robin suggestions
   - is providing statuses definition table with response.order.data worthwhile?  in my current PR, statuses are called separately once when
     user gets to the ScanOrder view, but doesn't get called on subsequent rerenders; only gets called if the page is reloaded. 
 - Coding
+  - Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options or open new tab for issues
+
 
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
