@@ -39,14 +39,16 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Plans for upcoming week (round robin)
 
-- Thad:
+- Ethan: dotenv issue, make script work for windows
+- Thad: Fix Heroku
 - Rajinder:
-- Terence:
+- Terence: log table and resolve script issue
 - Merritt:
   - polish QR view  (clean up buttons, handle save confirmation / prevent accidental double click, handle setting Cancel status, separate non-std lifecycle statuses out before calculating nextStatus)
-- Aaron:
+- Aaron: Work on frontend stylilng
 - Rachel:
 - Juan:
+
 
 ### Retro (round robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
@@ -58,6 +60,7 @@ Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?
 - Aaron:
 - Rachel:
 - Juan:
+
 
 ### What to do differently next time (from above):
 
