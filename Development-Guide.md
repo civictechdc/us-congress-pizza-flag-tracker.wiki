@@ -68,7 +68,7 @@ Accounts are auto populated with default passwords.  Accounts for federal office
 
 After making changes to one or more database models:
 
-./refresh_model_migrate.sh
+`./refresh_model_migrate.sh`
 
 This should work great for new tables and new columns but may be problematic if you are renaming/dropping tables or columns.
 If someone else has already run a `migrate` for any reason, then try to merge to their migration branch before doing any subsequent `migrate` otherwise you may get an alembic error about the migrations not matching when merging late.
