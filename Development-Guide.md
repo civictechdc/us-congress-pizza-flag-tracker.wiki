@@ -110,14 +110,34 @@ or run `sqlite`
 
 ## Deploying to Heroku
 
+### Step 1 - Create Database
+
+```
+heroku create
 ```
 
-heroku create
+=====================
+Heroku will create a repository for you.  The app is the same as the repository without the .git.  You can rename it.  For the shared dev heroku, the name is codefordc-flag
+======================
 
-# Heroku will create a repository for you.  Use the repository name below.  You can rename it.  For the shared dev heroku, the name is codefordc-flag
-
-heroku git:remote -a <name of repository>. 
+```
+heroku git:remote -a <app name>. 
 heroku config:set FLASK_APP=app.py FLASK_ENV=development
+heroku addons:create heroku-postgresql:hobby-dev --app <app name>
+```
+
+### Step 2 - Check DATABASE_URL
+* Check DATABASE_URL created in Heroku (from heroku.com, navigate to App, click on Settings gear, click on Reveal Config Vars)
+* If DATABASE_URL starts with postgres: follow the below steps to change it to postgresql: otherwise continue to step3
+* Copy and paste the DATABASE_URL from Heroku
+* <new url> will be the same URL but replace postgres: with postgresql:
+* Open terminal
+```
+heroku addons:detach DATABASE -a <app name>
+heroku config:add DATABASE_URL=<new URL>
+```
+### Step 3 - Remaining Steps
+```
 heroku run flask db init
 heroku run flask db migrate
 heroku run flask db upgrade
