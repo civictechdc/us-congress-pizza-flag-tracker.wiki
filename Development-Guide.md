@@ -73,6 +73,8 @@ After making changes to one or more database models:
 This should work great for new tables and new columns but may be problematic if you are renaming/dropping tables or columns.
 If someone else has already run a `migrate`, then try to merge to their migration branch before doing any subsequent `migrate` otherwise you may get an alembic error about the migrations not matching.
 
+`Migrate` database changes should be pretty rare and clear to the team.
+
 # Security
 When fully implemented:
 - Only FED accounts can add orders and view and update all orders regardless of the associated home office
