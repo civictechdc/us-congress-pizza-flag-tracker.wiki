@@ -23,7 +23,8 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
   - set up basic framework for view when user "scans" a QR code and wants to increment status once
   - added ACTIVE_STATUS (OPEN, CLOSED, CANCELLED) and STATUS_CODE (description abbrs) to Backend
   - fixed EditOrder and ScanOrder changes being sent to backend but not updating backend
-- Rachel:
+- Rachel: Added front-end logic to refresh token (paired with Ethan)
+-Wrote basic sorting logic (last week)
 
 ### Agenda Topics
 - Round Robin suggestions
