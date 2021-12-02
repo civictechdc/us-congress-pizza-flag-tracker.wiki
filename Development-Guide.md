@@ -66,7 +66,7 @@ Accounts are auto populated with default passwords.  Accounts for federal office
 
 # Migrating/Making Model Changes
 
-After making changes to one or more models:
+After making changes to one or more database models:
 
 ./refresh_model_migrate.sh
 
