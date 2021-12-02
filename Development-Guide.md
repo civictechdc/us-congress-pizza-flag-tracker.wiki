@@ -101,12 +101,15 @@ click the link (typically port 8001 on localhost)
 
 or run `sqlite`
 
-### Deploying to Heroku
+## Deploying to Heroku
 
 ```
 
 heroku create
-heroku git:remote -a codefordc-flag
+
+# Heroku will create a repository for you.  Use the repository name below.  You can rename it.  For the shared dev heroku, the name is codefordc-flag
+
+heroku git:remote -a <name of repository>. 
 heroku config:set FLASK_APP=app.py FLASK_ENV=development
 heroku run flask db init
 heroku run flask db migrate
