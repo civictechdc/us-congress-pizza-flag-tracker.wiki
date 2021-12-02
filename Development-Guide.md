@@ -21,7 +21,7 @@ From the Mac or git bash terminal:
 ## Step 4 - Execute Scripts
 <br/>
 
-**Primary Scripts**
+### Step 4 Primary Scripts
 
 | Script |Purpose | Note | When to Use |
 | ------ |------- | ---- | ----------- |
@@ -32,7 +32,7 @@ From the Mac or git bash terminal:
 
 <br/>
 
-**Auxiliary Scripts**
+### Step 4 Auxiliary Scripts
 
 These scripts are automatically run from `./refresh.sh` and can also be run individually.
 
@@ -41,6 +41,8 @@ These scripts are automatically run from `./refresh.sh` and can also be run indi
 | `./refresh_pip_install.sh` | IF THIS TAKES MORE THAN 5 MINUTES, SEE NOTE IN SCRIPT |
 | `./refresh_db_upgrade.sh` |
 | `./populate_seed_data.sh` |
+
+### Step 4 Manual Steps
 
 To do the same without the scripts:
 ```
