@@ -27,7 +27,7 @@ From the Mac or git bash terminal:
 | ------ |------- | ---- | ----------- |
 | `./init_python.sh` <br/>==== or ====<br/> `./init_conda.sh` | Creates a python or conda environment and calls `refresh_python.sh` or `refresh_conda.sh` | | Newly cloned repo, new branch, or checking out branch for first time |
 | `./refresh_python.sh` <br/>==== or ====<br/> `./refresh_conda.sh` | Activates python or conda environment and gives option to run ./refresh.sh.   IF PIP INSTALL STEP TAKES MORE THAN 5 MINUTES, SEE NOTE IN SCRIPT.  | AUTOMATICALLY RUN BY `./init_python` or `./init_conda` |  Wrong or no env activated |
-| `./refresh.sh` | After running `refresh_pip_install.sh` provides option to run each auxiliary script listed below and `./run.sh` | AUTOMATICALLY run by ./refresh_python.sh | New code pulled from github |
+| `./refresh.sh` | After running `refresh_pip_install.sh` provides option to run each auxiliary script listed below and `./run.sh` | AUTOMATICALLY run by `./refresh_python.sh` | New code pulled from github |
 | `./run.sh` | | AUTOMATICALLY run by `./refresh.sh` | Server is not started |
 
 <br/>
