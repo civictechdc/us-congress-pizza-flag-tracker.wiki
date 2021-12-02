@@ -25,22 +25,22 @@ From the Mac or git bash terminal:
 
 | Script |Purpose | Note | When to Use |
 | ------ |------- | ---- | ----------- |
-| ./init_python.sh <br/>==== or ====<br/> ./init_conda.sh | Creates a python or conda environment and calls refresh_python.sh or refresh_conda.sh | | Newly cloned repo, new branch, or checking out branch for first time |
-| ./refresh_python.sh <br/>==== or ====<br/> ./refresh_conda.sh | Activates python or conda environment and gives option to run ./refresh.sh.   IF PIP INSTALL STEP TAKES MORE THAN 5 MINUTES, SEE NOTE IN SCRIPT.  | AUTOMATICALLY RUN BY ./init_python or ./init_conda |  Wrong or no env activated |
-| ./refresh.sh | After running refresh_pip_install.sh provides option to run each auxiliary script listed below and ./run.sh | AUTOMATICALLY run by ./refresh_python.sh | New code pulled from github |
-| ./run.sh | | AUTOMATICALLY run by ./refresh.sh | Server is not started |
+| `./init_python.sh` <br/>==== or ====<br/> `./init_conda.sh` | Creates a python or conda environment and calls `refresh_python.sh` or `refresh_conda.sh` | | Newly cloned repo, new branch, or checking out branch for first time |
+| `./refresh_python.sh` <br/>==== or ====<br/> `./refresh_conda.sh` | Activates python or conda environment and gives option to run ./refresh.sh.   IF PIP INSTALL STEP TAKES MORE THAN 5 MINUTES, SEE NOTE IN SCRIPT.  | AUTOMATICALLY RUN BY `./init_python` or `./init_conda` |  Wrong or no env activated |
+| `./refresh.sh` | After running `refresh_pip_install.sh` provides option to run each auxiliary script listed below and `./run.sh` | AUTOMATICALLY run by ./refresh_python.sh | New code pulled from github |
+| `./run.sh` | | AUTOMATICALLY run by `./refresh.sh` | Server is not started |
 
 <br/>
 
 **Auxiliary Scripts**
 
-These scripts are automatically run from ./refresh.sh and can also be run individually.
+These scripts are automatically run from `./refresh.sh` and can also be run individually.
 
 | Script | Purpose |
 | ------ | ----- | 
-| ./refresh_pip_install.sh | IF THIS TAKES MORE THAN 5 MINUTES, SEE NOTE IN SCRIPT |
-| ./refresh_db_upgrade.sh |
-| ./populate_seed_data.sh |
+| `./refresh_pip_install.sh` | IF THIS TAKES MORE THAN 5 MINUTES, SEE NOTE IN SCRIPT |
+| `./refresh_db_upgrade.sh` |
+| `./populate_seed_data.sh` |
 
 To do the same without the scripts:
 ```
@@ -71,9 +71,9 @@ After making changes to one or more database models:
 ./refresh_model_migrate.sh
 
 This should work great for new tables and new columns but may be problematic if you are renaming/dropping tables or columns.
-If someone else has already run a `migrate`, then try to merge to their migration branch before doing any subsequent `migrate` otherwise you may get an alembic error about the migrations not matching.
+If someone else has already run a `migrate` for any reason, then try to merge to their migration branch before doing any subsequent `migrate` otherwise you may get an alembic error about the migrations not matching when merging late.
 
-`Migrate` database changes should be pretty rare and clear to the team.
+Database changes that need a migration should be pretty rare and clear to the team to avoid the alembic errors.
 
 # Security
 When fully implemented:
