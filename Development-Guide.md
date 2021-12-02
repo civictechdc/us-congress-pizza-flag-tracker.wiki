@@ -18,7 +18,7 @@
 From the Mac or git bash terminal:
     chmod 777 *.sh
 
-## Step 4 - Execute Scripts
+## Step 4 - Remaining Steps
 <br/>
 
 ### Step 4 Primary Scripts
