@@ -19,7 +19,7 @@
 
     cp .env.example
 
-## Step 3 Set Permissions of Shell Scripts
+## Step 3 - Set Permissions of Shell Scripts
 From the Mac or git bash terminal:
     chmod 777 *.sh
 
