@@ -117,7 +117,9 @@ heroku create
 ```
 
 =====================
+
 Heroku will create a repository for you.  The app is the same as the repository without the .git.  You can rename it.  For the shared dev heroku, the name is codefordc-flag
+
 ======================
 
 ```
