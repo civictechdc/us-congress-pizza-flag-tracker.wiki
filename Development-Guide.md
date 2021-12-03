@@ -108,7 +108,7 @@ click the link (typically port 8001 on localhost)
 
 or run `sqlite`
 
-## Deploying to Heroku
+## Deploying to Heroku first time
 
 ### Step 1 - Create Database
 
@@ -136,7 +136,14 @@ heroku addons:create heroku-postgresql:hobby-dev --app <app name>
 heroku addons:detach DATABASE -a <app name>
 heroku config:add DATABASE_URL=<new URL>
 ```
-### Step 3 - Remaining Steps
+### Step 3 - push to heroku
+```
+git checkout main
+git pull origin main
+git push heroku main
+```
+
+### Step 4 - Remaining Steps
 ```
 heroku run flask db init
 heroku run flask db migrate
