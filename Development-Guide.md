@@ -6,18 +6,35 @@
 
 * Install Postgres
 * Install Python or Conda
+* Install sqlite
 
 ## Step 1 - git clone and/or checkout branch
 
 * Clone this repository
 * Checkout a new branch if you are making changes
 
-## Step 2 - Configure .env
+## Step 2 - Configure .env 
 
-* If you have customized .env look to see if there are any changes to .env.example
+### Step 2a - Configure .env for MySQL/sqlite
+
+* If you have customized .env look to see if there are any changes to .env.example.sqlite (or postgres)
 * If you have not customized .env then copy .env.example to .env
 
-    cp .env.example
+    cp .env.example.mysql .env
+
+* If you want to recreate the db, remove flag.db
+
+    rm flag.db
+
+### Step 2b - Configure .env for Postgres
+* If you have customized .env look to see if there are any changes to .env.example.postgres
+* If you have not customized .env then copy .env.example to .env
+
+    cp .env.example.postgres .env
+
+* If you have not initialized the postgres database or want to recreate db:
+
+   psql postgres_setup.sql
 
 ## Step 3 - Set Permissions of Shell Scripts
 From the Mac or git bash terminal:
