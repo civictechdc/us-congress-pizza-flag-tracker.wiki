@@ -145,15 +145,29 @@ heroku config:set FLASK_APP=app.py FLASK_ENV=development
 heroku addons:create heroku-postgresql:hobby-dev --app <codefordc-flag or app name of choice>
 ```
 
-### Step 2 - Check DATABASE_URL
+### Step 2 - Optional - Check DATABASE_URL
+
+DATABASE_URL in Heroku defaults to start with postgres: but it should start with postgresql to work with Flask.  There is now code that will make the change when running the app, but it would be better if Heroku had the right values.  I (Ethan) was able to get the change to stick once but after trying again, I ran into various problems, so below instructions will need to change.
+
 * Check DATABASE_URL created in Heroku (from heroku.com, navigate to App, click on Settings gear, click on Reveal Config Vars)
-* If DATABASE_URL starts with postgres: follow the below steps to change it to postgresql: otherwise continue to step3
+* If DATABASE_URL starts with postgres: follow the below steps to change it to postgresql: otherwise continue to step 3
 * Copy and paste the DATABASE_URL from Heroku
 * <new url> will be the same URL but replace postgres: with postgresql:
 * Open terminal
 ```
-heroku addons:destroy heroku-postgresql:hobby-dev --app <codefordc-flag or app name of choice> --confirm <codefordc-flag or app name of choice>
+# I get error with below command
+heroku addons:detach DATABASE --app codefordc-flag
 heroku config:add DATABASE_URL=<new URL>
+heroku restart
+heroku pg:reset
+```
+
+Other potentially useful commands:
+```
+heroku addons:add heroku-postgresql:hobby-dev DATABASE
+heroku addons:attach heroku-postgresql:hobby-dev --app codefordc-flag
+# useful if you accidentally create a second DB that does not use DATABASE_URL
+heroku addons:destroy HEROKU_POSTGRESQL_NAVY 
 ```
 ### Step 3 - push to heroku
 ```
@@ -164,9 +178,8 @@ git push heroku main
 
 ### Step 4 - Remaining Steps
 ```
-heroku run flask db init
-heroku run flask db migrate
 heroku run flask db upgrade
+heroku run python populate_seed_data.py
 ```
 
 # Ensemble Programming Environment
