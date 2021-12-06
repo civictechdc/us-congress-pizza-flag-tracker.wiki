@@ -140,9 +140,9 @@ Heroku will create a repository for you.  The app is the same as the repository 
 ======================
 
 ```
-heroku git:remote -a <app name>. 
+heroku git:remote -a <codefordc-flag or app name of choice>
 heroku config:set FLASK_APP=app.py FLASK_ENV=development
-heroku addons:create heroku-postgresql:hobby-dev --app <app name>
+heroku addons:create heroku-postgresql:hobby-dev --app <codefordc-flag or app name of choice>
 ```
 
 ### Step 2 - Check DATABASE_URL
@@ -152,7 +152,7 @@ heroku addons:create heroku-postgresql:hobby-dev --app <app name>
 * <new url> will be the same URL but replace postgres: with postgresql:
 * Open terminal
 ```
-heroku addons:detach DATABASE -a <app name>
+heroku addons:destroy heroku-postgresql:hobby-dev --app <codefordc-flag or app name of choice> --confirm <codefordc-flag or app name of choice>
 heroku config:add DATABASE_URL=<new URL>
 ```
 ### Step 3 - push to heroku
