@@ -1,3 +1,25 @@
+## Dec 8, 2021
+
+### Actions
+
+- Ethan & Terence would like to meet to troubleshoot.
+- Rachel and Cypress tests (optional tutorial monday 6:15pm with Ethan)
+- Merritt: polish QR view (clean up buttons, handle save confirmation / prevent accidental double click, handle setting Cancel status, separate non-std lifecycle statuses out before calculating nextStatus)
+- Aaron try to use frontend: `REACT_APP_BACKEND_API=https://codefordc-flag.herokuapp.com` (otherwise Ethan will meet to help with mocking)
+- Review Rachel's tiny PRs.
+- Ethan will continue to play with Gitpod (remember to make sure .env is even working for frontend)
+- Terence: logs, logs and more logs. Esp if app environment can come online.
+
+### Retro (round robin, but not separate sections for each person)
+Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+
+- Thad: Got demo'd.
+- Terence: They're excited about where it is and we're we're trying to take it to.
+- Merritt: Git resolutions and so forth, appreciation
+- Aaron: Frustrated with app, eager to get to work.
+- Rachel: Second aaron's frustration: 2wks in a row v simple thing, not aaron's fault.
+- Ethan - great see what issues are and make progress, heroku working
+
 
 =================================================================
 
