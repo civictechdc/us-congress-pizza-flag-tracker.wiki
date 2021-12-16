@@ -125,9 +125,45 @@ click the link (typically port 8001 on localhost)
 
 or run `sqlite`
 
-## Deploying to Heroku first time
+# Heroku
+## Heroku Account Setup
+- Install Heroku if not done
+- If you do not have a heroku account, create an account using `heroku login`
+- Request permission to push to heroku repository
 
-### Step 1 - Create Database
+## Using Existing Heroku Environment
+Below instructions assume you are using codefordc-flag repository and app.  If you are using a different repository and app, substitute codefordc-flag with the appropriate name.
+
+```
+heroku login
+heroku git:remote -a codefordc-flag
+heroku config:set FLASK_APP=app.py FLASK_ENV=development
+```
+
+## Pushing Changes in Main branch to Heroku
+Follow instructions above to use existing Heroku environment if not done.
+
+```
+git checkout main
+git pull origin main
+git push heroku main
+```
+
+## Refreshing and Repopulating Heroku DB
+Follow instructions above to use existing Heroku environment if not done.
+```
+heroku pg:reset
+heroku run flask db upgrade
+heroku run python populate_seed_data.sh
+```
+
+## Using Heroku db with app
+
+## Creating Heroku Environment First Time
+
+This is for first time installation if you need to rebuild or create a new Heroku environment different from the existing codefordc-flag.  If you want to use codefordc-flag, see Configuring Heroku Environment
+
+### Step 1 - Create Heroku Repository / App
 
 ```
 heroku create
@@ -135,19 +171,35 @@ heroku create
 
 =====================
 
-Heroku will create a repository for you.  The app is the same as the repository without the .git.  You can rename it.  For the shared dev heroku, the name is codefordc-flag
+Heroku will create a repository for you with a random name.  The app is the same as the repository without the .git.  You can rename it.  For the shared dev heroku, the name is codefordc-flag
 
 ======================
 
+Step #2 
+For <app name>, use the app created in step 1.
+
 ```
-heroku git:remote -a <codefordc-flag or app name of choice>
+heroku git:remote -a <app name>
 heroku config:set FLASK_APP=app.py FLASK_ENV=development
-heroku addons:create heroku-postgresql:hobby-dev --app <codefordc-flag or app name of choice>
+heroku addons:create heroku-postgresql:hobby-dev --app <app name>
 ```
 
-### Step 2 - Optional - Check DATABASE_URL
+### Step 2 - push to heroku
+```
+git checkout main
+git pull origin main
+git push heroku main
+```
 
-DATABASE_URL in Heroku defaults to start with postgres: but it should start with postgresql to work with Flask.  There is now code that will make the change when running the app, but it would be better if Heroku had the right values.  I (Ethan) was able to get the change to stick once but after trying again, I ran into various problems, so below instructions will need to change.
+### Step 3 - Remaining Steps
+```
+heroku run flask db upgrade
+heroku run python populate_seed_data.py
+```
+
+### Step 4 (OPTIONAL) - Fix DATABASE_URL
+
+DATABASE_URL in Heroku defaults to start with postgres: but it should start with postgresql to work with Flask.  There is code that will make the change when running the app, but it would be better if Heroku had the right values.  I (Ethan) was able to get the change to stick once but after trying again, I ran into various problems, so below instructions will need to change.
 
 * Check DATABASE_URL created in Heroku (from heroku.com, navigate to App, click on Settings gear, click on Reveal Config Vars)
 * If DATABASE_URL starts with postgres: follow the below steps to change it to postgresql: otherwise continue to step 3
@@ -168,24 +220,9 @@ heroku addons:add heroku-postgresql:hobby-dev DATABASE
 heroku addons:attach heroku-postgresql:hobby-dev --app codefordc-flag
 # useful if you accidentally create a second DB that does not use DATABASE_URL
 heroku addons:destroy HEROKU_POSTGRESQL_NAVY 
-```
-### Step 3 - push to heroku
-```
-git checkout main
-git pull origin main
-git push heroku main
-```
 
-### Step 4 - Remaining Steps
-```
-heroku run flask db upgrade
-heroku run python populate_seed_data.py
-```
 
-# Ensemble Programming Environment
 
-- https://mobti.me/flagpizza
-- https://anydesk.com
 
 # Guidelines
 ## Proposed
@@ -196,6 +233,7 @@ Backend
 - Convert in the controller, not the actions
 - If a function requires three or  more parameters, create a class to hold those params.  See UserParams
 as an example.  This simplifies a bunch of code so you don't need to repeat.
+
 
 
 ## Accepted
