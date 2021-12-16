@@ -11,19 +11,26 @@ to do.
 Security is based on fields in users table:
 - office_code - home office code.  Each office will have two accounts, one that can change passwords and one that can't.
 For example, MA-01 and MA-01-ADMIN.  There will also be an account just called ADMIN with a home office of FED-ADMIN.
-- can_crate_update_delete_orders: Y or N.  If Y, the user can create
+- can_create_update_delete_orders: Y or N.  If Y, the user can create
 orders and update and delete any orders.  This priv would be 
 given to FED-ADMIN, FED-HOSS, and FED-XX offices.
-- can_update_status_for: ALL, <office-code>, or NONE (might not need NONE).  If ALL, user can update any order.  
-This would apply to all FED accounts and ADMIN.  <office-code> would be given to normal office accounts and admin accounts
-(MA-01-ADMIN, MA-o1)
+
+- can_update_status_for: ALL, HOSS, AOC, MAIL, STAFF, or NONE.
+  - ADMINs get ALL
+  - Non ADMINs get:
+    - NONE if the account is meant to be read only
+    - HOSS if FED-HOSS
+    - AOC if FED-AOC
+    - MAIL if FED-MAIL
+    - STAFF if from a Congressional Office
+ 
 - can_update_password_for: ALL, <office_code>, SELF, NONE
-- ALL would be given to ADMIN
-- <office_code> would be given to admin for an office (for instance, office code of MA-01-ADMIN would be MA-01) and 
-would allow that person to update their own password and the password for any user where office_code is MA-01.
-- SELF would be given to office if you want an account to be able to change their own password.  Recommend only letting 
-MA-01-ADMIN do that.
-- NONE Could be given to office account (MA-01): choose between SELF and NONE
+  - ALL would be given to ADMIN
+  - <office_code> would be given to admin for an office (for instance, office code of MA-01-ADMIN would be MA-01) and 
+  would allow that person to update their own password and the password for any user where office_code is MA-01.
+  - SELF would be given to office if you want an account to be able to change their own password.  Recommend only letting 
+  MA-01-ADMIN do that.
+  - NONE Could be given to office account (MA-01): choose between SELF and NONE
 
 ## Population
 Here are how sample accounts should be populated:
