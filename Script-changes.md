@@ -8,9 +8,10 @@ Rename and refactor scripts for easier use:
 
 Put all in same directory
 
-**Main script, the only one you need to execute: **
-
+**Main script, the only one you need to execute:**
+```
 setup.sh
+```
 - Lists all steps and asks which step to start at.  Press enter to start at the beginning
 - If starting at beginning, asks if you want to use Conda or Python.
 - After each step, prompt to review errors
