@@ -149,7 +149,7 @@ git pull origin main
 git push heroku main
 ```
 
-## Refreshing and Repopulating Heroku DB
+## Resetting and Repopulating Heroku DB
 Follow instructions above to use existing Heroku environment if not done.
 ```
 heroku pg:reset
