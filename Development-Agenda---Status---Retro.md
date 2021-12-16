@@ -16,14 +16,14 @@
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Accomplised - Round Robin
-- Juan:
-- Rajinder:
-- Thad:
-- Ethan:
-- Terence:
-- Aaron:
-- Merritt:
-- Rachel:
+- Juan: Request failed with status code 500, Linux challenges
+- Thad: No progress
+- Rajinder: Can't get it to work
+- Ethan: Got gitpod to work
+- Terence: 
+- Aaron: Updated some UI updates, order list, pointed to Heroku
+- Merritt: Submitted PR for scan order, hoping final
+- Rachel: Getting started with Cypress.  Need to figure out how to log in once.
 
 ### Coding Options
 Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.
@@ -31,6 +31,12 @@ Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Co
 
 ### Agenda Topics
 - Round Robin suggestions
+  - Demo from Aaron on UI
+  - Demo from Merrit on scan and discuss proposed changes
+  - Demo on gitpod from Ethan
+  - Config frontend to use Heroku for Juan
+  - Troubleshoot Rajinder's env
+
 - Coding
 
 ### Review Zenhub Assigned and Needs Assignments
@@ -38,26 +44,36 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Plans for upcoming week (round robin)
 
-- Thad:
+- Ethan: 
+  - simplify scripts 
+  - move scripts into subdirectory
+  - populate orders into heroku and document process
+  - write up security/UI rules for updating status and adding office code
+- Thad: 
+  - Send link to DC team
 - Rajinder:
-- Terence:
+  - Update status (maybe update bug only)
 - Merritt:
+  - Change URL to point to scan UI (look for  qrcode.make(frontend_url + "/api/orders/" + uuid), change to scan
+  - Implement above findings from PR
 - Aaron:
+  - Submit PR with current UI changes
+  - Work more on UI
 - Rachel:
+  - Work on Cypress, try to find time to work with Aaron
 - Juan:
+  - Ad hoc, maybe debug, work with Rajinder
 
 ### Retro (round robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
-- Thad:
-- Rajinder:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
-
-### What to do differently next time (from above):
+- Thad: Liked raise hands, improve: some times make suggestions immediately
+- Rajinder: Happy env got working, glad get back to work
+- Merritt: Love the UI, improve: raise hands
+- Aaron: Good mood, happy with how making progress
+- Rachel: Time boxing worked well, raising hands good
+- Juan: Relieved that working and grateful to everyone
+- Ethan: Really timeboxing, appreciated Rachel keeping on time / try raise hand
 
 
 
