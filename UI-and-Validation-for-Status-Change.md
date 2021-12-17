@@ -17,8 +17,8 @@ Update Status will be disabled if the office code of both the next status and th
   - next-status.home_office_code != "STATE" AND
   - current-status.home_office_code != "AOC_FLOWN" (because MAIL_RECEIVED is optional - could do more complex logic to handle additonal optional statuses)
 
-Revert Status will be disabled if the previous status office code matches user's office code.  Specifically, any of these conditions apply:
-- first status
+Revert Status will be disabled if the previous status office code does not match.  Specifically, any of these conditions apply:
+- current status is first status
 - FED STAFF (does not apply to FED-ADMIN): previous-status.office_code != user.home_office_code
 - CONGRESSIONAL STAFF: previous-status.home_office_code != "STATE"
 
