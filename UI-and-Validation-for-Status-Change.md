@@ -1,3 +1,28 @@
+# Update Flag screen (does not apply to congressional office)
+FED staff can update the status order screen that appears when scanning the QR code.  If any of these conditions apply, the user will get a prompt to confirm the change:
+   - New status is neither the next or previous status of the current status.  Note that next status for AOC_FLOWN can be either MAIL_RECEIVED or STAFF_RECEIVED, as MAIL_RECEIVED is optional
+   - FED STAFF (excluding FED-ADMIN): current-status.office_code != user.home_office_code and new-status.office_code != user.home_office_code
+   - CONGRESSIONAL STAFF: does not apply, congressional staff do not have update privileges, they can only update through Update Status Screen
+
+# Update Status Screen
+When the user scans a QR code, the update status screen lets them either advance one status or revert.
+
+Update Status will be disabled if any of these conditions apply:
+- last status
+- FED STAFF (does not apply to FED-ADMIN): current-status.home_office_code != user.home_office_code
+- CONGRESSIONAL STAFF: current-status.home_office_code = "STATE"
+
+Revert Status will be disabled if any of these conditions apply:
+- first status
+- FED STAFF (does not apply to FED-ADMIN): previous-status.office_code != user.home_office_code
+- CONGRESSIONAL STAFF: previous-status.home_office_code != "STATE"
+
+# Modify Status Schema
+OFFICE_CODE needs to be re-added to the data model  (Was removed due to a foreign key constraint error and field was not being used.  Since OFFICE_CODE can be "STATE" there should be no constraint). To add the office_code change models.py and run ./refresh.sh.
+
+# Populate Status Office Code
+add_statuses.py needs to be modified to populate office code.  Here is how the field should be populated:
+
     * "description": "Constituent request in",
     * "status_code": "HOSS_RECEIVED"
     * "office_code": FED-HOSS
@@ -32,25 +57,3 @@
 
     * "description": "Order canceled",
     * "status_code": "CANCELED"nted as numbers.
-1. office_code: HOSS; 
-status description: Constituent request in
-[Is there a state where HOSS can’t do anything for a long period so does not immidiately generate a flag and its code? Say, if it is to be flown in 6mo. We suspect a week or 2 passes before an actual flag gets attached to the QR code]
-2. office_code: HOSS;
-status description: HOSS verified as printed and scanned physical QR code
-3. office_code: HOSS;
- Gets flag (physical delivery to AOC)
-4. office code: AOC flag office;
-status description:  office got flag
-5.  office code: AOC flag office ;
-status description: has flown flag/added certificate 
-(OPTIONAL / date specified vs. soon as possible days)
-6. office code: Mail Services
-status description: picked up from AOC flag office
-7. office code: [any of congression offices]
-status description: Staffer gets flag from Mail services
-8  office code: [any of congression offices]
-Staffer order closed (can be: shipped)
-[9  office code: [any of congression offices
-Staffer constituent notified
-
-[Is there ever a status of the flag which can be handled by multiple offices?
