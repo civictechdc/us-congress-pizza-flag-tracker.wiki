@@ -1,6 +1,6 @@
 # Update Flag screen (does not apply to congressional office)
 FED staff can update the status order screen that appears when scanning the QR code.  If any of these conditions apply, the user will get a prompt to confirm the change:
-   - New status is neither the next or previous status of the current status.  Note that next status for AOC_FLOWN can be either MAIL_RECEIVED or STAFF_RECEIVED, as MAIL_RECEIVED is optional
+   - New status is neither the next or previous status of the current status.  Note that MAIL_RECEIVED is optional so you may get some incorrect warnings.  However, if they are using the Update Status Screen, this will not be an issue.
    - FED STAFF (excluding FED-ADMIN): current-status.office_code != user.home_office_code and new-status.office_code != user.home_office_code
    - CONGRESSIONAL STAFF: does not apply, congressional staff do not have update privileges, they can only update through Update Status Screen
 
