@@ -20,12 +20,9 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Merritt:
 - Rachel:
 
-### Coding Options
-Click [here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.
-
-### Agenda Topics
+### Agenda / Coding Topics
 - Round Robin suggestions
-- Coding
+- Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
 
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
