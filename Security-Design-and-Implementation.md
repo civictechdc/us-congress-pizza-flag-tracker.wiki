@@ -19,7 +19,7 @@ given to FED-ADMIN, FED-HOSS, and FED-XX offices.
   - ADMINs and FEDs get ALL
   - Non ADMINs get:
     - NONE if the account is meant to be read only
-    - STATE if from a Congressional Office
+    - <office_code> if from a Congressional Office
  
 - can_update_password_for: ALL, <office_code>, SELF, NONE
   - ALL would be given to ADMIN
