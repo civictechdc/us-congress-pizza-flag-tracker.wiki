@@ -17,7 +17,7 @@ given to FED-ADMIN, FED-HOSS, and FED-XX offices.
 
 - can_update_status_for: ALL, <office_code>, or NONE.
   - ADMINs and FEDs get ALL
-  - Non ADMINs get:
+  - Others get:
     - NONE if the account is meant to be read-only
     - <office_code> if from a Congressional Office
  
