@@ -15,10 +15,10 @@ For example, MA-01 and MA-01-ADMIN.  There will also be an account just called A
 orders and update and delete any orders.  This priv would be 
 given to FED-ADMIN, FED-HOSS, and FED-XX offices.
 
-- can_update_status_for: ALL, STATE, or NONE.
+- can_update_status_for: ALL, <office_code>, or NONE.
   - ADMINs and FEDs get ALL
   - Non ADMINs get:
-    - NONE if the account is meant to be read only
+    - NONE if the account is meant to be read-only
     - <office_code> if from a Congressional Office
  
 - can_update_password_for: ALL, <office_code>, SELF, NONE
