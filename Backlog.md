@@ -1,11 +1,17 @@
-Below are some possible coding options.  Each item should have an issue unless noted otherwisee.
-
 MVP
 - Screen for printing QR code ("QR code" button on FE => screen that just shows QR code with option to print)
 - Screen when scan QRCode (done?)
 - Force change pw on first log in unless CHANGE_ON_FIRST_LOGIN is N
-- Change password
+- Change password by user
+- Admin: Change password of user
+- Admin: Documentation on changing password from backend in case it is lost
+- Backup data plan
 - Restrict records retrieved for STATE staff
+- Walk through flows:
+  - Main flow:
+    - Create order
+    - Print QR code
+    - Scan QR code through all phases, logging in as different users 
 
 Other
 - UI Security:
