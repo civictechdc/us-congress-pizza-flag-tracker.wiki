@@ -12,6 +12,11 @@ MVP
     - Create order
     - Print QR code
     - Scan QR code through all phases, logging in as different users 
+- Implementation
+  - Hosting plan
+  - Identify how orders are entered
+  - Training / rollout plan
+  - Review and approval from Flag committee of above
 
 Other
 - UI Security:
