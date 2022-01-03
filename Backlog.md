@@ -4,8 +4,7 @@ MVP
 - Force change pw on first log in unless CHANGE_ON_FIRST_LOGIN is N
 - Change password by user
 - Admin: Change password of user
-- Admin: Documentation on changing password from backend in case it is lost
-- Backup data plan
+- Admin: Documentation on changing admin password from backend in case it is lost
 - Restrict records retrieved for STATE staff
 - Walk through flows:
   - Main flow:
@@ -13,8 +12,10 @@ MVP
     - Print QR code
     - Scan QR code through all phases, logging in as different users 
 - Implementation
-  - Hosting plan
   - Identify how orders are entered
+  - Hosting plan
+  - Support plan
+  - Data backup/recovery plan
   - Training / rollout plan
   - Review and approval from Flag committee of above
 
