@@ -33,26 +33,19 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Plans for upcoming week (round robin)
-
-- Thad: 
-- Rajinder:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan: Look at issue for refactoring, got stucks / bcrypt encryption
+See backlog
 
 ### Retro (round robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
-- Ethan
-- Thad: 
-- Rajinder:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
+- Ethan: Neutral.  Learned about Safari and different log options.
+- Thad: Learning about different logging options.  Agenda flow worked well.  Super happy to do whole flow on Heroku during break.
+- Rajinder: Okay.  
+- Terence: Satisfied.  It has come a long way, encouraging to see process and where we are getting it to.
+- Merritt: Eager.  Enjoyed break.  Interested to see how logging turns out.
+- Aaron: Great.  Eager to see MVP get done.
+- Rachel:  Not present
+- Juan: Optimistic, excited.  
 
 ### What to do differently next time (from above):
 =================================================================
