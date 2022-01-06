@@ -21,19 +21,21 @@ MVP
 
 Other
 - UI Security:
+  - Display user name on the screen
   - Route to login page if not logged in
   - Route to scan page when click on order if can_update_delete_orders is N
   - Hide User Admin from everybody except if user home office is FED-ADMIN 
   - Hide Create Order if can_update_delete_orders is N
-- File structure (Terence/Ethan)
+- Backend: File structure (Terence/Ethan)
 - UI (to discuss):
   - Add "Update" and "QR Code" buttons to FE
   - Condensed output that displays 20+ orders on the screen at one time
-- User maintenance
+- UI/Backend: User maintenance
   - List, Update Password
   - Create (done), Update, Delete user
+- UI: Applying styles
 - More tests
-- Log table (Terence)
-- Security on backend for updating status for STATE office staff
-- Error handling: duplicate order
+- Backend: Log table (Terence)
+- Backend: Security on backend for updating status for STATE office staff
+- UI?: Error handling: duplicate order
 
