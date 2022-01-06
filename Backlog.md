@@ -1,4 +1,6 @@
 MVP
+- Modify status on frontend
+- Scan: look at why greyed out in Heroku and add office code
 - Screen for printing QR code ("QR code" button on FE => screen that just shows QR code with option to print)
 - Screen when scan QRCode (done?)
 - Force change pw on first log in unless CHANGE_ON_FIRST_LOGIN is N
