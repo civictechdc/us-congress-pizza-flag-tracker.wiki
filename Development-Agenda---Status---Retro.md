@@ -1,5 +1,62 @@
 =================================================================
 
+## Jan 5, 2022
+
+### Review Pull Requests xxx
+- https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
+- https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls
+
+### Review Zenhub In Progress
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+
+### Accomplised - Round Robin
+- Juan: Studied
+- Rajinder: Not present
+- Thad: Fixed formatting error for Safari, self-demoed MVP
+- Ethan: Simplified scripts
+- Terence: Working on log table, found workaround
+- Aaron: Changed UI, determined styling
+- Merritt: Review simplified scripts
+- Rachel: Not present
+
+### Agenda / Coding Topics
+- Round Robin suggestions
+  - Date formatting in Safari (15 minutes)
+  - Look at production MVP proposal (15 minutes)
+    - Is it correct?
+  - Look at issue for refactoring, got stucks / bcrypt encryption (15 minutes)
+  -  (Thad looking it up) (15 minutes)
+  - Look at two proposals for log table (15 minutes)
+- Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
+
+### Review Zenhub Assigned and Needs Assignments
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+
+### Plans for upcoming week (round robin)
+
+- Thad: 
+- Rajinder:
+- Terence:
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan: Look at issue for refactoring, got stucks / bcrypt encryption
+
+### Retro (round robin, but not separate sections for each person)
+Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+
+- Ethan
+- Thad: 
+- Rajinder:
+- Terence:
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan:
+
+### What to do differently next time (from above):
+=================================================================
+
 ## Dec 15, 2021
 
 ### Review Pull Requests xxx
