@@ -8,6 +8,7 @@ MVP
 - Admin: Change password of user
 - Admin: Documentation on changing admin password from backend in case it is lost
 - Restrict records retrieved for STATE staff
+- Write up security/UI rules for updating status and adding office code
 - Walk through key flows:
   - Main flow:
     - Create order
