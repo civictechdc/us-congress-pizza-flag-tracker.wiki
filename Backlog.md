@@ -1,14 +1,15 @@
 MVP
-- Modify status on frontend
-- Scan: look at why greyed out in Heroku and add office code
-- Screen for printing QR code ("QR code" button on FE => screen that just shows QR code with option to print)
+- Wire in modify status on frontend. (Merritt)
+- Scan: look at why greyed out in Heroku and add office code (Merritt)
+- Screen for printing QR code ("QR code" button on FE => screen that just shows QR code with option to print) (Merrit)
 - Screen when scan QRCode (done?)
-- Force change pw on first log in unless CHANGE_ON_FIRST_LOGIN is N
-- Change password by user
-- Admin: Change password of user
-- Admin: Documentation on changing admin password from backend in case it is lost
-- Restrict records retrieved for STATE staff
-- Write up security/UI rules for updating status and adding office code
+- Force change pw on first log in unless env var CHANGE_ON_FIRST_LOGIN in backend is N (Terence)
+- Change password by user (Terence)
+- Admin: Change password of user (Rajinder)
+- Admin: Documentation on changing admin password from backend in case it is lost (Ethan)
+- Restrict records retrieved for STATE staff (Rajinder)
+- Write up security/UI rules for updating status and adding office code (Ethan)
+- Update bugs, synchronize (Ethan)
 - Walk through key flows:
   - Main flow:
     - Create order
@@ -23,7 +24,7 @@ MVP
   - Review and approval from Flag committee of above
 
 Other
-- UI Security:
+- UI Security (Aaron)
   - Display user name on the screen
   - Route to login page if not logged in
   - Route to scan page when click on order if can_update_delete_orders is N
@@ -33,10 +34,10 @@ Other
 - UI (to discuss):
   - Add "Update" and "QR Code" buttons to FE
   - Condensed output that displays 20+ orders on the screen at one time
-- UI/Backend: User maintenance
+- UI/Backend: User maintenance (Ethan?)
   - List, Update Password
   - Create (done), Update, Delete user
-- UI: Applying styles
+- UI: Applying styles (Aaron)
 - More tests
 - Backend: Log table (Terence)
 - Backend: Security on backend for updating status for STATE office staff
