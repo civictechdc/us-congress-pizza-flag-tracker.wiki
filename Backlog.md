@@ -1,4 +1,4 @@
-# MVP for Proof of Concept
+## MVP for Proof of Concept
 - Wire in modify status on frontend. (Merritt)
 - Scan: look at why greyed out in Heroku and add office code (Merritt)
 - Screen for printing QR code ("QR code" button on FE => screen that just shows QR code with option to print) (Merrit)
@@ -10,13 +10,13 @@
   - Print QR code and attach to a flag box
   - Scan QR code through all phases, logging in as different users 
 
-# MVP for Release
+## MVP for Release
 - Force change pw on first log in unless env var CHANGE_ON_FIRST_LOGIN in backend is N (Terence)
 - Change password by user (Terence)
 - Admin: Change password of user (Rajinder)
 - Admin: Documentation on changing admin password from backend in case it is lost (Ethan)
 
-# Implementation
+## Implementation
   - Identify how orders are entered
   - Hosting plan
   - Support plan
@@ -24,7 +24,7 @@
   - Training / rollout plan
   - Review and approval from Flag committee of above
 
-# Other
+## Other
 - UI Security (Aaron)
   - Display user name on the screen
   - Route to login page if not logged in
