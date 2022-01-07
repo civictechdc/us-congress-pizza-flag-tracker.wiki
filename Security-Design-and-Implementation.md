@@ -9,16 +9,19 @@ to do.
 
 ## Functionality
 
-### Fed staff
-- FED-ADMIN can add users, update passwords, and create/read/update/delete any order
+### Fed Staff User
+| User | Privileges |
+|------|------------|
+| FED-ADMIN | add users, update passwords, and create/read/update/delete any order |
+
 - FED-AOC can create/read/update/delete any order
 - FED-HOSS same as FED-AOC
 - FED-MAIL same as FED-AOC
-- FED-AOC-ADMIN - same as FED-AOC and can update password for FED-AOC-ADMIN and FED-AOC
-- FED-HOSS-ADMIN - same as FED-AOC-ADMIN, except for FED-HOSS
-- FED-MAIL-ADMIN - same as FED-AOC-ADMIN, except for FED-HOSS
+- FED-AOC-ADMIN same as FED-AOC and can update password for FED-AOC-ADMIN and FED-AOC
+- FED-HOSS-ADMIN same as FED-AOC-ADMIN, except for FED-HOSS
+- FED-MAIL-ADMIN same as FED-AOC-ADMIN, except for FED-HOSS
 
-### State staff:
+### State Staff User
 
 Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would apply to all state staff. 
 - MA-02 can read and update all orders associated with their home office MA-02
