@@ -9,7 +9,7 @@ to do.
 
 ## Functionality
 
-Fed staff:
+### Fed staff
 - FED-ADMIN can add users, update passwords, and create/read/update/delete any order
 - FED-AOC can create/read/update/delete any order
 - FED-HOSS same as FED-AOC
@@ -18,11 +18,17 @@ Fed staff:
 - FED-HOSS-ADMIN - same as FED-AOC-ADMIN, except for FED-HOSS
 - FED-MAIL-ADMIN - same as FED-AOC-ADMIN, except for FED-HOSS
 
-State staff:
+### State staff:
 
 Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would apply to all state staff. 
-- MA-02 can create/read/update/delete all orders associated with their home office MA-02
+- MA-02 can read and update all orders associated with their home office MA-02
 - MA-02-ADMIN can create/read/update/delete all orders associated with their home office MA-02 and can change the passwords for both MA-02 and MA-02-ADMIN
+
+### Update Status Screen (from Scan code)
+- If the current status is a status directly before the first status for their status, the user can update to their first status
+- If the current status is associated with their office, the staff can update to the next status and can revert to the previous status
+- Exception to the previous rule: status cannot be reverted if it is the first status for that office
+Note: These rules do not apply to the Update Orders screen which can be accessed from the Orders List
 
 ## User Security Options
 Security is based on fields in users table:
