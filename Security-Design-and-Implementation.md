@@ -10,16 +10,15 @@ to do.
 ## Functionality
 
 ### Fed Staff User
-| User | Privileges |
+| User | Order Privilege | User and Password Privilege |
 |------|------------|
-| FED-ADMIN | add users, update passwords, and create/read/update/delete any order |
-
-- FED-AOC can create/read/update/delete any order
-- FED-HOSS same as FED-AOC
-- FED-MAIL same as FED-AOC
-- FED-AOC-ADMIN same as FED-AOC and can update password for FED-AOC-ADMIN and FED-AOC
-- FED-HOSS-ADMIN same as FED-AOC-ADMIN, except for FED-HOSS
-- FED-MAIL-ADMIN same as FED-AOC-ADMIN, except for FED-HOSS
+| FED-ADMIN | create/read/update/delete any order | Add users and change passwords |
+| FED-AOC | create/read/update/delete any order | |
+| FED-HOSS | create/read/update/delete any order | |
+| FED-MAIL | create/read/update/delete any order | |
+| FED-AOC-ADMIN | create/read/update/delete any order | Change password for FED-AOC and FED-AOC-ADMIN |
+| FED-HOSS-ADMIN | create/read/update/delete any order | Change password for FED-AOC and FED-AOC-ADMIN |
+| FED-MAIL-ADMIN | create/read/update/delete any order | Change password for FED-AOC and FED-AOC-ADMIN |
 
 ### State Staff User
 
