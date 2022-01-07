@@ -11,8 +11,12 @@ to do.
 
 Fed staff:
 - FED-ADMIN can add users, update passwords, and create/read/update/delete any order
-- FED-AOC/FED-MAIL/FED-HOSS can create/read/update/delete any order
-- FED-AOC-ADMIN/FED-MAIL-ADMIN/FED-HOSS-ADMIN is same as corresponding non-admin user and can also update passwords for themselves and the corresponding non admin user
+- FED-AOC can create/read/update/delete any order
+- FED-HOSS same as FED-AOC
+- FED-MAIL same as FED-AOC
+- FED-AOC-ADMIN - same as FED-AOC and can update password for FED-AOC-ADMIN and FED-AOC
+- FED-HOSS-ADMIN - same as FED-AOC-ADMIN, except for FED-HOSS
+- FED-MAIL-ADMIN - same as FED-AOC-ADMIN, except for FED-HOSS
 
 State staff:
 
