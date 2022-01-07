@@ -7,6 +7,19 @@ https://www.bezkoder.com/react-hooks-jwt-auth/.  Since the two tutorials were wr
 with postman and then the react tutorial was modified to match up with what the flask was expecting.  This took some work
 to do.
 
+## Functionality
+
+Fed staff:
+- FED-ADMIN can add users, update passwords, and create/read/update/delete any order
+- FED-AOC/FED-MAIL/FED-HOSS can create/read/update/delete any order
+- FED-AOC-ADMIN/FED-MAIL-ADMIN/FED-HOSS-ADMIN is same as corresponding non-admin user and can also update passwords for themselves and the corresponding non admin user
+
+State staff:
+
+Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would apply to all state staff. 
+- MA-02 can create/read/update/delete all orders associated with their home office MA-02
+- MA-02-ADMIN can create/read/update/delete all orders associated with their home office MA-02 and can change the passwords for both MA-02 and MA-02-ADMIN
+
 ## User Security Options
 Security is based on fields in users table:
 - office_code - home office code.  Each office will have two accounts, one that can change passwords and one that can't.
