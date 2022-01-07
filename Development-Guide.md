@@ -40,31 +40,17 @@
 From the Mac or git bash terminal:
     chmod 777 *.sh
 
-## Step 4 - Remaining Steps
-<br/>
-
-### Step 4 Primary Scripts
-
-| Script |Purpose | Note | When to Use |
-| ------ |------- | ---- | ----------- |
-| `./init_python.sh` <br/>==== or ====<br/> `./init_conda.sh` | Creates a python or conda environment and calls `refresh_python.sh` or `refresh_conda.sh` | | Newly cloned repo, new branch, or checking out branch for first time |
-| `./refresh_python.sh` <br/>==== or ====<br/> `./refresh_conda.sh` | Activates python or conda environment and gives option to run ./refresh.sh.   IF PIP INSTALL STEP TAKES MORE THAN 5 MINUTES, SEE NOTE IN SCRIPT.  | AUTOMATICALLY RUN BY `./init_python` or `./init_conda` |  Wrong or no env activated |
-| `./refresh.sh` | After running `refresh_pip_install.sh` provides option to run each auxiliary script listed below and `./run.sh` | AUTOMATICALLY run by `./refresh_python.sh` | New code pulled from github |
-| `./run.sh` | | AUTOMATICALLY run by `./refresh.sh` | Server is not started |
+## Step 4 - Run Setup Script
 
 <br/>
 
-### Step 4 Auxiliary Scripts
+source run_setup.sh # preferred, so when you exit script, env is activated
 
-These scripts are automatically run from `./refresh.sh` and can also be run individually.
+OR
 
-| Script | Purpose |
-| ------ | ----- | 
-| `./refresh_pip_install.sh` | IF THIS TAKES MORE THAN 5 MINUTES, SEE NOTE IN SCRIPT |
-| `./refresh_db_upgrade.sh` |
-| `./populate_seed_data.sh` |
+./run_setup.sh
 
-### Step 4 Manual Steps
+### Manual Steps
 
 To do the same without the scripts:
 ```
