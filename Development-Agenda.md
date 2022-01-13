@@ -1,5 +1,64 @@
 =================================================================
 
+## Jan 12, 2022
+
+### Review Pull Requests xxx
+- https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
+- https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls
+
+### Review Zenhub In Progress
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+
+### Accomplished - Round Robin
+- Juan: Backend, on Python refactor, all functions to keyword, named arguments. Request to unstick.
+- Rajinder: PR #114 just before meeting. If you're logging in from `AZ-01`, you'll only see that district's flags. Rachel up to test different accounts with Cypress, perhaps. Assumes these username formats: `State-Number` or `Fed-Something` otherwise returns nothing. Add something for State-Number-Admin (`AZ-01-Admin` / that is the user that changes password)?
+- Thad: Demo'd to congressional team, Terence and Ethan were there. Hope to schedule a meeting with Ken at House Tech sometime in next few weeks once MVP is stable and we're happy with it.
+- Ethan: vaykay
+- Terence: not yet / restructured the folders in the app - authorization controller, etc. are no longer in the base folder.
+- Aaron: Environment setup script goes though, but then permission issue
+- Merritt: Figured out why weird error with admin when advancing the status (if something doesn't exist no permission). Variable changed in the refactor, so you couldn't pull the next status. https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/57 We still need to update heroku with #113.
+- Rachel: Cypress and then Vaykay. Looking into React Storybook.
+
+### Agenda / Coding Topics
+- Round Robin suggestions
+  - Review Rajinder PR to think through what flag might disappear
+  - Aaron's environment check
+  - Check Juan's stick point
+  - Try to update Heroku so that it has Merritt's fix for status (offline)
+
+- Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
+
+### Review Zenhub Assigned and Needs Assignments
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+
+### Plans for upcoming week (round robin)
+
+- Thad: Pair with Merritt on Heroku
+- Rajinder: Admin level password change/reset.
+- Terence: Log/Transaction table, user being able to change password on the backend (user level password change).
+- Merritt: Pair with thad to update heroku with 2 new PRs. Add page -> Wire up statuses.
+- Aaron: PR coming for UI security changes in the next few days, then styling changes.
+- Rachel: Cypress docs TESTING.md? check on localStorage extension? React Storybook per Ethan.
+- Juan: Will talk to Ethan and see what to achieve with Kwargs and maybe join someone else on another thing. 
+- Will?
+
+### Retro (round robin, but not separate sections for each person)
+Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+
+- Thad: Learned: There is no double splat in javascript.
+- Rajinder:
+- Terence:
+- Merritt: Insights!
+- Aaron:
+- Rachel: Python! Splat operators (*, **)!
+- Juan:
+- Will: Splats (**), Spread operators (...)
+
+### What to do differently next time (from above):
+
+
+=================================================================
+
 ## Jan 5, 2022
 
 ### Review Pull Requests xxx
