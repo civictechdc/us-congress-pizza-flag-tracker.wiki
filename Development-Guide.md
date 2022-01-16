@@ -140,7 +140,7 @@ Follow instructions above to use existing Heroku environment if not done.
 ```
 heroku pg:reset
 heroku run flask db upgrade
-heroku run python populate_seed_data.sh
+heroku run python populate_seed_data.py
 ```
 
 ## Using Heroku db with Netlify app
