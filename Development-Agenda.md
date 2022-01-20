@@ -7,18 +7,22 @@
 ### Review Zenhub In Progress
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
-### Accomplised - Round Robin
-- Juan:
-- Rajinder:
-- Thad:
-- Ethan:
+### Accomplished - Round Robin
+- Juan: PR to see about keyword args
+- Rajinder: 
+- Thad: Thad and Merritt updated Heroku
+- Ethan: Nepal? until Feb 9
 - Terence: Rajinder and I updated the update_user and created the update_password functions. We also created tests for update_user.
-- Aaron:
-- Merritt:
-- Rachel:
+- Aaron: PR separating routes out, perm folder, changes to file struct
+- Merritt: set up Status update for the Edit
+- Rachel: Documentation for Cypress, including readme and sample files, logging in less brittle
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
+  - Juan PR: Refactored func add_offices to keyword arguments
+  - Aaron PR: UI security updates -> changed file structure, merging?
+  - Rachel PR: Create readme, sample files for tests
+  - Merritt PR: wired up status changes for Edit View 
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
 
 ### Review Zenhub Assigned and Needs Assignments
