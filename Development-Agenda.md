@@ -9,7 +9,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Accomplished - Round Robin
 - Juan: PR to see about keyword args
-- Rajinder: 
+- Rajinder: Rajinder and I updated the update_user and created the update_password functions. We also created tests for update_user.
 - Thad: Thad and Merritt updated Heroku
 - Ethan: Nepal? until Feb 9
 - Terence: Rajinder and I updated the update_user and created the update_password functions. We also created tests for update_user.
