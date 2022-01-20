@@ -21,8 +21,9 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Round Robin suggestions
   - Juan PR: Refactored func add_offices to keyword arguments - merged
   - Aaron PR: UI security updates -> changed file structure, merging?
-  - Rachel PR: Create readme, sample files for tests
+  - Rachel PR: Create readme, sample files for tests -merged
   - Merritt PR: wired up status changes for Edit View - merged
+  - Terrance and Raj PR: updated the update_user and created the update_password functions
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
 
 ### Review Zenhub Assigned and Needs Assignments
@@ -30,24 +31,24 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Plans for upcoming week (round robin)
 
-- Thad:
-- Rajinder:
+- Thad: schedule Congressional group demo 2 Fridays from now
+- Rajinder: Complete password permissions with Rajinder and continue to work on logging model.
 - Terence: Complete password permissions with Rajinder and continue to work on logging model.
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
+- Merritt: Look at MVP / print QR page
+- Aaron: pizza meter! 
+- Rachel: connect with Raj about password stuff, connect with Juan re:cypress
+- Juan: refactor more functions and test them, connect w/ Rachel re:cypress
 
 ### Retro (round robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
-- Thad:
-- Rajinder:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
+- Thad: liked how everyone started without me
+- Rajinder: sorry missed first half
+- Terence: swim meet
+- Merritt: loved how the merged went really smoothly; great work everyone
+- Aaron: great momentum, ready to keep working
+- Rachel: agree, so much done
+- Juan: grateful for all the group's time
 
 ### What to do differently next time (from above):
 
