@@ -19,10 +19,10 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
-  - Juan PR: Refactored func add_offices to keyword arguments
+  - Juan PR: Refactored func add_offices to keyword arguments - merged
   - Aaron PR: UI security updates -> changed file structure, merging?
   - Rachel PR: Create readme, sample files for tests
-  - Merritt PR: wired up status changes for Edit View 
+  - Merritt PR: wired up status changes for Edit View - merged
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
 
 ### Review Zenhub Assigned and Needs Assignments
