@@ -1,3 +1,54 @@
+=================================================================
+
+## Jan 26, 2022
+
+### Review Pull Requests xxx
+- https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
+- https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls
+
+### Review Zenhub In Progress
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+
+### Accomplished - Round Robin
+- Juan:
+- Rajinder: Terence and I were able to complete the password issues (i.e. the user should be able to update their password and an admin should be able to update a user password). We still need to complete the tests, however, the frontend team can start coding for these added features.
+- Thad:
+- Ethan:
+- Terence: Rajinder and I were able to complete the password issues (i.e. the user should be able to update their password and an admin should be able to update a user password). We still need to complete the tests, however, the frontend team can start coding for these added features. I also added a potential topic for the agenda below.
+- Aaron:
+- Merritt:
+- Rachel:
+
+### Agenda / Coding Topics
+- Round Robin suggestions
+- Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
+- Terence and Rajinder: Two pytests are failing: tests/actions/test_order_actions.py::TestOrderActions::test_get_orders & tests/routes/test_auth.py::TestAuth::test_if_not_is_admin_cannot_add_user
+### Review Zenhub Assigned and Needs Assignments
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+
+### Plans for the upcoming week (round-robin)
+
+- Thad:
+- Rajinder:
+- Terence: - Building the password tests with Rajinder and order logging.
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan:
+
+### Retro (round-robin, but not separate sections for each person)
+Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+
+- Thad:
+- Rajinder:
+- Terence:
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan:
+
+### What to do differently next time (from above):
+
 ## Jan 19, 2021
 
 ### Review Pull Requests xxx
@@ -29,7 +80,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
-### Plans for upcoming week (round robin)
+### Plans for the upcoming week (round-robin)
 
 - Thad: schedule Congressional group demo 2 Fridays from now
 - Rajinder: Complete password permissions with Rajinder and continue to work on logging model.
