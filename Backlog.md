@@ -1,7 +1,5 @@
 ## MVP for Proof of Concept
-- Wire in modify status on frontend. (Merritt)
-- Scan: look at why greyed out in Heroku and add office code (Merritt)
-- Screen for printing QR code ("QR code" button on FE => screen that just shows QR code with option to print) (Merrit)
+- Screen for printing QR code ("QR code" button on FE => screen that just shows QR code with option to print) (Merritt)
 - Screen when scan QRCode (done?)
 - Restrict records retrieved for STATE staff (Rajinder)
 - Write up security/UI rules for updating status and adding office code (Ethan)
