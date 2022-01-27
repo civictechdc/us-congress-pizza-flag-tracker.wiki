@@ -42,4 +42,4 @@
 - Backend: Log table (Terence)
 - Backend: Security on backend for updating status for STATE office staff
 - UI?: Error handling: duplicate order
-
+- Development Guide: Configuring Local Appp to Use Heroku (section temporarily removed because it contained heroku pwd information, section to be rewritten to hide sensitive information?) (Ethan)
