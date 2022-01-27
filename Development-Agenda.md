@@ -10,19 +10,23 @@
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Accomplished - Round Robin
-- Juan:
+- Juan: bug hunting,  met with Rachel re:cyp
 - Rajinder: Terence and I were able to complete the password issues (i.e. the user should be able to update their password and an admin should be able to update a user password). We still need to complete the tests, however, the frontend team can start coding for these added features.
-- Thad:
-- Ethan:
+- Thad: scheduled the demo
+- Ethan: vaykay
 - Terence: Rajinder and I were able to complete the password issues (i.e. the user should be able to update their password and an admin should be able to update a user password). We still need to complete the tests, however, the frontend team can start coding for these added features. I also added a potential topic for the agenda below.
 - Aaron: pizza tracking gauge
 - Merritt: troubleshooting backend setup
-- Rachel:
+- Rachel: Cypress, met with Juan re:cyp
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
-- Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
+- fix issues people were having with the backend - done
+- Cypress
 - Terence and Rajinder: Two pytests are failing: tests/actions/test_order_actions.py::TestOrderActions::test_get_orders & tests/routes/test_auth.py::TestAuth::test_if_not_is_admin_cannot_add_user
+
+- Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
+
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
