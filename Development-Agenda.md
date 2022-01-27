@@ -15,8 +15,8 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Thad:
 - Ethan:
 - Terence: Rajinder and I were able to complete the password issues (i.e. the user should be able to update their password and an admin should be able to update a user password). We still need to complete the tests, however, the frontend team can start coding for these added features. I also added a potential topic for the agenda below.
-- Aaron:
-- Merritt:
+- Aaron: pizza tracking gauge
+- Merritt: troubleshooting backend setup
 - Rachel:
 
 ### Agenda / Coding Topics
