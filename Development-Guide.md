@@ -146,15 +146,6 @@ heroku run python populate_seed_data.py
 ## Using Heroku db with Netlify app
 URL for current Netlify app is https://codefordc-flag.netlify.app/
 
-## Configuring Local App to Use Heroku
-Edit .env to change DATABASE_URL to postgresql://sjsvobfwbuxstn:f1ae55af7182cf11f507a8aedecbe3fb8a2d9d9c9ab31b7d592a6ba76aabbd24@ec2-44-193-111-218.compute-1.amazonaws.com:5432/dfg8msb1kcldh4
-
-If this does not work check URL by opening Heroku: 
-- navigate to codefordc-flag app within github-pipeline pipeline
-- click on Settings
-- click on Reveal Config Vars
-
-
 ## Creating Heroku Environment First Time
 
 This is for first time installation if you need to rebuild or create a new Heroku environment different from the existing codefordc-flag.  If you want to use codefordc-flag, see Configuring Heroku Environment
