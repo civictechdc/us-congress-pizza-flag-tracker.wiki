@@ -10,14 +10,7 @@
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Accomplised - Round Robin
-- Juan:
-- Rajinder:
-- Thad:
-- Ethan:
-- Terence:
-- Aaron:
-- Merritt:
-- Rachel:
+(Crash, but it happened :)
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
@@ -25,6 +18,15 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+
+Demo Plan:
+- Open site on computer with screen share
+- "Scan" QR Code
+- Advance the status
+- sort by order status descending.
+- Search for a flag 
+- Press edit button and show how you can change a flag.
+- Run Cypress testing
 
 ### Plans for upcoming week (round robin)
 
