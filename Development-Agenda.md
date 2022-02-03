@@ -41,12 +41,11 @@ Demo Plan:
 ### Retro (round robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
-- Thad:
+- Thad: Hoping to feel well for the demo. Glad to see password code.
 - Rajinder:
-- Terence:
 - Merritt:
-- Aaron:
-- Rachel:
+- Aaron: Feeling pretty good – progress
+- Rachel: Feeling good
 - Juan:
 
 ### What to do differently next time (from above):
