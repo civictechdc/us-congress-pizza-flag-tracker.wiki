@@ -1,6 +1,4 @@
 ## MVP for Proof of Concept
-- Screen for printing QR code ("QR code" button on FE => screen that just shows QR code with option to print) (Merritt)
-- Screen when scan QRCode (done?)
 - Restrict records retrieved for STATE staff (Rajinder)
 - Write up security/UI rules for updating status and adding office code (Ethan)
 - Main flow:
