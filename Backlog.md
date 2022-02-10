@@ -1,16 +1,20 @@
 ## MVP for Proof of Concept
 - Restrict records retrieved for STATE staff (Rajinder)
-- Write up security/UI rules for updating status and adding office code (Ethan)
+- Write up security/UI rules for updating status and adding office code (Ethan) (find link from Ethan on slack)
 - Main flow:
-  - Create order
-  - Print QR code and attach to a flag box
-  - Scan QR code through all phases, logging in as different users 
+  - [x] Create order
+  - [x] Print QR code and attach to a flag box with printout
+  - [ ] Cypress test: "Scan" QR code, or "scan" button, through all phases, logging in as different users
+- Take off ominous component "Remove All" from order list.
+- Create users for US state congressional offices (e.g. MD-01) to match already created admins for them (e.g. MD-01-ADMIN)
 
 ## MVP for Release
-- Force change pw on first log in unless env var CHANGE_ON_FIRST_LOGIN in backend is N (Terence)
-- Change password by user (Terence)
-- Admin: Change password of user (Rajinder)
-- Admin: Documentation on changing admin password from backend in case it is lost (Ethan)
+- On Scan page: Guard rails so you don't accidentally advance the order's status past another office's status.
+- [x] Change password by user (Terence)
+- [x] Admin: Change password of user (Rajinder)
+- [ ] Force change pw on first log in unless env var CHANGE_ON_FIRST_LOGIN in backend is N (Terence)
+    - That is, when congressional user signs in for the first time, prompt them to set a password.
+- [ ] Admin: Documentation on changing admin password from backend in case it is lost (Ethan)
 
 ## Implementation
   - Identify how orders are entered
@@ -22,11 +26,13 @@
 
 ## Other
 - UI Security (Aaron)
-  - Display user name on the screen
-  - Route to login page if not logged in
-  - Route to scan page when click on order if can_update_delete_orders is N
-  - Hide User Admin from everybody except if user home office is FED-ADMIN 
-  - Hide Create Order if can_update_delete_orders is N
+  - [x] Display user name on the screen
+  - [x] Route to login page if not logged in
+  - [ ] Redirect user to "scan" page when the user clicks on order, if permission `can_update_delete_orders` is N (clarify)
+    - Or hide the edit and make sure the route redirects you if you try to go there.
+  - [ ] Hide User Administration page from everybody *except* if user home office is `FED-ADMIN`
+      - [ ] Create admin page, or get the route from Ethan? 
+  - Hide Create Order if `can_update_delete_orders` is N
 - Update bugs, synchronize (Ethan)
 - Backend: File structure (Terence/Ethan)
 - UI (to discuss):
