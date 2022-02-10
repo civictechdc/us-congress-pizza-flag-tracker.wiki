@@ -22,6 +22,11 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 ### Agenda / Coding Topics
 - Round Robin suggestions
 - Layout/design feedback/review
+    - Standard Sort Order in the app (either: created date descending, or status as default would be okay)
+    - Create flag and take it from Step 0 to step 8 in a cypress test.
+    - Grouping pizza tracker diagram by office using gaps to distinguish.
+       - <img width="100" alt="image" src="https://user-images.githubusercontent.com/283343/153315110-af8bd36e-3a7b-425b-84a6-42d0d2e5f9dc.png">
+
 - Review PRs 
 - Terence present progress on log_model
 - Check app against [MVP list](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Backlog)
