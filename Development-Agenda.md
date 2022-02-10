@@ -22,6 +22,9 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 ### Agenda / Coding Topics
 - Round Robin suggestions
 - Layout/design feedback/review
+- Review PRs 
+- Terence present progress on log_model
+- Check app against [MVP list](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Backlog)
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
 
 ### Review Zenhub Assigned and Needs Assignments
