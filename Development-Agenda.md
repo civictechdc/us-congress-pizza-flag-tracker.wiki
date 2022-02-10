@@ -9,18 +9,19 @@
 ### Review Zenhub In Progress
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
-### Accomplised - Round Robin
-- Juan:
-- Rajinder:
-- Thad:
-- Ethan:
+### Accomplished - Round Robin
+- Juan: Backend environment issues. Migrations missing. (Related to prev. PR?)
+- Rajinder: TK?
+- Thad: Demoed project w/Merritt. Learned Cypress!
+- Ethan: Still on vacation??
 - Terence: Making good progress on the log_model. I added functionality to the log_controller and log_action files. 
-- Aaron:
-- Merritt:
-- Rachel:
+- Aaron: Busy w/interview prep, waiting to hear back on demo design feedback.
+- Merritt: Reinstated scan button, attended demo meeting, reviewed PRs
+- Rachel: Wrote initial frontend page to handle SELF password changing, tested with FED-ADMIN user.
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
+- Layout/design feedback/review
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
 
 ### Review Zenhub Assigned and Needs Assignments
