@@ -25,7 +25,7 @@
   - Review and approval from Flag committee of above
 
 ## Other
-- UI: Security (Aaron)
+- **UI:** Security (Aaron)
   - [x] Display user name on the screen
   - [x] Route to login page if not logged in
   - [ ] Redirect user to "scan" page when the user clicks on order, if permission `can_update_delete_orders` is N (clarify)
@@ -33,21 +33,21 @@
   - [ ] Hide User Administration page from everybody *except* if user home office is `FED-ADMIN`
       - [ ] Create admin page, or get the route from Ethan? 
   - Hide Create Order if `can_update_delete_orders` is N
-- UI (to discuss):
+- **UI** (to discuss):
   - Add "Update" and "QR Code" buttons to FE
   - Condensed output that displays 20+ orders on the screen at one time
-- UI/Backend: User maintenance (Ethan?)
+- **UI**/Backend: User maintenance (Ethan?)
   - List, Update Password
   - Create (done), Update, Delete user
-- UI: Applying styles (Aaron)
-- UI?: Error handling: duplicate order
-- UI: if someone fails to log on, they get "Request failed with status code 401" regardless of whether they got their password or the user name wrong.
+- **UI**: Applying styles (Aaron)
+- **UI**?: Error handling: duplicate order
+- **UI**: if someone fails to log on, they get "Request failed with status code 401" regardless of whether they got their password or the user name wrong.
 
-- Backend: File structure (Terence/Ethan)
-- Backend: Log table (Terence)
-- Backend: Security on backend for updating status for STATE office staff
+- **Backend**: File structure (Terence/Ethan)
+- **Backend**: Log table (Terence)
+- **Backend**: Security on backend for updating status for STATE office staff
 
-- Development Guide: Configuring Local Appp to Use Heroku (section temporarily removed because it contained heroku pwd information, section to be rewritten to hide sensitive information?) (Ethan)
+- **Development Guide**: Configuring Local Appp to Use Heroku (section temporarily removed because it contained heroku pwd information, section to be rewritten to hide sensitive information?) (Ethan)
 
 - Update bugs, synchronize (Ethan)
 - More tests
