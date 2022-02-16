@@ -5,7 +5,7 @@
   - [x] Create order
   - [x] Print QR code and attach to a flag box with printout
   - [ ] Cypress test: "Scan" QR code, or "scan" button, through all phases, logging in as different users
-- Take off ominous component "Remove All" from order list.
+- Take off ominous component "Remove All" from order list. (PR 68)
 - Create users for US state congressional offices (e.g. MD-01) to match already created admins for them (e.g. MD-01-ADMIN)
 
 ## MVP for Release
