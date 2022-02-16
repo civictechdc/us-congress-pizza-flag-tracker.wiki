@@ -16,7 +16,7 @@
     - That is, when congressional user signs in for the first time, prompt them to set a password.
 - [ ] Admin: Documentation on changing admin password from backend in case it is lost (Ethan)
 
-## Implementation
+## MVP for Implementation
   - Identify how orders are entered
   - Hosting plan
   - Support plan
