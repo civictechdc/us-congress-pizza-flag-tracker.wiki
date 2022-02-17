@@ -36,6 +36,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Aaron:
 - Rachel:
 - Juan:
+- Ethan: 
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
@@ -47,7 +48,9 @@ Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?
 - Aaron:
 - Rachel:
 - Juan:
+- Ethan: 
 
 ### What to do differently next time (from above):
 
+ - 
 ```
