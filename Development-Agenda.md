@@ -26,35 +26,38 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - UI PR from Aaron (5-10 minutes)
   - Approved PR. Suggested having an option to modify slant so orders show up level      
 - 2 PRs from Merritt (10 minutes)
-  - 
+  - Approved one. Will work with Ethan on the second.
 - Review the backlog (10 minutes)
 
 
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
-### Plans for upcoming week (round robin)
+### Plans for the upcoming week (round-robin)
 
 - Thad:
 - Rajinder:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
+- Terence: Complete phase 1 of the log_order_model and push a PR.
+- Merritt: Look for an item on the backlog to complete.
+- Aaron: Work on the redirect scan from the backlog.
+- Rachel: Clean up the error handling code for the frontend
+- Juan: Work with Rachel on Cypris
+- Ethan: Refactor the error handling on the backend. Write the security rules for users. Look at status rules with Merritt.
 
-### Retro (round robin, but not separate sections for each person)
+### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
 - Thad:
 - Rajinder:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
+- Terence: Pleased with progress. Learn more about JWT.
+- Merritt: Great having Ethan back. Happy with progress.
+- Aaron: Pleased with progress and where we ended today.
+- Rachel: +1 with Aaron
+- Juan: Optimistic
+- Ethan: Happy with how unexcited the meeting was: Things are running smoothly. Everyone knows their task well. Happy not to be the recorder.
 
 ### What to do differently next time (from above):
+- This format works well.
 
 =================================================================
 
