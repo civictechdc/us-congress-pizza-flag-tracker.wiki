@@ -22,8 +22,10 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 ### Agenda / Coding Topics
 - Round Robin suggestions
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
-- Error handling on the backend
-- 2 PRs from Merritt
+- Error handling on the backend (15-20 minutes)
+- UI PR from Aaron (5-10 minutes)
+- 2 PRs from Merritt (10 minutes)
+- Review the backlog (10 minutes)
 
 
 ### Review Zenhub Assigned and Needs Assignments
