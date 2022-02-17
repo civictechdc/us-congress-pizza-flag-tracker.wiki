@@ -10,7 +10,7 @@
 ### Review Zenhub In Progress
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
-### Accomplised - Round Robin
+### Accomplished - Round Robin
 - Juan:
 - Rajinder:
 - Thad:
@@ -27,7 +27,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
-### Plans for upcoming week (round robin)
+### Plans for the upcoming week (round-robin)
 
 - Thad:
 - Rajinder:
@@ -37,7 +37,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Rachel:
 - Juan:
 
-### Retro (round robin, but not separate sections for each person)
+### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
 - Thad:
