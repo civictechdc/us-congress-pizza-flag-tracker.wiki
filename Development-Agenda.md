@@ -24,7 +24,9 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
 - Error handling on the backend (15-20 minutes)
 - UI PR from Aaron (5-10 minutes)
+  - Approved PR. Suggested having an option to modify slant so orders show up level      
 - 2 PRs from Merritt (10 minutes)
+  - 
 - Review the backlog (10 minutes)
 
 
