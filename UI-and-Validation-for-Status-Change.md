@@ -1,9 +1,7 @@
 # Update Flag screen (does not apply to congressional office)
-| A | B | C |
+| Status | Offices Can Update Orders with the Following Status | Office Can Update Order to this Status |
 |------|------|------|
-| 1 | 2 | 3 |
-
-HOSS_RECEIVED
+|HOSS_RECEIVED|
 HOSS_VERIFIED
 AOC_RECEIVED
 AOC_FLOWN (optional)
