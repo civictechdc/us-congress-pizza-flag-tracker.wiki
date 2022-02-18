@@ -1,14 +1,14 @@
 # Update Flag screen (does not apply to congressional office)
 | Status | Offices Can Update Orders with the Following Status | Office Can Update Order to this Status |
 |------|------|------|
-|HOSS_RECEIVED|
-HOSS_VERIFIED
-AOC_RECEIVED
-AOC_FLOWN (optional)
-MAIL_RECEIVED
-STAFF_RECEIVED
-STAFF_CLOSED
-CONST_NOTIFIED
+|HOSS_RECEIVED|HOSS|HOSS|Only HOSS can set the status of an order that is at HOSS_RECEIVED and can set an order to that status
+|HOSS_VERIFIED|HOSS,AOC|HOSS,AOC|Only HOSS and AOC can set the status of an order that is at HOSS_VERIFIED and can set an order to that status.  AOC would would change status of an order with that status to advance and back to that status to revert.|
+|AOC_RECEIVED|AOC|AOC,MAIL|Only AOC can change the status of an order once it is marked as received| AOC and MAIL can both revert an order to this status if they have permission to change the status of the order.|
+|AOC_FLOWN (optional)|AOC|AOC,MAIL|Only AOC can change the status of an order once it is marked as received.  AOC and MAIL can both revert an order to this status if they have permission to change the status of the order.|
+|MAIL_RECEIVED|MAIL|STAFF|Only MAIL can change the status of an order once it is marked as received.  Since there is only one status for MAIL, only STAFF can revert to MAIL_RECEIVED|
+|STAFF_RECEIVED|STAFF|STAFF|Only Staff can change status once marked as received and only STAFF can mark it as received.|
+|STAFF_CLOSED|STAFF|STAFF|Only 
+CONST_NOTIFIED|STAFF|STAFF|
 
 ## Option 2: Only allow changes from certain statuses and to certain statuses based on office code.
 
