@@ -11,7 +11,7 @@ to do.
 
 ### Fed Staff User
 | User | Order Privilege | User and Password Privilege |
-|------|------------|
+|------|------------|------|
 | FED-ADMIN | create/read/update/delete any order | Add users and change passwords |
 | FED-AOC | create/read/update/delete any order | |
 | FED-HOSS | create/read/update/delete any order | |
