@@ -1,6 +1,6 @@
 # Update Flag screen (does not apply to congressional office)
 | Status | Offices Can Update Orders with the Following Status | Office Can Update Order to this Status | Comments |
-|------|------|------|
+|------|------|------|------|
 |HOSS_RECEIVED|HOSS|HOSS|Only HOSS can set the status of an order that is at HOSS_RECEIVED and can set an order to that status
 |HOSS_VERIFIED|HOSS,AOC|HOSS,AOC|Only HOSS and AOC can set the status of an order that is at HOSS_VERIFIED and can set an order to that status.  AOC would would change status of an order with that status to advance and back to that status to revert.|
 |AOC_RECEIVED|AOC|AOC,MAIL|Only AOC can change the status of an order once it is marked as received| AOC and MAIL can both revert an order to this status if they have permission to change the status of the order.|
