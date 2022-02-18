@@ -1,8 +1,20 @@
 # Update Flag screen (does not apply to congressional office)
-FED staff can update the status order screen that appears when scanning the QR code.  If any of these conditions apply, the user will get a prompt to confirm the change:
-   - New status is neither the next or previous status of the current status.  Note that MAIL_RECEIVED is optional so you may get some incorrect warnings.  However, if they are using the Update Status Screen which should be the default, this will not be an issue.
-   - FED STAFF (excluding FED-ADMIN): current-status.office_code != user.home_office_code and new-status.office_code != user.home_office_code
-   - CONGRESSIONAL STAFF: does not apply, congressional staff do not have update privileges, they can only update through Update Status Screen
+| A | B | C |
+|------|------|------|
+| 1 | 2 | 3 |
+
+HOSS_RECEIVED
+HOSS_VERIFIED
+AOC_RECEIVED
+AOC_FLOWN (optional)
+MAIL_RECEIVED
+STAFF_RECEIVED
+STAFF_CLOSED
+CONST_NOTIFIED
+
+## Option 2: Only allow changes from certain statuses and to certain statuses based on office code.
+
+
 
 # Update Status Screen
 When the user scans a QR code, the update status screen lets them either advance one status or revert.
@@ -33,25 +45,31 @@ add_statuses.py needs to be modified to populate office code.  Here is how the f
     * "status_code": "HOSS_RECEIVED"
     * "office_code": FED-HOSS
 
+
     * "description": "HOSS verified as printed and scanned physical QR code",
     * "status_code": "HOSS_VERIFIED" 
     * "office_code": FED-HOSS
+    * "transition_office_code": FED-AOC
 
     * "description": "AOC received flag from HOSS",
     * "status_code": "AOC_RECEIVED"
     * "office_code": FED-AOC
+    * "transition_office_code": FED-HOSS
 
     * "description": "AOC has flown flag and added certificate",
     * "status_code": "AOC_FLOWN"
     * "office_code": FED-AOC
+    * "transition_office_code": FED-HOSS
 
     * "description": "Mail Services picked up flag from AOC",
     * "status_code": "MAIL_RECEIVED"
     * "office_code": FED-MAIL
+    * "transition_office_code": FED-HOSS
 
     * "description": "Congressional Staffer received flag",
     * "status_code": "STAFF_RECEIVED"
     * "office_code": STATE
+    * "transition_office_code": FED-MAIL
 
     * "description": "Staffer order closed (Flag ready for shipment)",
     * "status_code": "STAFF_CLOSED"
@@ -62,4 +80,4 @@ add_statuses.py needs to be modified to populate office code.  Here is how the f
     * "office_code": STATE
 
     * "description": "Order canceled",
-    * "status_code": "CANCELED"nted as numbers.
+    * "status_code": "CANCELED"
