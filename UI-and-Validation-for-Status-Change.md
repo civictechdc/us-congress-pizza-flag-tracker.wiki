@@ -2,16 +2,21 @@
 
 - FED-ADMIN can update from any status to any status.  
 - Other FED users can update orders from and to statuses where the status has the same office code or statuses that they are allowed to transition to and from (see table below)
+- Congressional staff can revert to MAIL_RECEIVED
+
  
-| User Office Code | Transitions | 
+| Office | Transitions | 
 |------|------|
 | FED-HOSS | AOC_RECEIVED (advance) |
 | FED-AOC | HOSS_VERIFIED (revert), MAIL_RECEIVED (advance) |
 | FED-MAIL | AOC_RECEIVED (revert), AOC_FLOWN (revert), STAFF_RECEIVED (advance) |
-| CONGRESSIONAL STAFF (e.g., MA-02, NH-04, TX-04-ADMIN) | MAIL_RECEIVED (revert) |
+| STAFF (e.g., MA-02, NH-04, TX-04-ADMIN) | MAIL_RECEIVED (revert) |
 
 
-## Option 2: Only allow changes from certain statuses and to certain statuses based on office code.
+## Implementation
+
+- Above table is stored in model TRANSITIONS_ALLOWED.
+- Front end: 
 
 
 
@@ -35,7 +40,7 @@ Revert Status will be disabled if the previous status office code does not match
 
 
 # Modify Status Schema
-OFFICE_CODE needs to be re-added to the data model  (Was removed due to a foreign key constraint error and field was not being used.  Since OFFICE_CODE can be "STATE" there should be no constraint). To add the office_code change models.py and run ./refresh.sh.
+OFFICE needs to be re-added to the data model  (Was removed due to a foreign key constraint error and field was not being used.  Since OFFICE can be "STATE" there should be no constraint). To add the office_code change models.py and run ./refresh.sh.
 
 # Populate Status Office Code
 add_statuses.py needs to be modified to populate office code.  Here is how the field should be populated:
@@ -48,35 +53,30 @@ add_statuses.py needs to be modified to populate office code.  Here is how the f
     * "description": "HOSS verified as printed and scanned physical QR code",
     * "status_code": "HOSS_VERIFIED" 
     * "office_code": FED-HOSS
-    * "transition_office_code": FED-AOC
 
     * "description": "AOC received flag from HOSS",
     * "status_code": "AOC_RECEIVED"
     * "office_code": FED-AOC
-    * "transition_office_code": FED-HOSS
 
     * "description": "AOC has flown flag and added certificate",
     * "status_code": "AOC_FLOWN"
-    * "office_code": FED-AOC
-    * "transition_office_code": FED-HOSS
+    * "office": FED-AOC
 
     * "description": "Mail Services picked up flag from AOC",
     * "status_code": "MAIL_RECEIVED"
     * "office_code": FED-MAIL
-    * "transition_office_code": FED-HOSS
 
     * "description": "Congressional Staffer received flag",
     * "status_code": "STAFF_RECEIVED"
     * "office_code": STATE
-    * "transition_office_code": FED-MAIL
 
     * "description": "Staffer order closed (Flag ready for shipment)",
     * "status_code": "STAFF_CLOSED"
-    * "office_code": STATE
+    * "office": STATE
 
     * "description": "Constituent notified",
     * "status_code": "CONST_NOTIFIED"
-    * "office_code": STATE
+    * "office": STATE
 
     * "description": "Order canceled",
     * "status_code": "CANCELED"
