@@ -24,7 +24,7 @@ Revert Status will be disabled if the previous status office code does not match
 
 
 # Modify Status Schema
-OFFICE needs to be re-added to the data model  (Was removed due to a foreign key constraint error and field was not being used.  Since OFFICE can be "STATE" there should be no constraint). To add the office_code change models.py and run ./refresh.sh.
+OFFICE_CODE needs to be re-added to the data model  (Was removed due to a foreign key constraint error and field was not being used.  Since OFFICE_CODE can be "STATE" there should be no constraint). To add the office_code change models.py and run ./refresh.sh.
 
 # Populate Status Office Code
 add_statuses.py needs to be modified to populate office code.  Here is how the field should be populated:
@@ -56,11 +56,11 @@ add_statuses.py needs to be modified to populate office code.  Here is how the f
 
     * "description": "Staffer order closed (Flag ready for shipment)",
     * "status_code": "STAFF_CLOSED"
-    * "office": STATE
+    * "office_code": STATE
 
     * "description": "Constituent notified",
     * "status_code": "CONST_NOTIFIED"
-    * "office": STATE
+    * "office_code": STATE
 
     * "description": "Order canceled",
     * "status_code": "CANCELED"
