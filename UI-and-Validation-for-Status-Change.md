@@ -5,7 +5,7 @@
 - Congressional staff can revert to MAIL_RECEIVED
 
  
-| Office | Transitions | 
+| Office Code | Transitions | 
 |------|------|
 | FED-HOSS | AOC_RECEIVED (advance) |
 | FED-AOC | HOSS_VERIFIED (revert), MAIL_RECEIVED (advance) |
@@ -16,7 +16,10 @@
 ## Implementation
 
 - Above table is stored in model TRANSITIONS_ALLOWED.
-- Front end: 
+- Front end: Enable status if any of these conditions apply, else disable:
+  - Office code of user is FED-ADMIN
+  - Office code of user matches office code of status
+  - Office code of user f
 
 
 
