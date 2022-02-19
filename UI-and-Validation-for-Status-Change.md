@@ -4,10 +4,11 @@
 - Other FED users can update orders from and to statuses where the status has the same office code or statuses that they are allowed to transition to and from (see table below)
  
 | User Office Code | Transitions | 
+|------|------|
 | FED-HOSS | AOC_RECEIVED (advance) |
 | FED-AOC | HOSS_VERIFIED (revert), MAIL_RECEIVED (advance) |
 | FED-MAIL | AOC_RECEIVED (revert), AOC_FLOWN (revert), STAFF_RECEIVED (advance) |
-| CONGRESSIONAL STAFF (e.g., MA-02, NH-04, TX-04- | MAIL_RECEIVED (revert) |
+| CONGRESSIONAL STAFF (e.g., MA-02, NH-04, TX-04-ADMIN) | MAIL_RECEIVED (revert) |
 
 
 ## Option 2: Only allow changes from certain statuses and to certain statuses based on office code.
