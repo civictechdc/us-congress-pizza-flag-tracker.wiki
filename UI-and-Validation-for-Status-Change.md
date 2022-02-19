@@ -1,27 +1,8 @@
-# Update Flag screen 
-
-- FED-ADMIN can update from any status to any status.  
-- Other FED users can update orders from and to statuses where the status has the same office code or statuses that they are allowed to transition to and from (see table below)
-- Congressional staff can revert to MAIL_RECEIVED
-
- 
-| Office Code | Transitions | 
-|------|------|
-| FED-HOSS | AOC_RECEIVED (advance) |
-| FED-AOC | HOSS_VERIFIED (revert), MAIL_RECEIVED (advance) |
-| FED-MAIL | AOC_RECEIVED (revert), AOC_FLOWN (revert), STAFF_RECEIVED (advance) |
-| STAFF (e.g., MA-02, NH-04, TX-04-ADMIN) | MAIL_RECEIVED (revert) |
-
-
-## Implementation
-
-- Above table is stored in model TRANSITIONS_ALLOWED.
-- Front end: Enable status if any of these conditions apply, else disable:
-  - Office code of user is FED-ADMIN
-  - Office code of user matches office code of status
-  - Office code of user f
-
-
+# Update Flag screen (does not apply to congressional office)
+FED staff can update the status order screen that appears when scanning the QR code.  If any of these conditions apply, the user will get a prompt to confirm the change:
+   - New status is neither the next or previous status of the current status.  Note that MAIL_RECEIVED is optional so you may get some incorrect warnings.  However, if they are using the Update Status Screen which should be the default, this will not be an issue.
+   - FED STAFF (excluding FED-ADMIN): current-status.office_code != user.home_office_code and new-status.office_code != user.home_office_code
+   - CONGRESSIONAL STAFF: does not apply, congressional staff do not have update privileges, they can only update through Update Status Screen
 
 # Update Status Screen
 When the user scans a QR code, the update status screen lets them either advance one status or revert.
