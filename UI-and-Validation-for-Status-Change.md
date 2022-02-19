@@ -52,7 +52,7 @@ When the user scans a QR code, the update status screen lets them either advance
 ## Advancing Status
 
 ### Calculating Next Status
-By default, the calculated next status is the status in the status list that comes after the current status.  If current status is AOC_RECEIVED, rules are different. If current user is a FED user, the next status on the list and the calculated status are both AOC_FLOWN.  If the current user is a congressional staff, AOC_FLOWN is skipped and the calculated next status is STAFF_RECEIVED.
+By default, the calculated next status is the status in the status list that comes after the current status.  If current status is AOC_FLOWN, rules are different. If current user is FED-MAIL, the next status on the list and the calculated status are both MAIL_RECEIVED  If the current user is a congressional staff, MAIL_RECEIVED Is skipped and the calculated next status is STAFF_RECEIVED.
 
 ### Disabling Advance Status
 
@@ -60,6 +60,14 @@ Update Status (advance) will be disabled if the the current user's home office c
 - FED STAFF (does not apply to FED-ADMIN): next-status.home_office_code != user.home_office_code
 - CONGRESSIONAL STAFF: next-status.home_office_code != "STATE"
 - there is no next status
+
+## Reverting Status
+
+### Calculating Previous Status
+
+Log table can be queried to find the previous status
+
+### Disabling Revert Status
 
 Revert Status will be disabled if any of these conditions apply, i.e. the current use:
 - there is no previous status
