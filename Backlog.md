@@ -51,6 +51,7 @@
 
 - Update bugs, synchronize (Ethan)
 - More tests
+- update React Router (optional)
 
 
 
