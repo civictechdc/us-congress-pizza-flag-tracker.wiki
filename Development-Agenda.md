@@ -32,13 +32,13 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 ### Plans for the upcoming week (round-robin)
 
 - Thad: send questions to Ananda via email, then follow up with Ken aiming for March 4
-- Rajinder: ?
-- Terence: 
-- Merritt: 
-- Aaron: 
-- Rachel: 
+- Rajinder: work on wrapping up password issues with Terence
+- Terence: work on wrapping up password issues with Raj, user query implementation
+- Merritt: update the skip PR, and iron out some edge cases
+- Aaron: work on Backlog, check with Terence/Raj, tweak margin
+- Rachel: tweak PR, check with Ethan re: error handling, multi-user cypress tests, test server for cypress tests w/ Ethan
 - Juan: ?
-- Ethan: 
+- Ethan: format Questions for Ananda for clarity, test server for cypress tests w/ Rachel
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
