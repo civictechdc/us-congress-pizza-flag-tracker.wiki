@@ -10,18 +10,20 @@
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Accomplished - Round Robin
-- Juan:
-- Rajinder:
-- Thad:
-- Ethan:
-- Terence:
-- Aaron:
-- Merritt:
-- Rachel:
+- Juan: said he couldn't make tonight
+- Rajinder: ?
+- Thad: nothing new
+- Ethan: submitted a PR, working on improving the build scripts (copies .env automatically), reviewed PRs, started convo re: get Cong to adopt this without waiting for full implementation
+- Terence: will submit PR for order log model tomorrow, code reviewed with Ethan, testing before pushing PR
+- Aaron: PR waiting for scan page (check to see if it properly reroutes people), handled permissions for add order button
+- Merritt: cleaned my backend PR from last week, submitted new PR to handle to let staffers skip mail office
+- Rachel: PR to compenentize error handling, all errors call single function, work in progress
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
+- discuss getting Cong to adopt this without waiting for full implementation
+
 
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
