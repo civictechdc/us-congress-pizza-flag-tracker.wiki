@@ -43,7 +43,7 @@
 - **UI**?: Error handling: duplicate order
 - **UI**: if someone fails to log on, they get "Request failed with status code 401" regardless of whether they got their password or the user name wrong.
 
-- **Backend**: File structure (Terence/Ethan)
+- [ ] **Backend**: File structure (Terence/Ethan)
 - **Backend**: Log table (Terence)
 - **Backend**: Security on backend for updating status for STATE office staff
 
