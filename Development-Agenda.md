@@ -31,13 +31,13 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
-- Rajinder:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
+- Thad: send questions to Ananda via email, then follow up with Ken aiming for March 4
+- Rajinder: ?
+- Terence: 
+- Merritt: 
+- Aaron: 
+- Rachel: 
+- Juan: ?
 - Ethan: 
 
 ### Retro (round-robin, but not separate sections for each person)
