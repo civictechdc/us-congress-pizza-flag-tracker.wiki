@@ -17,12 +17,13 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Terence: will submit PR for order log model tomorrow, code reviewed with Ethan, testing before pushing PR
 - Aaron: PR waiting for scan page (check to see if it properly reroutes people), handled permissions for add order button
 - Merritt: cleaned my backend PR from last week, submitted new PR to handle to let staffers skip mail office
-- Rachel: PR to compenentize error handling, all errors call single function, work in progress
+- Rachel: PR to componentize error handling, all errors call single function, work in progress
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
-- discuss getting Cong to adopt this without waiting for full implementation
+- discuss getting Congress to adopt this without waiting for full implementation
+- review backlog
 
 
 ### Review Zenhub Assigned and Needs Assignments
