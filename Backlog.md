@@ -37,8 +37,10 @@
   - Add "Update" and "QR Code" buttons to FE
   - Condensed output that displays 20+ orders on the screen at one time
 - **UI**/Backend: User maintenance (Ethan?)
-  - List, Update Password
-  - Create (done), Update, Delete user
+  - users menu option to replace add users (only -ADMIN can access this page)
+    - click to get List of Users (see all users for their office)
+      - click on user -> Edit User Info
+        - Edit User screen -> change password or edit any field, delete
 - **UI**: Applying styles (Aaron)
 - **UI**?: Error handling: duplicate order
 - **UI**: if someone fails to log on, they get "Request failed with status code 401" regardless of whether they got their password or the user name wrong.
