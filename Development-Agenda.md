@@ -93,19 +93,19 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Aaron: work on Backlog, check with Terence/Raj, tweak margin
 - Rachel: tweak PR, check with Ethan re: error handling, multi-user cypress tests, test server for cypress tests w/ Ethan
 - Juan: ?
-- Ethan: format Questions for Ananda for clarity, test server for cypress tests w/ Rachel
+- Ethan: format Questions for Ananda for clarity, test server for cypress tests w/ Rachel, write Ananda, write up Security rules, refactor names for error handling
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
-- Thad:
-- Rajinder:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
+- Thad: good, just tired; liked talking about adoption
+- Rajinder: n/a
+- Terence: tired, but happy with progress; excited to work on user queries
+- Merritt: slightly tired, but in good spirits; happy anticipating the feedback from Ananda and Ken
+- Aaron: good, keep progress going; keep rolling!
+- Rachel: liked the convo re: adoption, feeling good
+- Juan: n/a
+- Ethan: feeling very good, not tired; pleased with ideas for adoption and enjoyed convo re: error handling
 
 ### What to do differently next time (from above):
 
