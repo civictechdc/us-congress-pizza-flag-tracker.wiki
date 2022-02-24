@@ -1,24 +1,57 @@
 # Security
 
-## Resources used
+## Resources used for backend authentication
 
 To implement security, two tutorials were used: https://www.bacancytechnology.com/blog/flask-jwt-authentication and 
 https://www.bezkoder.com/react-hooks-jwt-auth/.  Since the two tutorials were written separately, the flask app was tested 
 with postman and then the react tutorial was modified to match up with what the flask was expecting.  This took some work
 to do.
 
-## Functionality
+## Hiding Options
+
+### UI
+
+If can_create_update_delete_orders != Y (all users except FED-ADMIN, FED-HOSS, and FED-HOSS-ADMIN):
+  - Add Order should be hidden
+  - Admin button (previously Edit) on Order List should be hidden
+  - Update should say View if next status is undefined or empty string (not truthy).  For calculating next status, work with Merrit
+  - No need to hide Delete as that only appears on the Admin screen
+
+If user_admin != Y (all users without -ADMIN)
+  - Users (previously Create Users) should be disabled
+
+If can_change_own_password != Y (all users without -ADMIN)
+  - Change Password menu option should be disabled (menu option not currently implemented)
+
+If user_admin = Y and is_admin != Y and status code does not match ??
+
+If can_create_update_delete_orders = Y and is_admin != Y and status code does not match ??
+
+### Backend
+Error if:
+  - updating an order and can_create_update_delete_orders != Y 
+  - adding order and an order and can_create_update_delete_orders != Y
+  - del
+  - Update should say View if next status is undefined or empty string (not truthy).  For calculating next status, work with Merrit
+If user_admin != Y (all users without -ADMIN)
+  - Users (previously Create Users) should be disabled
+If can_change_own_password != Y (all users without -ADMIN)
+  - Change Password menu option should be disabled (menu option not currently implemented)
+
+
+
+## User Privileges Functionality
 
 ### Fed Staff User
 | User | Order Privilege | User and Password Privilege |
 |------|------------|------|
 | FED-ADMIN | create/read/update/delete any order | Add users and change passwords |
-| FED-AOC | create/read/update/delete any order | |
+| FED-AOC | | |
 | FED-HOSS | create/read/update/delete any order | |
-| FED-MAIL | create/read/update/delete any order | |
-| FED-AOC-ADMIN | create/read/update/delete any order | Change password for FED-AOC and FED-AOC-ADMIN |
-| FED-HOSS-ADMIN | create/read/update/delete any order | Change password for FED-AOC and FED-AOC-ADMIN |
-| FED-MAIL-ADMIN | create/read/update/delete any order | Change password for FED-AOC and FED-AOC-ADMIN |
+| FED-MAIL | | |
+| FED-AOC-ADMIN | | Change password for FED-AOC and FED-AOC-ADMIN |
+| FED-HOSS-ADMIN | | Change password for FED-AOC and FED-AOC-ADMIN |
+| FED-MAIL-ADMIN | | Change password for FED-AOC and FED-AOC-ADMIN |
 
 ### State Staff User
 
