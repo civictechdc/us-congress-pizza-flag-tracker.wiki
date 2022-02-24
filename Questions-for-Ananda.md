@@ -15,3 +15,5 @@ invite employee(s) to Wed Code Meeting
 selling point -> fewer lost flags will save everyone time and headaches
 
 consider -> current proof of concept limitations on orders vs flags
+
+can we buy them a printer that connects to a phone?
