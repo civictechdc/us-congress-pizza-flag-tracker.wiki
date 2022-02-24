@@ -13,3 +13,5 @@ ask staffers how their particular system works; ask as many staffers as we can
 invite employee(s) to Wed Code Meeting
 
 selling point -> fewer lost flags will save everyone time and headaches
+
+consider -> current proof of concept limitations on orders vs flags
