@@ -43,11 +43,11 @@
 - **UI**?: Error handling: duplicate order
 - **UI**: if someone fails to log on, they get "Request failed with status code 401" regardless of whether they got their password or the user name wrong.
 
-- [ ] **Backend**: File structure (Terence/Ethan)
+- [x] **Backend**: File structure (Terence/Ethan)
 - **Backend**: Log table (Terence)
-- **Backend**: Security on backend for updating status for STATE office staff
+- **Backend**: Security on the backend for updating status for STATE office staff
 
-- **Development Guide**: Configuring Local Appp to Use Heroku (section temporarily removed because it contained heroku pwd information, section to be rewritten to hide sensitive information?) (Ethan)
+- **Development Guide**: Configuring Local App to Use Heroku (section temporarily removed because it contained Heroku pwd information, section to be rewritten to hide sensitive information?) (Ethan)
 
 - Update bugs, synchronize (Ethan)
 - More tests
