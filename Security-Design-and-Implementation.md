@@ -12,7 +12,7 @@ to do.
 ### UI
 
 1. Rule: Only FED-ADMIN and FED-HOSS can create, update, and delete orders.
-         Attribute: user.can_create_update_delete_orders
+   <br/>Attribute: user.can_create_update_delete_orders
    Implementation: If can_create_update_delete_orders = N (all users except FED-ADMIN, FED-HOSS, and FED-HOSS-ADMIN):
     - Add Order menu option: Hide
     - Admin button (previously Edit) on Order List: Hide
