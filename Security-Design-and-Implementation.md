@@ -11,11 +11,16 @@ to do.
 
 ### UI
 
-If can_create_update_delete_orders != Y (all users except FED-ADMIN, FED-HOSS, and FED-HOSS-ADMIN):
-  - Add Order should be hidden
-  - Admin button (previously Edit) on Order List should be hidden
-  - Update should say View if next status is undefined or empty string (not truthy).  For calculating next status, work with Merrit
-  - No need to hide Delete as that only appears on the Admin screen
+1. Rule: Only FED-ADMIN and FED-HOSS can create, update, and delete orders.
+   Attribute: user.can_create_update_delete_orders
+   Implementation: If can_create_update_delete_orders = N (all users except FED-ADMIN, FED-HOSS, and FED-HOSS-ADMIN):
+    - Add Order menu option: Hide
+    - Admin button (previously Edit) on Order List: Hide
+    - Delete button on Admin screen: No need to hide, user cannot access
+    - Admin screen: Redirect to home screen if URL for admin screen directly typed
+2. Rule: From update status screen, you can only update to the next status sequentially if the office code of the status and your home office match.  Exception for sequential rule: If current status is AOC_RECIEVEDIf next sequential status is an optional status and office codes don't match, look at the next status after the 
+   Attributes: 
+    - Update should say View if next status is undefined or empty string (not truthy).  For calculating next status, work with Merrit
 
 If user_admin != Y (all users without -ADMIN)
   - Users (previously Create Users) should be disabled
