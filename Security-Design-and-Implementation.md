@@ -18,8 +18,10 @@ to do.
     - Admin button (previously Edit) on Order List: Hide
     - Delete button on Admin screen: No need to hide, user cannot access
     - Admin screen: Redirect to home screen if URL for admin screen directly typed
-2. Rule: From update status screen, you can only update to the next status sequentially if the office code of the status and your home office match.  Exception for sequential rule: If current status is AOC_RECIEVEDIf next sequential status is an optional status and office codes don't match, look at the next status after the 
-   Attributes: 
+2. Rule: From update status screen, you can only update to the next status sequentially if the office code of the status and user's home office match. For exception to sequential rule, see 2a.
+   Attributes: user.home_office_code, status.office_code
+   Implementation: When user selects update status, only display Update Status button if user is allowed to update the status.
+   2a.  If 
     - Update should say View if next status is undefined or empty string (not truthy).  For calculating next status, work with Merrit
 
 If user_admin != Y (all users without -ADMIN)
