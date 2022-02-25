@@ -14,8 +14,8 @@ to do.
 1. **Rule:** Only FED-ADMIN and FED-HOSS can create, update, and delete orders.
    **Visibility**: FED-ADMIN can view all orders, FED-HOSS can only view orders
    <br/>**Attribute:** 
-   <br/>*.     Rule:* user.can_create_update_delete_orders 
-   <br/>  *Visibility*: user.is_admin, user.home_office_code, status.office_code
+   <br/>*...Rule:* user.can_create_update_delete_orders 
+   <br/>*...Visibility*: user.is_admin, user.home_office_code, status.office_code
    <br/>**Implementation for rule: If can_create_update_delete_orders = N (all users except FED-ADMIN, FED-HOSS, and FED-HOSS-ADMIN):
     - Add Order menu option: Hide
     - Admin button (previously Edit) on Order List: Hide
