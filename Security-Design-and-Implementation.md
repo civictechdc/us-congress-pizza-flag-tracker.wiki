@@ -11,16 +11,24 @@ to do.
 
 ### UI
 
-1. **Rule:** Only FED-ADMIN and FED-HOSS can create, update, and delete orders.
-   <br/>**Visibility**: FED-ADMIN can view all orders, FED-HOSS can only view orders
+1. Only FED-ADMIN and FED-HOSS can create and delete orders.   Implementation: If can_create_update_delete_orders = N (all users except FED-ADMIN, FED-HOSS, and FED-HOSS-ADMIN):
+    - Add Order menu option: Hide
+    - Delete button on Order detail screen: Hide   b. All users can advance status if the office code of both the user and the next status[^1] match
+    - Backend: Controller raises exception if user cannot create or delete order
+2. FED-ADMIN can update all attributes and update status to any value.  FED-HOSS/FED-HOSS-ADMIN can update all attributes but can only update status to the next status[^1].  All other users can only update the status to the next status[^1].
+    - If is_admin=N, all fields are disabled on detail screen
+    - If office code of user and next status[^1] match, Update Status button is displayed.
+    - Backend: Controller for updating raises exception if user cannot create or delete order
+3. FED users have a choice of either viewing all orders or "active" orders.  An order is active for a FED user if office code of user and either the current or next status[^1] match.
+4. State users can view either all orders where office code of user and the order match or "active orders".  An order is active for a FED user if office code of user and either the current or next status[^1] match.
+   
+
+   <br/>**Visibility**: FED-ADMIN can view all orders, all others can only view orders if either (1) office code of user and status match or (2) office code of user and next status match[^1]
    <br/>**Attribute:** 
    <br/>*.  Rule:* user.can_create_update_delete_orders 
-   <br/>*. Visibility*: user.is_admin, user.home_office_code, status.office_code
-   <br/>**Implementation for rule:** If can_create_update_delete_orders = N (all users except FED-ADMIN, FED-HOSS, and FED-HOSS-ADMIN):
-    - Add Order menu option: Hide
-    - Admin button (previously Edit) on Order List: Hide
-    - Delete button on Admin screen: No need to hide, user cannot access
-    - Admin screen: Redirect to home screen if URL for admin screen directly typed
+   <br/>*. Visibility*: user.is_admin, user.home_office_code, status.office_code, status.sequence
+
+    - Enter URL 
 2. **Rule:** From update status screen, you can only update to the next status sequentially if the office code of the status and user's home office match. For exception to sequential rule, see 2a.
    <br/>**Attributes:** user.home_office_code, status.office_code
    <br/>**Implementation:** When user selects update status, only display Update Status button if user is allowed to update the status.
