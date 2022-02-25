@@ -15,14 +15,14 @@ to do.
     - Add Order menu option: Hide
     - Delete button on Order detail screen: Hide   b. All users can advance status if the office code of both the user and the next status[^1] match
     - Backend: Controller raises exception if user cannot create or delete order
-2. FED-ADMIN can update all attributes and update status to any value.  FED-HOSS/FED-HOSS-ADMIN can update all attributes but can only update status to the next status[^1].  All other users can only update the status to the next status[^1].
+2. FED-ADMIN can update all attributes and update status to any value.  FED-HOSS/FED-HOSS-ADMIN can update all attributes but can only update status to the next status[^big].  All other users can only update the status to the next status[^1].
     - If is_admin=N, all fields are disabled on detail screen
     - If office code of user and next status[^1] match, Update Status button is displayed.
     - Backend: Controller for updating raises exception if user cannot create or delete order
 3. FED users have a choice of either viewing all orders or "active" orders.  An order is active for a FED user if office code of user and either the current or next status[^1] match.
 4. State users can view either all orders where office code of user and the order match or "active orders".  An order is active for a FED user if office code of user and either the current or next status[^1] match.
 
-[^1]: This is a FOotnote
+[^big]: This is a FOotnote
    
 
    <br/>**Visibility**: FED-ADMIN can view all orders, all others can only view orders if either (1) office code of user and status match or (2) office code of user and next status match[^1]
