@@ -13,9 +13,9 @@ to do.
 
 1. Only FED-ADMIN and FED-HOSS can create and delete orders.   Implementation: If can_create_update_delete_orders = N (all users except FED-ADMIN, FED-HOSS, and FED-HOSS-ADMIN):
     - Add Order menu option: Hide
-    - Delete button on Order detail screen: Hide   b. All users can advance status if the office code of both the user and the next status[^1] match
+    - Delete button on Order detail screen: Hide  
     - Backend: Controller raises exception if user cannot create or delete order
-2. FED-ADMIN can update all attributes and update status to any value.  FED-HOSS/FED-HOSS-ADMIN can update all attributes but can only update status to the next status[^big].  All other users can only update the status to the next status[^1].
+2. FED-ADMIN can update all attributes and update status to any value.  FED-HOSS/FED-HOSS-ADMIN can update all attributes but can only update status to the next status<sup>1</sup>.  All other users can only update the status to the next status[^1].
     - If is_admin=N, all fields are disabled on detail screen
     - If office code of user and next status[^1] match, Update Status button is displayed.
     - Backend: Controller for updating raises exception if user cannot create or delete order
