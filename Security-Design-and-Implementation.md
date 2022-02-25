@@ -11,28 +11,33 @@ to do.
 
 ### UI
 
-1. Rule: Only FED-ADMIN and FED-HOSS can create, update, and delete orders.
-   <br/>Attribute: user.can_create_update_delete_orders
-   Implementation: If can_create_update_delete_orders = N (all users except FED-ADMIN, FED-HOSS, and FED-HOSS-ADMIN):
+1. **Rule:** Only FED-ADMIN and FED-HOSS can create, update, and delete orders.
+   **Visibility**: FED-ADMIN can view all orders, FED-HOSS can only view orders
+   <br/>**Attribute:** *Rule:* user.can_create_update_delete_orders *Visibility*: user.is_admin, user.home_office_code, status.office_code
+   <br/>**Implementation for rule: If can_create_update_delete_orders = N (all users except FED-ADMIN, FED-HOSS, and FED-HOSS-ADMIN):
     - Add Order menu option: Hide
     - Admin button (previously Edit) on Order List: Hide
     - Delete button on Admin screen: No need to hide, user cannot access
     - Admin screen: Redirect to home screen if URL for admin screen directly typed
-2. Rule: From update status screen, you can only update to the next status sequentially if the office code of the status and user's home office match. For exception to sequential rule, see 2a.
-   Attributes: user.home_office_code, status.office_code
-   Implementation: When user selects update status, only display Update Status button if user is allowed to update the status.
-   2a.  If 
-    - Update should say View if next status is undefined or empty string (not truthy).  For calculating next status, work with Merrit
+2. **Rule:** From update status screen, you can only update to the next status sequentially if the office code of the status and user's home office match. For exception to sequential rule, see 2a.
+   <br/>**Attributes:** user.home_office_code, status.office_code
+   <br/>**Implementation:** When user selects update status, only display Update Status button if user is allowed to update the status.
+   <br>2a. Exception: If status is AOC-RECEIVED and user is FED-MAIL, AOC-FLOWN is skipped and next status is MAIL-RECEIVED.
+3. **Rule:** If user cannot update status from update status screen, Update button should say View and when clicked, user should go to a view screen.   
+4.  **Rule:** Only admins (user with -ADMIN) can add, create, update, or delete users.
+   <br/>**Attributes:** user.user_admin 
+   <br/>**Implementation:** If user_admin = N, disable Users menu option (previously Create Users) 
+5. 
 
-If user_admin != Y (all users without -ADMIN)
-  - Users (previously Create Users) should be disabled
-
-If can_change_own_password != Y (all users without -ADMIN)
+   <br/>**Attributes:** 
+   <br/>**Implementation:**If can_change_own_password != Y (all users without -ADMIN)
   - Change Password menu option should be disabled (menu option not currently implemented)
 
-If user_admin = Y and is_admin != Y and status code does not match ??
+   <br/>**Attributes:** 
+   <br/>**Implementation:**If user_admin = Y and is_admin != Y and status code does not match ??
 
-If can_create_update_delete_orders = Y and is_admin != Y and status code does not match ??
+   <br/>**Attributes:** 
+   <br/>**Implementation:**If can_create_update_delete_orders = Y and is_admin != Y and status code does not match ??
 
 ### Backend
 Error if:
