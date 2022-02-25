@@ -22,7 +22,7 @@ to do.
 3. FED users have a choice of either viewing all orders or "active" orders.  An order is active for a FED user if office code of user and either the current or next status[^1] match.
 4. State users can view either all orders where office code of user and the order match or "active orders".  An order is active for a FED user if office code of user and either the current or next status[^1] match.
 
-[^1]: FOotnote
+[^1]:This is a FOotnote
    
 
    <br/>**Visibility**: FED-ADMIN can view all orders, all others can only view orders if either (1) office code of user and status match or (2) office code of user and next status match[^1]
