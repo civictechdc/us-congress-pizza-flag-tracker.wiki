@@ -1,3 +1,6 @@
+# Calculating Next Status
+By default, next status of a specific status is the status that is the next status sequentially on the status list.  For the FED-MAIL account, if an order has a status of AOC_RECEIVED then the optional AOC_FLOWN is ignored and the next status is MAIL_RECEIVED.
+
 # Security for Orders
 
 Attributes: user.is_admin, user.can_manage_orders, user.home_office_code, status.office_code, order.office_code
@@ -6,14 +9,14 @@ Attributes: user.is_admin, user.can_manage_orders, user.home_office_code, status
     - Add Order menu option: Hide
     - Delete button on Order detail screen: Hide  
     - Backend: Controller raises exception
-2. FED-ADMIN can update all attributes and update status to any value.  FED-HOSS/FED-HOSS-ADMIN can update all attributes but can only update status to the *next status*<sup>see note below</sup>.  All other users can only update the status to the *next status*.
+2. FED-ADMIN can update all attributes and update status to any value.  FED-HOSS/FED-HOSS-ADMIN can update all attributes but can only update status to the next status.  All other users can only update the status to the next status.
     - If **user.is_admin**=N, all fields are disabled on detail screen
-    - If **office code** of user and *next status* match, Update Status button is displayed.
+    - If **office code** of user and next status match, Update Status button is displayed.
     - Backend: Controller for updating raises exception if **user.can_manage_order** = N.
-3. FED-ADMIN can view all orders.  FED users have a choice of either viewing all orders or "active" orders.  An order is active for a FED user if **office code** of user and either the current or *next status* match.
+3. FED-ADMIN can view all orders.  FED users have a choice of either viewing all orders or "active" orders.  An order is active for a FED user if **office code** of user and either the current or next status match.
    - If **user.is_admin**=N, UI will give option of viewing all orders or active orders
    - Backend: separate controllers for viewing all or active orders.  Records filtered based on rules.
-4. State users can view either all orders where office code of user and the order match or "active orders".  An order is active for a FED user if office code of user and either the current or *next status* match.
+4. State users can view either all orders where office code of user and the order match or "active orders".  An order is active for a FED user if office code of user and either the current or next status match.
    - If **user.is_admin=N**, UI will give option of viewing all orders or active orders
    - Backend: same controllers as backend but if state user, the controller for all orders will use a different query
 
