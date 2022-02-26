@@ -1,5 +1,7 @@
-# Calculating Next Status
-By default, next status of a specific status is the status that is the next status sequentially on the status list.  For the FED-MAIL account, if an order has a status of AOC_RECEIVED then the optional AOC_FLOWN is ignored and the next status is MAIL_RECEIVED.
+# Calculating Next Legitimate Status
+- Next potential status is used to calculate next legitimate status.  
+- By default, next potential status of an order is the status that is the status that proceeds the order status on the status list.  For the FED-MAIL account, if an order has a status of AOC_RECEIVED then the optional AOC_FLOWN is ignored and the next status is MAIL_RECEIVED.  If there is no next status on the status list, then the next potential status is blank.
+- If the office code of the next potential status and the current user match, the legitimate status is set to the potential status, otherwise there is no legitimate status.
 
 # Security for Orders
 
@@ -9,9 +11,11 @@ Attributes: user.is_admin, user.can_manage_orders, user.home_office_code, status
     - Add Order menu option: Hide
     - Delete button on Order detail screen: Hide  
     - Backend: Controller raises exception
-2. FED-ADMIN can update all attributes and update status to any value.  FED-HOSS/FED-HOSS-ADMIN can update all attributes but can only update status to the next status.  All other users can only update the status to the next status.
+2. FED-ADMIN can update all attributes and update status to any value.  FED-HOSS/FED-HOSS-ADMIN can update all attributes but can only update status to the next legitimate status.  All other users can only update the status to the next status.
     - If **user.is_admin**=N, all fields are disabled on detail screen
-    - If **office code** of user and next status match, Update Status button is displayed.
+    - If **office code** of user and next legitimate status match, Update Status button is displayed.
+    - If **office code** of user and current order match, Revert Status is enabled (see exception below if status is COMPLETED), otherwise Revert Status is disabled.
+    - If status is COMPLETED and office code of user and current order match and order was updated within the last hour, 
     - Backend: Controller for updating raises exception if **user.can_manage_order** = N.
 3. FED-ADMIN can view all orders.  FED users have a choice of either viewing all orders or "active" orders.  An order is active for a FED user if **office code** of user and either the current or next status match.
    - If **user.is_admin**=N, UI will give option of viewing all orders or active orders
