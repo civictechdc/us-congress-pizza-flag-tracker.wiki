@@ -1,3 +1,5 @@
+# Security Changes
+
 # Security for Orders
 
 Attributes: user.is_admin, user.can_manage_orders, user.home_office_code, status.office_code, order.office_code
@@ -39,6 +41,12 @@ Attributes: user.is_admin, user.can_manage_users, user.home_office_code, user.pe
 5. A user can delete any user they can view unless the target user has performed any database actions.
    - UI: If target user.performed_action=Y, disable Delete button.
    - Backend: Controller will raise exception if target user.performed_action=Y.  If user performs any action in db, user.performed_action is set to Y.
+
+# Change Own Password
+By default, all ADMIN users can change their own password and non ADMIN users cannot.  ADMIN users can modify the setting for any users they can update.
+- UI: Hide Change Password option if user.can_update_own_password=N
+- Backend: Controller will raise exception if user.can_update_own_password=N
+- Attributes: user.can_update_own_password
 
 # Fed Staff Security
 
