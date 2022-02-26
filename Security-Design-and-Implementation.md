@@ -55,15 +55,15 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
   - revert status AOC-RECEIVED to HOS-xxxx based on rules for reverting
 - FED-HOSS-
   
-| User | Is Admin | Manage User | Manage Order|
-|------|----------|-------------|-------------|
-| FED-ADMIN | Y | Y | Y |
-| FED-AOC | N | N | N |
-| FED-HOSS | N | N | Y |
-| FED-MAIL | N | N | N |
-| FED-AOC-ADMIN | N | Y | N |
-| FED-HOSS-ADMIN | N | Y | Y |
-| FED-MAIL-ADMIN | N | Y | N |
+| User | Is Admin | Manage User | Manage Order| Self Update Password|
+|------|----------|-------------|-------------|---------------------|
+| FED-AOC | N | N | N | N |
+| FED-HOSS | N | N | Y | N |
+| FED-MAIL | N | N | N | N |
+| FED-ADMIN | Y | Y | Y | Y |
+| FED-AOC-ADMIN | N | Y | N | Y |
+| FED-HOSS-ADMIN | N | Y | Y | Y |
+| FED-MAIL-ADMIN | N | Y | N | Y |
 
 
 # State Staff Security
