@@ -1,5 +1,3 @@
-# Security Changes
-
 # Security for Orders
 
 Attributes: user.is_admin, user.can_manage_orders, user.home_office_code, status.office_code, order.office_code
