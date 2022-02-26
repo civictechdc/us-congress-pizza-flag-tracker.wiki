@@ -1,13 +1,4 @@
-# Security
-
-## Resources used for backend authentication
-
-To implement security, two tutorials were used: https://www.bacancytechnology.com/blog/flask-jwt-authentication and 
-https://www.bezkoder.com/react-hooks-jwt-auth/.  Since the two tutorials were written separately, the flask app was tested 
-with postman and then the react tutorial was modified to match up with what the flask was expecting.  This took some work
-to do.
-
-## Security for Orders
+# Security for Orders
 
 Attributes: user.is_admin, user.can_manage_orders, user.home_office_code, status.office_code, order.office_code
 
@@ -26,7 +17,7 @@ Attributes: user.is_admin, user.can_manage_orders, user.home_office_code, status
    - If **user.is_admin=N**, UI will give option of viewing all orders or active orders
    - Backend: same controllers as backend but if state user, the controller for all orders will use a different query
 
-## Security for Users
+# Security for Users
 Attributes: user.is_admin, user.can_manage_users, user.home_office_code, user.performed_action
 
 1. Only admins (user with -ADMIN) can create users.  FED-ADMIN can create a user for any office, other users can only create users associated with their home office code. 
@@ -49,9 +40,7 @@ Attributes: user.is_admin, user.can_manage_users, user.home_office_code, user.pe
    - UI: If target user.performed_action=Y, disable Delete button.
    - Backend: Controller will raise exception if target user.performed_action=Y.  If user performs any action in db, user.performed_action is set to Y.
 
-## User Privileges Functionality
-
-### Fed Staff Userw
+# Fed Staff Security
 
 - FED-ADMIN can do anything
 - FED-HOSS can 
@@ -71,10 +60,18 @@ Attributes: user.is_admin, user.can_manage_users, user.home_office_code, user.pe
 | FED-MAIL-ADMIN | N | Y | N |
 
 
-### State Staff User
+# State Staff Security
 
 Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would apply to all state staff. 
 | User | Is Admin | Manage User | Manage Order|
 |------|----------|-------------|-------------|
 | MA-02 | N | N | N |
 | MA-02-ADMIN | N | Y | N |
+
+# Appendix: Resources used for backend authentication
+
+To implement security, two tutorials were used: https://www.bacancytechnology.com/blog/flask-jwt-authentication and 
+https://www.bezkoder.com/react-hooks-jwt-auth/.  Since the two tutorials were written separately, the flask app was tested 
+with postman and then the react tutorial was modified to match up with what the flask was expecting.  This took some work
+to do.
+
