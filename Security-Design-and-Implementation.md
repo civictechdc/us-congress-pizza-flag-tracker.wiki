@@ -51,7 +51,15 @@ Attributes: user.is_admin, user.can_manage_users, user.home_office_code, user.pe
 
 ## User Privileges Functionality
 
-### Fed Staff User
+### Fed Staff Userw
+
+- FED-ADMIN can do anything
+- FED-HOSS can 
+  - add orders, 
+  - update orders that are in status HOSS-RECEIVED or HOSS-xxxx, with exception that status can only be advanced to next status
+  - revert status AOC-RECEIVED to HOS-xxxx based on rules for reverting
+- FED-HOSS-
+  
 | User | Is Admin | Manage User | Manage Order|
 |------|----------|-------------|-------------|
 | FED-ADMIN | Y | Y | Y |
