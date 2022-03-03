@@ -10,18 +10,22 @@
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Accomplished - Round Robin
-- Juan:
-- Rajinder:
-- Thad:
-- Ethan:
-- Terence:
-- Aaron:
+- Juan: Sent pull request for named parameters
+- Rajinder: Terence and I worked on the admin password tests 
+- Thad: Sent Ananda an email requesting a meeting on Friday and questions
+- Ethan: Revamped the security document based on the discussions from the last meeting.
+- Terence: I worked with Rajinder in the Admin tests and created the route and function to display all users.
+- Aaron: 
 - Merritt:
-- Rachel:
+- Rachel: Wrote Cyprus tests to move flags from one office to the next and encountered errors with the code.
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
+- Running the backend in Dev mode (running the front-end tests with the backend in dev mode) 4
+- Review the Security Doc 1
+- Walkthrough the security code 2
+- Admin tests (password change) 3
 
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
