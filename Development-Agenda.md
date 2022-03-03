@@ -1,6 +1,6 @@
 =================================================================
 
-## Wednesday 02, 2022
+## Wednesday March 02, 2022
 
 ### Review Pull Requests xxx
 - https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
