@@ -22,7 +22,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 ### Agenda / Coding Topics
 - Round Robin suggestions
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
-- Running the backend in Dev mode (running the front-end tests with the backend in dev mode) 4
+- Running the backend in Dev mode (running the front-end tests with the backend in dev mode)- Tabled to next week
 - Review the Security Doc 1
 - Walkthrough the security code 2
 - Admin tests (password change) 3
@@ -33,13 +33,13 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 ### Plans for the upcoming week (round-robin)
 
 - Thad:
-- Rajinder:
-- Terence:
+- Rajinder: Work with Terence to work on Admin password tests
+- Terence: See above and add new security fields
 - Merritt:
 - Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
+- Rachel: Will try to address changes on the pull request and make the front-end user list.
+- Juan: Fix Pull request for the keyword arguments.
+- Ethan: Clean up the security document. Maybe change the variable names in a function.
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
@@ -56,61 +56,6 @@ Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?
 ### What to do differently next time (from above):
 
  - 
-=================================================================
-
-## Mar 02, 2022
-
-### Review Pull Requests xxx
-- https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
-- https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls
-
-### Review Zenhub In Progress
-https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
-
-### Accomplished - Round Robin
-- Juan:
-- Rajinder:
-- Thad: out
-- Ethan:
-- Terence:
-- Aaron:
-- Merritt:
-- Rachel:
-
-### Agenda / Coding Topics
-- Round Robin suggestions
-- Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
-- testing server to host testing db based on parameter for cypress tests
-
-### Review Zenhub Assigned and Needs Assignments
-https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
-
-### Plans for the upcoming week (round-robin)
-
-- Thad:
-- Rajinder:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
-
-### Retro (round-robin, but not separate sections for each person)
-Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
-
-- Thad:
-- Rajinder:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
-
-### What to do differently next time (from above):
-
-
 =================================================================
 
 ## Feb 23, 2022
