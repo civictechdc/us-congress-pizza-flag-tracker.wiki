@@ -70,24 +70,24 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
   - revert status AOC-RECEIVED to HOS-xxxx based on rules for reverting
 - FED-HOSS-
   
-| User | Manage All Users | Manage User | Manage Order| Update Own Password | Can Have Active Orders | Can Be Deleted |
-|------|----------|-------------|-------------|---------------------|-------|-----|
-| FED-AOC | N | N | N | N | Y | N |
-| FED-HOSS | N | N | Y | N | Y | N |
-| FED-MAIL | N | N | N | N | Y | N |
-| FED-ADMIN | Y | Y | Y | Y | N | N |
-| FED-AOC-ADMIN | N | Y | N | Y | Y | N |
-| FED-HOSS-ADMIN | N | Y | Y | Y | Y | N |
-| FED-MAIL-ADMIN | N | Y | N | Y | Y | N |
+| User | Manage All Users | Manage User | Manage Order| Update Own Password | Can Have Active Orders | Can Be Deleted | Can View All Users |
+|------|----------|-------------|-------------|---------------------|-------|-----|----|
+| FED-AOC | N | N | N | N | Y | N | Y |
+| FED-HOSS | N | N | Y | N | Y | N | Y |
+| FED-MAIL | N | N | N | N | Y | N | Y |
+| FED-ADMIN | Y | Y | Y | Y | N | N | Y |
+| FED-AOC-ADMIN | N | Y | N | Y | Y | N | Y |
+| FED-HOSS-ADMIN | N | Y | Y | Y | Y | N | Y |
+| FED-MAIL-ADMIN | N | Y | N | Y | Y | N | Y |
 
 
 # State Staff Security
 
 Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would apply to all state staff. 
-| User | Manage All Users | Manage User | Manage Order| Update Own Password | Can Have Active Orders | Can Be Deleted |
-|------|----------|-------------|-------------|---------------------|-------|-----|
-| MA-02 | N | N | N | N | Y | N |
-| MA-02-ADMIN | N | Y | N | Y | Y | N |
+| User | Manage All Users | Manage User | Manage Order| Update Own Password | Can Have Active Orders | Can Be Deleted | Can View All Orders |
+|------|----------|-------------|-------------|---------------------|-------|-----|----|
+| MA-02 | N | N | N | N | Y | N | N |
+| MA-02-ADMIN | N | Y | N | Y | Y | N | N |
 
 # Appendix: Resources used for backend authentication
 
