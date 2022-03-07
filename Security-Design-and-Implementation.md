@@ -17,10 +17,10 @@ Attributes: user.can_have_active_orders, user.can_manage_orders, user.home_offic
     - Add Order menu option: Hide
     - Delete button on Order detail screen: Hide  
     - Backend: Controller raises exception
-2. FED-ADMIN can update all attributes and update status to any value.  FED-HOSS/FED-HOSS-ADMIN can update all attributes but can only update status to the next legitimate status.  All other users can only update the status to the next status.
+2. FED-ADMIN can update all attributes and update status to any value.  FED-HOSS/FED-HOSS-ADMIN can update all attributes but can only update status to the next legitimate status.  All other users can only update the status to the next legitimate status.
     - If **user.can_manage_orders**=Y, input fields are displayed, else all info listed as plain text
     - If next legitimate status match is not blank, Update Status button is displayed with the next legitimate status else it is hidden.
-    - If **office code** of user and current order match, Revert Status is displayed (see exception below if status is COMPLETED), otherwise Revert Status is hidden.  For now, it can display the previous status from the status list.  Once logs are created, system should use previous status of order.
+    - If previous legitimate status is not blank, Revert Status is displayed (see exception below if status is COMPLETED), otherwise Revert Status is hidden.  For now, it can display the previous status from the status list.  Once logs are created, system should use previous status of order.
     - If status is COMPLETED and office code of user and current order match and order was updated within the last hour, Revert Status is disabled.
     - Backend: 
       - Controller for updating orders raises exception if **user.can_manage_order** = N.  
