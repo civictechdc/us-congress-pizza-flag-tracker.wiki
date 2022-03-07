@@ -1,45 +1,53 @@
-# Calculating Next Legitimate Status
+# Calculating Next / Previous Legitimate Status
+Next status:
 - Next potential status is used to calculate next legitimate status.  
 - By default, next potential status of an order is the status that is the status that proceeds the order status on the status list.  For the FED-MAIL account, if an order has a status of AOC_RECEIVED then the optional AOC_FLOWN is ignored and the next status is MAIL_RECEIVED.  If there is no next status on the status list, then the next potential status is blank.
 - If the office code of the next potential status and the current user match, the legitimate status is set to the potential status, otherwise there is no legitimate status.
 
+Previous Legitimate Status
+- Previous potential status is used to calculate previous legitimate status.  
+- Until log is created, previous potential status of an order is the status that is the status that precedes the order status on the status list.  After log is created, if previous status is optional, look it up in the log table.
+- If the office code of the previous potential status and the current user match, the legitimate status is set to the potential status, otherwise there is no legitimate status.
+
 # Security for Orders
 
-Attributes: user.is_admin, user.can_manage_orders, user.home_office_code, status.office_code, order.office_code
+Attributes: user.can_have_active_orders, user.can_manage_orders, user.home_office_code, status.office_code, order.office_code
 
 1. Only FED-ADMIN and FED-HOSS can create and delete orders.   Implementation: If **can_manage_orders** = N (all users except FED-ADMIN, FED-HOSS, and FED-HOSS-ADMIN):
     - Add Order menu option: Hide
     - Delete button on Order detail screen: Hide  
     - Backend: Controller raises exception
 2. FED-ADMIN can update all attributes and update status to any value.  FED-HOSS/FED-HOSS-ADMIN can update all attributes but can only update status to the next legitimate status.  All other users can only update the status to the next status.
-    - If **user.is_admin**=N, all fields are disabled on detail screen
-    - If **office code** of user and next legitimate status match, Update Status button is displayed.
-    - If **office code** of user and current order match, Revert Status is enabled (see exception below if status is COMPLETED), otherwise Revert Status is disabled.
-    - If status is COMPLETED and office code of user and current order match and order was updated within the last hour, 
-    - Backend: Controller for updating raises exception if **user.can_manage_order** = N.
-3. FED-ADMIN can view all orders.  FED users have a choice of either viewing all orders or "active" orders.  An order is active for a FED user if **office code** of user and either the current or next status match.
-   - If **user.is_admin**=N, UI will give option of viewing all orders or active orders
-   - Backend: separate controllers for viewing all or active orders.  Records filtered based on rules.
-4. State users can view either all orders where office code of user and the order match or "active orders".  An order is active for a FED user if office code of user and either the current or next status match.
-   - If **user.is_admin=N**, UI will give option of viewing all orders or active orders
-   - Backend: same controllers as backend but if state user, the controller for all orders will use a different query
+    - If **user.can_manage_orders**=Y, input fields are displayed, else all info listed as plain text
+    - If next legitimate status match is not blank, Update Status button is displayed with the next legitimate status else it is hidden.
+    - If **office code** of user and current order match, Revert Status is displayed (see exception below if status is COMPLETED), otherwise Revert Status is hidden.  For now, it can display the previous status from the status list.  Once logs are created, system should use previous status of order.
+    - If status is COMPLETED and office code of user and current order match and order was updated within the last hour, Revert Status is disabled.
+    - Backend: 
+      - Controller for updating orders raises exception if **user.can_manage_order** = N.  
+      - Controller for updating status raises exception if status does not equal next legitimate status
+      - Controller for reverting status raises exception if status does not equal previous legitimate status 
+3. If user is not FED-ADMIN (can_have_active_orders=Y), users have a choice of either viewing all orders or "active" orders.  
+4. All orders:
+   - FED users can view all orders (is_fed=Y)
+   - For state users, all orders option displays records where office code of user and order match.
+5. Active orders are orders where there is a previous or a next legitimate status match
 
 # Security for Users
-Attributes: user.is_admin, user.can_manage_users, user.home_office_code, user.performed_action
+Attributes: user.can_manage_all_users, user.can_manage_users, user.home_office_code, user.performed_action
 
 1. Only admins (user with -ADMIN) can create users.  FED-ADMIN can create a user for any office, other users can only create users associated with their home office code. 
    - If logged in **user.can_manage_users**=N, hide Users menu option (currently only have Create User option, which will be replaced with Users option)
-   - If logged in **user.can_manage_users**=Y and **user.is_admin=Y**, provide LOV for **office code**, otherwise default **office code** to logged in **user.office code**
+   - If logged in **user.can_manage_users**=Y and **user.can_manage_all_users=Y**, provide LOV for **office code**, otherwise default **office code** to logged in **user.office code**
    - Backend: Raise exception if (1) logged in **user.can_manage_users**=N or (2) logged in **user.can_manager_users**=Y and office codes of admin user and created user do not match
 2. FED-ADMIN can view all users.  Other admin users can view users with the same home office code.  All other users cannot view users.
    - Backend: 
      - Listing: 
-       - If logged in **user.is_admin**=Y, retrieve all.  
-       - If logged in **user.is_admin=N** and **can_manage_users**=Y, retrieve all users where office code of logged in user and retrieved user match
+       - If logged in **user.can_manage_all_users**=Y, retrieve all.  
+       - If logged in **user.can_manage_all_users=N** and **can_manage_users**=Y, retrieve all users where office code of logged in user and retrieved user match
        - If logged in **user.can_manage_users**=N, raise exception
      - Retrieve specific user
-       - If logged in **user.can_manage_users**=Y and office code of retrieved user and admin user do not match, raise exception
        - If logged in **user.can_manage_users**=N, raise exception
+       - If logged in **user.can_manage_users**=Y, **user.can_manage_all_users**=N and office code of retrieved user and admin user do not match, raise exception
 4. A logged in user can only update, inactivate, or update the password of a target user they can view
    - UI: Nothing to do since logged in user will not be able to access target users they can't view
    - Backend: Controllers will raise exception if user tries to update a user they can't view based on rules 1-3.
@@ -62,15 +70,15 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
   - revert status AOC-RECEIVED to HOS-xxxx based on rules for reverting
 - FED-HOSS-
   
-| User | Is Admin | Manage User | Manage Order| Self Update Password|
-|------|----------|-------------|-------------|---------------------|
-| FED-AOC | N | N | N | N |
-| FED-HOSS | N | N | Y | N |
-| FED-MAIL | N | N | N | N |
-| FED-ADMIN | Y | Y | Y | Y |
-| FED-AOC-ADMIN | N | Y | N | Y |
-| FED-HOSS-ADMIN | N | Y | Y | Y |
-| FED-MAIL-ADMIN | N | Y | N | Y |
+| User | Manage All Users | Manage User | Manage Order| Update Own Password | Can Have Active Orders | 
+|------|----------|-------------|-------------|---------------------|-------|
+| FED-AOC | N | N | N | N | N |
+| FED-HOSS | N | N | Y | N | N |
+| FED-MAIL | N | N | N | N | N |
+| FED-ADMIN | Y | Y | Y | Y | Y |
+| FED-AOC-ADMIN | N | Y | N | Y | N |
+| FED-HOSS-ADMIN | N | Y | Y | Y | N |
+| FED-MAIL-ADMIN | N | Y | N | Y | N |
 
 
 # State Staff Security
