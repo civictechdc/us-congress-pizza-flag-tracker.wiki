@@ -1,6 +1,6 @@
 ## MVP for Proof of Concept
-- Restrict records retrieved for STATE staff (Rajinder)
 - Write up security/UI rules for updating status and adding office code (Ethan) (find link from Ethan on slack)
+- Implement rules
 - Main flow:
   - [x] Create order
   - [x] Print QR code and attach to a flag box with printout
