@@ -85,6 +85,7 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
 
 Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would apply to all state staff. 
 | User | Manage All Users | Manage User | Manage Order| Update Own Password | Can Have Active Orders | Can Be Deleted |
+|------|----------|-------------|-------------|---------------------|-------|-----|
 | MA-02 | N | N | N | N | Y | N |
 | MA-02-ADMIN | N | Y | N | Y | Y | N |
 
