@@ -1,5 +1,67 @@
 =================================================================
 
+## March 9, 2022
+
+### Review Pull Requests xxx
+- https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
+- https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls
+
+### Review Zenhub In Progress
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+
+### Accomplished - Round Robin
+- Juan: Last time, named keyword arguments: Ethan said only do it for 3+ variables methods. Very few with 3 or more.
+- Rajinder:
+- Thad: Trial run demo scheduled for Friday with Ananda at 10am.
+- Ethan: Revised security document (last time we went through it and realized a few tweaks). Can be a natural part of the demo to just mention some of the items from it. 
+- Terence: 2 pull requests on the backend for the order log model. Added admin feature to `get_all_users()` API for listing out all the users of the app: Aaron was thinking to work on that admin list page on the frontend. Last week, anybody wanted to see all the users they could.
+- Aaron: Update password page, skeleton of it without wiring to the backend. NEED: boolean on backend for `to_be_flown` status of flags.
+- Merritt: Reviewed security doc in prep to re-review my PR. Reviewed Date-FNS as a component that might be useful to close out the complete status.
+- Rachel: One PR fix.
+- Jenny: UX, 2 certificates.
+- Ric: Software dev, 20 years.
+
+### Agenda / Coding Topics
+- Round Robin suggestions
+- Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
+- Talk about `to_be_flown` via security doc. See who will implement particular pieces.
+- Who's gonna do what this week?
+- Last time: wanted to run backend in debug mode.
+- `Date-FNS`
+- UX ideas to prep for Friday?
+
+### Review Zenhub Assigned and Needs Assignments
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+
+### Plans for the upcoming week (round-robin)
+
+- Thad:
+- Rajinder:
+- Terence:
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan:
+- Ethan: 
+
+### Retro (round-robin, but not separate sections for each person)
+Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+
+- Thad:
+- Rajinder:
+- Terence:
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan:
+- Ethan: 
+
+### What to do differently next time (from above):
+
+ - 
+
+=================================================================
+
 ## Wednesday March 02, 2022
 
 ### Review Pull Requests xxx
