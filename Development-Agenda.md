@@ -25,7 +25,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Round Robin suggestions
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
 - Talk about `to_be_flown` via security doc. See who will implement particular pieces.
-- Who's gonna do what this week?
+- Who's gonna do what this week? (Go through backlog + security doc: different people volunteer)
 - Last time: wanted to run backend in debug mode.
 - `Date-FNS`
 - UX ideas to prep for Friday?
