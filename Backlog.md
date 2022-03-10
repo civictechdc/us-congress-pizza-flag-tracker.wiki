@@ -61,10 +61,11 @@
 - sort by order status descending.
 - Search for a flag
 - Press edit button and show how you can change a flag.
-- Run Cypress testing `npm run cypress` I think (or 'npm run cypress:open')
+- Run Cypress testing `npm run cypress:open` (or 'npm run cypress'??)
 
 - Important Mentions
    - Flag audit trail / order log (to mention)
+   - In future version, will list only the orders where you need to take action
    - Security Document
    - Ask about status skips for `to_be_flown` boolean
 
