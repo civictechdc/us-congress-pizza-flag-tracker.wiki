@@ -55,14 +55,12 @@
 
 ### Demo Plan:
 
-Open site on computer with screen share
-"Scan" QR Code
-Advance the status
-sort by order status descending.
-Search for a flag
-Press edit button and show how you can change a flag.
-Run Cypress testing `npm run cypress` I think
-3D/Isometric design concept
-
+- Open site on computer with screen share
+- "Scan" QR Code
+- Advance the status
+- sort by order status descending.
+- Search for a flag
+- Press edit button and show how you can change a flag.
+- Run Cypress testing `npm run cypress` I think
 
 
