@@ -61,7 +61,7 @@
 - sort by order status descending.
 - Search for a flag
 - Press edit button and show how you can change a flag.
-- Run Cypress testing `npm run cypress` I think
+- Run Cypress testing `npm run cypress` I think (or 'npm run cypress:open')
 
 - Important Mentions
    - Flag audit trail / order log (to mention)
