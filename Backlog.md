@@ -63,4 +63,8 @@
 - Press edit button and show how you can change a flag.
 - Run Cypress testing `npm run cypress` I think
 
+- Important Mentions
+   - Flag audit trail / order log (to mention)
+   - Security Document
+   - Ask about status skips for `to_be_flown` boolean
 
