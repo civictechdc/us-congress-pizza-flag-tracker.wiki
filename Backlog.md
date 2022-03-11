@@ -60,12 +60,14 @@
 - Advance the status
 - sort by order status descending.
 - Search for a flag
-- Press edit button and show how you can change a flag.
+- Press edit button and show how you can change a flag
+- Walk through of flow
 - Run Cypress testing `npm run cypress:open` (or 'npm run cypress'??)
 
 - Important Mentions
    - Flag audit trail / order log (to mention)
-   - In future version, will list only the orders where you need to take action
+   - Congressional users can only see flags for their office
+   - In future version, will give choice of viewing "active" orders where you need to take action or "all"
    - Security Document
    - Ask about status skips for `to_be_flown` boolean
 
