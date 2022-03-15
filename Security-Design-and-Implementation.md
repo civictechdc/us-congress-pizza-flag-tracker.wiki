@@ -17,7 +17,9 @@ Attributes: user.can_have_active_orders, user.can_manage_orders, user.home_offic
     - Add Order menu option: Hide
     - Delete button on Order detail screen: Hide  
     - Backend: Controller raises exception
-2. FED-ADMIN can update all attributes and update status to any value.  FED-HOSS/FED-HOSS-ADMIN can update all attributes but can only update status to the next legitimate status.  All other users can only update the status to the next legitimate status.
+2. FED-ADMIN can update all attributes of an order and update status to any value. FED-ADMIN will not see the Update Status (to next status) or Revert Status buttons 
+3. FED-HOSS/FED-HOSS-ADMIN can update all attributes to any value except status.  Status is disabled but can be changed using Update Status or Revert Status button,
+4. All other users can only update the status to the next legitimate status or previous status using the Update and Revert status button,
     - If **user.can_manage_orders**=Y, input fields are displayed, else all info listed as plain text
     - If next legitimate status match is not blank, Update Status button is displayed with the next legitimate status else it is hidden.
     - If previous legitimate status is not blank, Revert Status is displayed (see exception below if status is COMPLETED), otherwise Revert Status is hidden.  For now, it can display the previous status from the status list.  Once logs are created, system should use previous status of order.
@@ -70,15 +72,15 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
   - revert status AOC-RECEIVED to HOS-xxxx based on rules for reverting
 - FED-HOSS-
   
-| User | Manage All Users | Manage User | Manage Order| Update Own Password | Can Have Active Orders | Can Be Deleted | Can View All Users |
+| User | Manage All Users | Manage Users | Manage Order| Update Own Password | All Statusses | Can Be Deleted | View All Users |
 |------|----------|-------------|-------------|---------------------|-------|-----|----|
-| FED-AOC | N | N | N | N | Y | N | Y |
-| FED-HOSS | N | N | Y | N | Y | N | Y |
-| FED-MAIL | N | N | N | N | Y | N | Y |
-| FED-ADMIN | Y | Y | Y | Y | N | N | Y |
-| FED-AOC-ADMIN | N | Y | N | Y | Y | N | Y |
-| FED-HOSS-ADMIN | N | Y | Y | Y | Y | N | Y |
-| FED-MAIL-ADMIN | N | Y | N | Y | Y | N | Y |
+| FED-AOC | N | N | N | N | N | N | Y |
+| FED-HOSS | N | N | Y | N | N | N | Y |
+| FED-MAIL | N | N | N | N | N | N | Y |
+| FED-ADMIN | Y | Y | Y | Y | Y | N | Y |
+| FED-AOC-ADMIN | N | Y | N | Y | N | N | Y |
+| FED-HOSS-ADMIN | N | Y | Y | Y | N | N | Y |
+| FED-MAIL-ADMIN | N | Y | N | Y | N | N | Y |
 
 
 # State Staff Security
