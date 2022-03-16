@@ -70,7 +70,7 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
 - FED-MAIL can advance/reverted to next/previous legitimate status
 - FED-HOSS-ADMIN/AOC-ADMIN/MAIL-ADMIN can do same as non admin plus can manage users for their home office
 
-| User | Privileges<img width=800/>| View All Orders | Update All Statuses | Manage Orders|Manage All Users| Manage Office Users | Update Own Password| 
+| User | Privileges<img width=800/>| View All Orders | Update All Statuses | Manage Orders|Manage All Users| Manage Office Users | Update Own Password | 
 |------|----------|--------|--------------|----------------|---------------------|--------------------|
 | FED-AOC |Update / Revert Status| Y | N | N | N | N | N |
 | FED-HOSS |Update / Revert Status<br/>Manage Orders| Y | Y | N | N | N |
