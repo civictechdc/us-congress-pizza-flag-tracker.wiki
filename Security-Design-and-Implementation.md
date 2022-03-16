@@ -102,7 +102,7 @@ Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would a
 | MA-02 | o Update/Revert Status | N | N | N |
 | MA-02-ADMIN | o Update/Revert Status<br/>| N | N | N |
 
-# User Management
+## User Management
 | User | Privileges | Manage  All Users| Manage Users | Update Own Password |
 |------|----------|--------|--------------|----------------|
 | MA-02 | None | N | N | N |
