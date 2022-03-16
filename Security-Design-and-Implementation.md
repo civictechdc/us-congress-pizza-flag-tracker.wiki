@@ -75,7 +75,7 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
   - revert status AOC-RECEIVED to HOS-xxxx based on rules for reverting
 
 
-| User | Privileges<img width=500/>| Is Fed | Manage Orders|Manage All Users| Manage Office Users | Update Own Password| 
+| User | Privileges<img width=800/>| Is Fed | Manage Orders|Manage All Users| Manage Office Users | Update Own Password| 
 |------|----------|--------|--------------|----------------|---------------------|--------------------|
 | FED-AOC |Update / Revert Status| Y | N | N | N | N |
 | FED-HOSS |Update / Revert Status<br/>Manage Orders| Y | Y | N | N | N |
