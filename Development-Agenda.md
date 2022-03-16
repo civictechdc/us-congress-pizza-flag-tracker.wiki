@@ -16,7 +16,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Ethan:
 - Terence:
 - Aaron:
-- Merritt:
+- Merritt: presented in demo video, looked into cypress account log in errors, fixed skip status PR, clear search PR, updated Heroku
 - Rachel:
 
 ### Agenda / Coding Topics
