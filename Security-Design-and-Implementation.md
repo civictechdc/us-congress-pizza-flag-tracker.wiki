@@ -75,15 +75,15 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
   - revert status AOC-RECEIVED to HOS-xxxx based on rules for reverting
 - Other FED users can 
   
-| User | Manage All Users | Manage Office Users | Manage Order| Update Own Password | All Statusses | Can Be Deleted | View All Users |
-|------|----------|-------------|-------------|---------------------|-------|-----|----|
-| FED-AOC | N | N | N | N | N | N | Y |
-| FED-HOSS | N | N | Y | N | N | N | Y |
-| FED-MAIL | N | N | N | N | N | N | Y |
-| FED-ADMIN | Y | Y | Y | Y | Y | N | Y |
-| FED-AOC-ADMIN | N | Y | N | Y | N | N | Y |
-| FED-HOSS-ADMIN | N | Y | Y | Y | N | N | Y |
-| FED-MAIL-ADMIN | N | Y | N | Y | N | N | Y |
+| User |Privileges| Manage Orders|Manage All Users| Manage Office Users | Update Own Password | Can Be Deleted |
+|------|------|-------------|------|-------------|---------------------|-----|
+| FED-AOC |Update / Revert Status| N | N | N | N | N |
+| FED-HOSS |"Update / Revert Status<br/>Manage Orders"| Y | N | N | N | N |
+| FED-MAIL |Update / Revert Status| N | N | N | N | N |
+| FED-ADMIN |"Manage Orders<br/> Update Status to Any Value<br/> Manage All Users"| Y | Y | Y | Y | N |
+| FED-AOC-ADMIN |"Update / Revert Status<br/>Mange AOC users"| N | N | Y | Y | N |
+| FED-HOSS-ADMIN |"Update / Revert Status<br/> Manage Orders (excluding status)<br/>Manage AOC Users<br/>Update Own/AOC Users’ Passwords"| Y | N | Y | Y | N |
+| FED-MAIL-ADMIN |"Update / Revert Status<br/>Manage Mail Uses<br/>Update Own/Mail Users’ Passwords"| N | N | Y | Y | N |
 
 
 # State Staff Security
