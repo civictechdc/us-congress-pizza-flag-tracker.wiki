@@ -68,17 +68,7 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
 - FED-MAIL can advance/reverted to next/previous legitimate status
 - FED-HOSS-ADMIN/AOC-ADMIN/MAIL-ADMIN can do same as non admin plus can manage users for their home office
 
-| User | Privileges<img width=1000/>| Manage All Users | Manage Office Users | Update Own Password | 
-|------|----------|--------|--------------|----------------|
-| FED-AOC | None| N | N | N |
-| FED-HOSS | None| N | N | Y |
-| FED-MAIL | None| N | N | N |
-| FED-ADMIN | o Manage All Users<br/>Update All Passwords| Y | Y | Y |
-| FED-AOC-ADMIN | o Mange AOC users | N | Y | Y |
-| FED-HOSS-ADMIN | o Update AOC Passwords<br/>o Update Own Password | N | Y | Y |
-| FED-MAIL-ADMIN | o Update MAIL Passwords<br/>o Update Own Password| Y | N | N | N | Y | Y |
-
-## Order Privileges
+## Order Management
 | User | Privileges<img width=1000/>| View All Orders | Update All Statuses | Manage Orders |
 |------|----------|--------|--------------|----------------|
 | FED-AOC |o Update / Revert Status| Y | N | N | 
@@ -89,14 +79,35 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
 | FED-HOSS-ADMIN |o Update / Revert Status<br/>o Manage Orders (excluding status)| Y | N | Y |
 | FED-MAIL-ADMIN |o Update / Revert Status<br/>o Manage Mail Users| Y | N | N |
 
+## User Management
+
+| User | Privileges<img width=1000/>| Manage All Users | Manage Office Users | Update Own Password | 
+|------|----------|--------|--------------|----------------|
+| FED-AOC | None| N | N | N |
+| FED-HOSS | None| N | N | Y |
+| FED-MAIL | None| N | N | N |
+| FED-ADMIN | o Manage All Users<br/>Update All Passwords| Y | Y | Y |
+| FED-AOC-ADMIN | o Mange AOC users | N | Y | Y |
+| FED-HOSS-ADMIN | o Update AOC Passwords<br/>o Update Own Password | N | Y | Y |
+| FED-MAIL-ADMIN | o Update MAIL Passwords<br/>o Update Own Password| Y | N | N | N | Y | Y |
+
+
 # State Staff Security
 <font size="+1">Description</font>
 <font size="-1">Description</font>
 Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would apply to all state staff. 
-| User | Privileges | View All Orders | Update All Status | Manage Orders | Manage  All Users| Manage Users | Update Own Password |
+
+## Order Management
+| User | Privileges | View All Orders | Update All Status | Manage Orders | 
+|------|----------|--------|--------------|----------------|
+| MA-02 | o Update/Revert Status | N | N | N |
+| MA-02-ADMIN | o Update/Revert Status<br/>| N | N | N |
+
+# User Management
+| User | Privileges | Manage  All Users| Manage Users | Update Own Password |
 |------|----------|--------|--------------|----------------|---------------------|--------------------|-------|
-| MA-02 | o Update/Revert Status | N | N | N | N | N | N |
-| MA-02-ADMIN | o Update/Revert Status<br/>o Manage MA-02 users<br/>o Update MA-02 Passwords<br/>o Update Own Password<br>/| N | N | N | N | Y | Y |
+| MA-02 | o Update/Revert Status | N | N | N |
+| MA-02-ADMIN | o Update/Revert Status<br/>o Manage MA-02 users<br/>o Update MA-02 Passwords<br/>o Update Own Password<br>/| N | Y | Y |
 
 # Appendix: Resources used for backend authentication
 
