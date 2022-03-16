@@ -1,7 +1,7 @@
 # Calculating Next / Previous Legitimate Status
 Next status:
 - Next potential status is used to calculate next legitimate status.  
-- By default, next potential status of an order is the status that is the status that proceeds the order status on the status list.  For the FED-MAIL account, if an order has a status of AOC_RECEIVED then the optional AOC_FLOWN is ignored and the next status is MAIL_RECEIVED.  If there is no next status on the status list, then the next potential status is blank.
+- By default, next potential status of an order is the status, that is the status, that proceeds the order status on the status list.  For the FED-MAIL account, if an order has a status of AOC_RECEIVED then the optional AOC_FLOWN is ignored and the next status is MAIL_RECEIVED.  If there is no next status on the status list, then the next potential status is blank.
 - If the office code of the next potential status and the current user match, the legitimate status is set to the potential status, otherwise there is no legitimate status.
 
 Previous Legitimate Status
