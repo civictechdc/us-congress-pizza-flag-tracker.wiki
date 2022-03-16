@@ -73,16 +73,12 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
   - add orders, 
   - update orders that are in status HOSS-RECEIVED or HOSS-xxxx, with exception that status can only be advanced to next status
   - revert status AOC-RECEIVED to HOS-xxxx based on rules for reverting
-- Other FED users can 
-|<img width=200 height=1/>|<img width=1000 height=1/>|
-<style>
-table th:nth-of-type(2) {
-    width: 1000;
-}
-</style>
+
 
 | User | Privileges</div>| Is Fed | Manage Orders|Manage All Users| Manage Office Users | Update Own Password| 
 |------|----------|--------|--------------|----------------|---------------------|--------------------|
+[comment]: <> (This is a comment, it will not be included)
+|<img width=200 height=1/>|<img width=1000 height=1/>|
 | FED-AOC |Update / Revert Status| Y | N | N | N | N |
 | FED-HOSS |Update / Revert Status<br/>Manage Orders| Y | Y | N | N | N |
 | FED-MAIL |Update / Revert Status| Y | N | N | N | N |
