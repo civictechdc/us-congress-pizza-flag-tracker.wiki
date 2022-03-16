@@ -104,9 +104,9 @@ Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would a
 
 # User Management
 | User | Privileges | Manage  All Users| Manage Users | Update Own Password |
-|------|----------|--------|--------------|----------------|---------------------|--------------------|-------|
+|------|----------|--------|--------------|----------------|
 | MA-02 | o Update/Revert Status | N | N | N |
-| MA-02-ADMIN | o Manage MA-02 users<br/>o Update MA-02 Passwords<br/>o Update Own Password<br>/| N | Y | Y |
+| MA-02-ADMIN | o Manage MA-02 users<br/>o Update MA-02 Passwords<br/>o Update Own Password<br/>| N | Y | Y |
 
 # Appendix: Resources used for backend authentication
 
