@@ -77,7 +77,7 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
 
 | User | Privileges</div>| Is Fed | Manage Orders|Manage All Users| Manage Office Users | Update Own Password| 
 |------|----------|--------|--------------|----------------|---------------------|--------------------|
-|<img width=200/>|<img width=1000 comment=This forces width of second column to be up to 1000/>|
+|<img width=200/>|<img width=1000/><!-- You will not be able to see this text. -->|
 | FED-AOC |Update / Revert Status| Y | N | N | N | N |
 | FED-HOSS |Update / Revert Status<br/>Manage Orders| Y | Y | N | N | N |
 | FED-MAIL |Update / Revert Status| Y | N | N | N | N |
