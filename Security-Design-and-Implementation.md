@@ -13,7 +13,7 @@ Previous Legitimate Status
 
 Attributes: Manage Order, All Statusses, is_fed
 
-1. Only FED-ADMIN and FED-HOSS can create and delete orders.   Implementation: If **can_manage_orders** = N (all users except FED-ADMIN, FED-HOSS, and FED-HOSS-ADMIN):
+1. If **manage_orders** = N (all users except FED-ADMIN, FED-HOSS, and FED-HOSS-ADMIN):
     - Add Order menu option: Hide
     - Delete button on Order detail screen: Hide  
     - Backend: Controller raises exception
@@ -75,15 +75,15 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
   - revert status AOC-RECEIVED to HOS-xxxx based on rules for reverting
 
 
-| User | Privileges<img width=800/>| Is Fed | Manage Orders|Manage All Users| Manage Office Users | Update Own Password| 
+| User | Privileges<img width=800/>| Is Fed | Update All Statuses | Manage Orders|Manage All Users| Manage Office Users | Update Own Password| 
 |------|----------|--------|--------------|----------------|---------------------|--------------------|
-| FED-AOC |Update / Revert Status| Y | N | N | N | N |
+| FED-AOC |Update / Revert Status| Y | N | N | N | N | N |
 | FED-HOSS |Update / Revert Status<br/>Manage Orders| Y | Y | N | N | N |
-| FED-MAIL |Update / Revert Status| Y | N | N | N | N |
-| FED-ADMIN |Manage Orders<br/> Update Status to Any Value<br/> Manage All Users| Y | Y | Y | Y | Y |
-| FED-AOC-ADMIN |Update / Revert Status<br/>Mange AOC users| Y | N | N | Y | Y |
-| FED-HOSS-ADMIN |Update / Revert Status<br/> Manage Orders (excluding status)<br/>Manage AOC Users<br/>Update Own/AOC Users’ Passwords| Y | Y | N | Y | Y |
-| FED-MAIL-ADMIN |Update / Revert Status<br/>Manage Mail Users<br/>Update Own/Mail Users’ Passwords| Y | N | N | Y | Y |
+| FED-MAIL |Update / Revert Status| Y | N | N | N | N | N |
+| FED-ADMIN |Manage Orders<br/> Update Status to Any Value<br/> Manage All Users| Y | Y | Y | Y | Y | Y |
+| FED-AOC-ADMIN |Update / Revert Status<br/>Mange AOC users| Y | N | N | N | Y | Y |
+| FED-HOSS-ADMIN |Update / Revert Status<br/> Manage Orders (excluding status)<br/>Manage AOC Users<br/>Update Own/AOC Users’ Passwords| Y | N | Y | N | Y | Y |
+| FED-MAIL-ADMIN |Update / Revert Status<br/>Manage Mail Users<br/>Update Own/Mail Users’ Passwords| Y | N | N | N | Y | Y |
 
 
 # State Staff Security
