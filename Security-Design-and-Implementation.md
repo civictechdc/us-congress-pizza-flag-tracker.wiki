@@ -75,24 +75,24 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
   - revert status AOC-RECEIVED to HOS-xxxx based on rules for reverting
 - Other FED users can 
   
-| User |Privileges| Manage Orders|Manage All Users| Manage Office Users | Update Own Password | Can Be Deleted |
-|------|------|-------------|------|-------------|---------------------|-----|
-| FED-AOC |Update / Revert Status| N | N | N | N |
-| FED-HOSS |Update / Revert Status<br/>Manage Orders| Y | N | N | N |
-| FED-MAIL |Update / Revert Status| N | N | N | N |
-| FED-ADMIN |Manage Orders<br/> Update Status to Any Value<br/> Manage All Users| Y | Y | Y | Y |
-| FED-AOC-ADMIN |Update / Revert Status<br/>Mange AOC users| N | N | Y | Y |
-| FED-HOSS-ADMIN |Update / Revert Status<br/> Manage Orders (excluding status)<br/>Manage AOC Users<br/>Update Own/AOC Users’ Passwords| Y | N | Y | Y |
-| FED-MAIL-ADMIN |Update / Revert Status<br/>Manage Mail Users<br/>Update Own/Mail Users’ Passwords| N | N | Y | Y |
+| User |Privileges| Is Fed | Manage Orders|Manage All Users| Manage Office Users | Update Own Password| 
+|------|----------|--------|--------------|----------------|---------------------|--------------------|
+| FED-AOC |Update / Revert Status| Y | N | N | N | N |
+| FED-HOSS |Update / Revert Status<br/>Manage Orders| Y | Y | N | N | N |
+| FED-MAIL |Update / Revert Status| Y | N | N | N | N |
+| FED-ADMIN |Manage Orders<br/> Update Status to Any Value<br/> Manage All Users| Y | Y | Y | Y | Y |
+| FED-AOC-ADMIN |Update / Revert Status<br/>Mange AOC users| Y | N | N | Y | Y |
+| FED-HOSS-ADMIN |Update / Revert Status<br/> Manage Orders (excluding status)<br/>Manage AOC Users<br/>Update Own/AOC Users’ Passwords| Y | Y | N | Y | Y |
+| FED-MAIL-ADMIN |Update / Revert Status<br/>Manage Mail Users<br/>Update Own/Mail Users’ Passwords| Y | N | N | Y | Y |
 
 
 # State Staff Security
 
 Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would apply to all state staff. 
-| User | Manage All Users | Manage User | Manage Order| Update Own Password | Can Have Active Orders | Can Be Deleted | Can View All Orders |
-|------|----------|-------------|-------------|---------------------|-------|-----|----|
-| MA-02 | N | N | N | N | Y | N | N |
-| MA-02-ADMIN | N | Y | N | Y | Y | N | N |
+| User |Privileges| Is Fed | Manage Orders| Manage All Users| Manage Office Users | Update Own Password| 
+|------|----------|--------|--------------|----------------|---------------------|--------------------|
+| MA-02 | Update/Revert Status | N | N | N | N | N | 
+| MA-02-ADMIN | N | N | N | Y | Y | 
 
 # Appendix: Resources used for backend authentication
 
