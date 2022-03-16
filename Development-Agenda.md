@@ -10,18 +10,20 @@
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Accomplished - Round Robin
-- Juan:
-- Rajinder:
-- Thad:
-- Ethan:
-- Terence:
-- Aaron:
+- Juan: question about reverting changes on a parallel branch that was already merged.
+- Rajinder: 
+- Thad: the initial demo video for Ananda.
+- Ethan:  I just spent a couple hours updating the security document - I am hoping this is the final version, made it even more clear, especially for UI implications.  Over half of the time was trying to get the table that displayed users and their privileges to look good.  Then, I split into two tables, one for order security and one for user security and it looked good and easier to review.  Can someone review?  I plan this week to implement new columns for user table, keeping the same columns until they are no longer used.
+- Terence: Ethan and Terence worked on order log model to be integrated. Import error: TBD hunt. `db init` checks the imports on db and models. It says it is coming from app.py but that was not modified.
+- Aaron: Finally got last PR with scan redirect working, adding the admin portion of the password, right beneath Rachel's regular user code. Thinking about styling: orders loading spinner; titles on hover.
 - Merritt: presented in demo video, looked into cypress account log in errors, fixed skip status PR, clear search PR, updated Heroku
-- Rachel:
+- Rachel: cypress upcoming
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
+- Record cypress test video for end of other one?
+- hunt for import on data model from Terence.
 
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
@@ -33,7 +35,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Terence:
 - Merritt:
 - Aaron:
-- Rachel:
+- Rachel: [Not here next week, but would like to do 2 wks of things] 
 - Juan:
 - Ethan: 
 
