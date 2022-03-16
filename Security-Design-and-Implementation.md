@@ -73,12 +73,12 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
 | User | Privileges<img width=1000/>| View All Orders | Update All Statuses | Manage Orders | Manage All Users | Manage Office Users | Update Own Password | 
 |------|----------|--------|--------------|----------------|---------------------|--------------------|-------|
 | FED-AOC |Update / Revert Status| Y | N | N | N | N | N |
-| FED-HOSS |Update / Revert Status<br/>Manage Orders| Y | Y | N | N | N |
+| FED-HOSS |o Update / Revert Status<br/>o Manage Orders| Y | Y | N | N | N |
 | FED-MAIL |Update / Revert Status| Y | N | N | N | N | N |
-| FED-ADMIN |Manage Orders<br/> Update Status to Any Value<br/> Manage All Users| Y | Y | Y | Y | Y | Y |
-| FED-AOC-ADMIN |Update / Revert Status<br/>Mange AOC users| Y | N | N | N | Y | Y |
-| FED-HOSS-ADMIN |Update / Revert Status<br/> Manage Orders (excluding status)<br/>Manage AOC Users<br/>Update Own/AOC Users’ Passwords| Y | N | Y | N | Y | Y |
-| FED-MAIL-ADMIN |Update / Revert Status<br/>Manage Mail Users<br/>Update Own/Mail Users’ Passwords| Y | N | N | N | Y | Y |
+| FED-ADMIN | o Manage Orders<br/>o Update Status to Any Value<br/>o Manage All Users| Y | Y | Y | Y | Y | Y |
+| FED-AOC-ADMIN |o Update / Revert Status<br/>o Mange AOC users| Y | N | N | N | Y | Y |
+| FED-HOSS-ADMIN |o Update / Revert Status<br/>o Manage Orders (excluding status)<br/>o Manage AOC Users<br/>o Update AOC Passwords<br/>o Update Own Password| Y | N | Y | N | Y | Y |
+| FED-MAIL-ADMIN |o Update / Revert Status<br/>o Manage Mail Users<br/>o Update MAIL Passwords<br/>o Update Own Password| Y | N | N | N | Y | Y |
 
 
 # State Staff Security
@@ -87,15 +87,8 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
 Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would apply to all state staff. 
 | User | Privileges<img width=1000/> | View All Orders | Update All Status | Manage Orders | Manage  All Users| Manage Users | Update Own Password |
 |------|----------|--------|--------------|----------------|---------------------|--------------------|-------|
-| FED-AOC |Update / Revert Status| Y | N | N | N | N | N |
-| FED-HOSS |Update / Revert Status<br/>Manage Orders| Y | Y | N | N | N |
-| FED-MAIL |Update / Revert Status| Y | N | N | N | N | N |
-| FED-ADMIN |Manage Orders<br/> Update Status to Any Value<br/> Manage All Users| Y | Y | Y | Y | Y | Y |
-| FED-AOC-ADMIN |Update / Revert Status<br/>Mange AOC users| Y | N | N | N | Y | Y |
-| FED-HOSS-ADMIN |Update / Revert Status<br/> Manage Orders (excluding status)<br/>Manage AOC Users<br/>Update Own/AOC Users’ Passwords| Y | N | Y | N | Y | Y |
-| FED-MAIL-ADMIN |Update / Revert Status<br/>Manage Mail Users<br/>Update Own/Mail Users’ Passwords| Y | N | N | N | Y | Y |
-| MA-02 | Update/Revert Status | N | N | N | N | N | Y |
-| MA-02-ADMIN | Update/Revert Status<br/>Manage MA-02 users<br/>Update Own/Mail Users' Passwords| N | N | N | Y | Y | Y |
+| MA-02 | Update/Revert Status | N | N | N | N | N | N |
+| MA-02-ADMIN | Update/Revert Status<br/>Manage MA-02 users<br/>Update MA-02 Passwords<br/>Update Own Password<br>/| N | N | N | N | Y | Y |
 
 # Appendix: Resources used for backend authentication
 
