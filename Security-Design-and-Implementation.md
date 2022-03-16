@@ -11,16 +11,18 @@ Previous Legitimate Status
 
 # Security for Orders
 
-Attributes: user.can_have_active_orders, user.can_manage_orders, user.home_office_code, status.office_code, order.office_code
+Attributes: Manage Order, All Statusses, is_fed
 
 1. Only FED-ADMIN and FED-HOSS can create and delete orders.   Implementation: If **can_manage_orders** = N (all users except FED-ADMIN, FED-HOSS, and FED-HOSS-ADMIN):
     - Add Order menu option: Hide
     - Delete button on Order detail screen: Hide  
     - Backend: Controller raises exception
 2. FED-ADMIN can update all attributes of an order and update status to any value. FED-ADMIN will not see the Update Status (to next status) or Revert Status buttons 
+    - If All Statusses = Y and Manage Orders = Y, enable all fields for update, enable save button, and hide Update and Revert status buttons
 3. FED-HOSS/FED-HOSS-ADMIN can update all attributes to any value except status.  Status is disabled but can be changed using Update Status or Revert Status button,
+    - If All Statusses = N and Manage Orders = Y, enable all fields except status for update, enable save button, and display Update and Revert status buttons if next and previous status are legitimate.
 4. All other users can only update the status to the next legitimate status or previous status using the Update and Revert status button,
-    - If **user.can_manage_orders**=Y, input fields are displayed, else all info listed as plain text
+    - If **user.can_manage_orders**=N, all info listed as plain text
     - If next legitimate status match is not blank, Update Status button is displayed with the next legitimate status else it is hidden.
     - If previous legitimate status is not blank, Revert Status is displayed (see exception below if status is COMPLETED), otherwise Revert Status is hidden.  For now, it can display the previous status from the status list.  Once logs are created, system should use previous status of order.
     - If status is COMPLETED and office code of user and current order match and order was updated within the last hour, Revert Status is disabled.
@@ -28,11 +30,12 @@ Attributes: user.can_have_active_orders, user.can_manage_orders, user.home_offic
       - Controller for updating orders raises exception if **user.can_manage_order** = N.  
       - Controller for updating status raises exception if status does not equal next legitimate status
       - Controller for reverting status raises exception if status does not equal previous legitimate status 
-3. If user is not FED-ADMIN (can_have_active_orders=Y), users have a choice of either viewing all orders or "active" orders.  
-4. All orders:
+5. If user is not FED-ADMIN (all_statusses=N), users have a choice of either viewing all orders or "active" orders.  
+= Backend: Two routes, one for view all and one for view none
+6. All orders:
    - FED users can view all orders (is_fed=Y)
    - For state users, all orders option displays records where office code of user and order match.
-5. Active orders are orders where there is a previous or a next legitimate status match
+7. Active orders are orders where there is a previous or a next legitimate status match
 
 # Security for Users
 Attributes: user.can_manage_all_users, user.can_manage_users, user.home_office_code, user.performed_action
@@ -70,9 +73,9 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
   - add orders, 
   - update orders that are in status HOSS-RECEIVED or HOSS-xxxx, with exception that status can only be advanced to next status
   - revert status AOC-RECEIVED to HOS-xxxx based on rules for reverting
-- FED-HOSS-
+- Other FED users can 
   
-| User | Manage All Users | Manage Users | Manage Order| Update Own Password | All Statusses | Can Be Deleted | View All Users |
+| User | Manage All Users | Manage Office Users | Manage Order| Update Own Password | All Statusses | Can Be Deleted | View All Users |
 |------|----------|-------------|-------------|---------------------|-------|-----|----|
 | FED-AOC | N | N | N | N | N | N | Y |
 | FED-HOSS | N | N | Y | N | N | N | Y |
