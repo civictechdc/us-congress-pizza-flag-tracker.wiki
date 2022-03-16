@@ -82,9 +82,10 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
 
 
 # State Staff Security
-
+<font size="+1">Description</font>
+<font size="-1">Description</font>
 Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would apply to all state staff. 
-| User |Privileges<img width=1000/>| View All Orders | Update All Status | Manage Orders | Manage  All Users| Manage Users | Update PW |
+| User | Privileges<img width=1000/> | View All Orders | Update All Status | Manage Orders | Manage  All Users| Manage Users | Update Own Password |
 |------|----------|--------|--------------|----------------|---------------------|--------------------|-------|
 | FED-AOC |Update / Revert Status| Y | N | N | N | N | N |
 | FED-HOSS |Update / Revert Status<br/>Manage Orders| Y | Y | N | N | N |
