@@ -75,9 +75,9 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
   - revert status AOC-RECEIVED to HOS-xxxx based on rules for reverting
 
 
-| User | Privileges</div>| Is Fed | Manage Orders|Manage All Users| Manage Office Users | Update Own Password| 
+| User | Privileges| Is Fed | Manage Orders|Manage All Users| Manage Office Users | Update Own Password| 
 |------|----------|--------|--------------|----------------|---------------------|--------------------|
-|<img width=200/>|<img width=1000/><!-- You will not be able to see this text. -->|
+|<img width=200/>|<img width=1000/><!-- img tag forces width of column to 1000 or less -->|
 | FED-AOC |Update / Revert Status| Y | N | N | N | N |
 | FED-HOSS |Update / Revert Status<br/>Manage Orders| Y | Y | N | N | N |
 | FED-MAIL |Update / Revert Status| Y | N | N | N | N |
@@ -93,7 +93,7 @@ Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would a
 | User |Privileges| Is Fed | Manage Orders| Manage All Users| Manage Office Users | Update Own Password| 
 |------|----------|--------|--------------|----------------|---------------------|--------------------|
 | MA-02 | Update/Revert Status | N | N | N | N | N | 
-| MA-02-ADMIN | N | N | N | Y | Y | 
+| MA-02-ADMIN | update/Revert Status<br/>Manage MA-02 users<br/>Update Own/Mail Users' Passwords| N | N | N | Y | Y | 
 
 # Appendix: Resources used for backend authentication
 
