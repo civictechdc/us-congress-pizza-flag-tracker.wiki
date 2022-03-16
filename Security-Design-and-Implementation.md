@@ -87,6 +87,12 @@ Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would a
 | User |Privileges<img width=1000/>| Is Fed | Manage Orders| Manage All Users| Manage Office Users | Update Own Password| Etc |
 |------|----------|--------|--------------|----------------|---------------------|--------------------|-------|
 | FED-AOC |Update / Revert Status| Y | N | N | N | N | N |
+| FED-HOSS |Update / Revert Status<br/>Manage Orders| Y | Y | N | N | N |
+| FED-MAIL |Update / Revert Status| Y | N | N | N | N | N |
+| FED-ADMIN |Manage Orders<br/> Update Status to Any Value<br/> Manage All Users| Y | Y | Y | Y | Y | Y |
+| FED-AOC-ADMIN |Update / Revert Status<br/>Mange AOC users| Y | N | N | N | Y | Y |
+| FED-HOSS-ADMIN |Update / Revert Status<br/> Manage Orders (excluding status)<br/>Manage AOC Users<br/>Update Own/AOC Users’ Passwords| Y | N | Y | N | Y | Y |
+| FED-MAIL-ADMIN |Update / Revert Status<br/>Manage Mail Users<br/>Update Own/Mail Users’ Passwords| Y | N | N | N | Y | Y |
 | MA-02 | Update/Revert Status | N | N | N | N | N | Y |
 | MA-02-ADMIN | Update/Revert Status<br/>Manage MA-02 users<br/>Update Own/Mail Users' Passwords| N | N | N | Y | Y | Y |
 
