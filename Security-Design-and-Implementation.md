@@ -9,17 +9,17 @@ Previous Legitimate Status
 - Until log is created, previous potential status of an order is the status that is the status that precedes the order status on the status list.  After log is created, if previous status is optional, look it up in the log table.
 - If the office code of the previous potential status and the current user match, the legitimate status is set to the potential status, otherwise there is no legitimate status.
 
-# Security for Orders
+# Creating, Updating, Deleting, Viewing Orders
 
 Attributes: can_manage_orders, can_update_all_statusses, is_fed 
 
-1. If **can_manage_orders** = N (FED-AOC/MAIL, FED-AOC-ADMIN/MAIL-ADMIN, MA-01, MA-01-ADMIN ), user cannot manage orders:
+1. If **can_manage_orders = N** (FED-AOC/MAIL, FED-AOC-ADMIN/MAIL-ADMIN, MA-01, MA-01-ADMIN ), user cannot manage orders:
     - Add Order menu option: Hide
     - Delete button on Order detail screen: Hide  
     - All fields should be plain text, non-updatable   
-2. If **can_manage_orders** = Y and **can_update_all_statusses=Y** (FED-ADMIN), user can update all attributes:
+2. If **can_manage_orders** = Y and **can_update_all_statusses = Y** (FED-ADMIN), user can update all attributes:
     - enable all fields for update except status should be plain text, non-updateable
-3. If **can_manage_orders** = Y and **can_update_all_statusses=N** (FED-HOSS, FED-HOSS-ADMIN), user can update all attributes except status
+3. If **can_manage_orders = Y** and **can_update_all_statusses =N ** (FED-HOSS, FED-HOSS-ADMIN), user can update all attributes except status
     - enable all fields for update except status should be plain text, non-updateable
 4. All users can only update the status to the next legitimate status or previous status using the Update and Revert status button,
     - If next legitimate status match is not blank, Update Status button is displayed with the next legitimate status else it is hidden.
@@ -28,22 +28,22 @@ Attributes: can_manage_orders, can_update_all_statusses, is_fed
 
 Note: FED-ADMIN will never see Update or Revert Status
 
-6. If upadate_all_statusses=N (FED-HOSS/AOC/MAIL, FED-HOSS-ADMIN/AOC-ADMIN/MAIL-ADMIN, MA-01, MA-01-ADMIN), users have a choice of either viewing all orders or "active" orders.  
+6. If upadate_all_statusses = N (FED-HOSS/AOC/MAIL, FED-HOSS-ADMIN/AOC-ADMIN/MAIL-ADMIN, MA-01, MA-01-ADMIN), users have a choice of either viewing all orders or "active" orders.  
 = Backend: Two routes, one for view all and one for view none
 7. All orders:
-   - If **can_view_all_orders=Y** (all FED users), users can view all orders
-   - If **can_view_all_orders=N** (all state users), all orders option displays records where office code of user and order match.
+   - If **can_view_all_orders = Y** (all FED users), users can view all orders
+   - If **can_view_all_orders = N** (all state users), all orders option displays records where office code of user and order match.
 8. Active orders are orders where there is a previous or a next legitimate status match
 - Backend: separate route for active orders
-# Security for Users
+# Creating, Updating, Viewing Users
 Attributes: user.can_manage_all_users, user.can_manage_users
 
-1. If **can_manage_users=N**, all options for managing users should be disabled
-- hide Users menu option
-2. If **can_manage_orders=Y** and **can_manage_all_orders=Y** (FED-ADMIN)
+1. If **can_manage_users = N**, all options for managing users should be disabled
+- hide Users menu option 
+2. If **can_manage_orders = Y** and **can_manage_all_orders = Y** (FED-ADMIN)
 - list all users
 - on add and update screen, all fields are updatable input fields and provide LOV for **office_code**
-3. If **can_manage_orders=Y and **can_manage_all_orders=N** (FED-HOSS-ADMIN/AOC-ADMIN/MAIL-ADMIN/MA-01-ADMIN)
+3. If **can_manage_orders = Y** and **can_manage_all_orders=N** (FED-HOSS-ADMIN/AOC-ADMIN/MAIL-ADMIN/MA-01-ADMIN)
 - list users with same office code
 - on update screen, all fields are updatable input fields except for office code.
 - on add screen, default to home office code of user
