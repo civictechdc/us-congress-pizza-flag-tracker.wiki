@@ -13,7 +13,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Juan: question about reverting changes on a parallel branch that was already merged.
 - Rajinder: 
 - Thad: the initial demo video for Ananda.
-- Ethan:  I just spent a couple hours updating the security document - I am hoping this is the final version, made it even more clear, especially for UI implications.  Over half of the time was trying to get the table that displayed users and their privileges to look good.  Then, I split into two tables, one for order security and one for user security and it looked good and easier to review.  Can someone review?  I plan this week to implement new columns for user table, keeping the same columns until they are no longer used.
+- Ethan:  I just spent a couple hours updating the security document - I am hoping this is the final version, made it even more clear, especially for UI implications.  Over half of the time was trying to get the table that displayed users and their privileges to look good.  Then, I split into two tables, one for order security and one for user security and it looked good and easier to review.  Can someone review?  
 - Terence: Ethan and Terence worked on order log model to be integrated. Import error: TBD hunt. `db init` checks the imports on db and models. It says it is coming from app.py but that was not modified.
 - Aaron: Finally got last PR with scan redirect working, adding the admin portion of the password, right beneath Rachel's regular user code. Thinking about styling: orders loading spinner; titles on hover.
 - Merritt: presented in demo video, looked into cypress account log in errors, fixed skip status PR, clear search PR, updated Heroku
@@ -37,7 +37,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Aaron: Fix styling errors, make sure login and scan page fills the screen on mobile. Larger target area on edit/scan/print buttons.
 - Rachel: [Not here next week, but would like to do 2 wks of things] UI for Order log building off Terence's work.
 - Juan: Revert the change from #121 for methods with 3+ variables. <>
-- Ethan: 
+- Ethan: new columns for user table, keeping the same columns until they are no longer used.
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
