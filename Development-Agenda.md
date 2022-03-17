@@ -30,13 +30,13 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
+- Thad: Prepare videos.
 - Rajinder:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel: [Not here next week, but would like to do 2 wks of things] 
-- Juan:
+- Terence: Finish testing the order log model. Things to take care of from backlog of issues.
+- Merritt: Re-review security doc from Ethan on Scan Page. Ethan had a request when an order gets advanced to give them no more than an hour (frontend). Connect with Rachel on Cypress help.
+- Aaron: Fix styling errors, make sure login and scan page fills the screen on mobile. Larger target area on edit/scan/print buttons.
+- Rachel: [Not here next week, but would like to do 2 wks of things] UI for Order log building off Terence's work.
+- Juan: Revert the change from #121 for methods with 3+ variables. <>
 - Ethan: 
 
 ### Retro (round-robin, but not separate sections for each person)
@@ -44,7 +44,7 @@ Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?
 
 - Thad:
 - Rajinder:
-- Terence:
+- Terence: Cypress is awesome
 - Merritt:
 - Aaron:
 - Rachel:
