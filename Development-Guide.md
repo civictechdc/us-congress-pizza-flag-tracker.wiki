@@ -66,7 +66,8 @@ conda activate myenv
 pip install -r requirements.txt
 DEBUG=True FLASK_APP=app.py flask db upgrade
 python3 populate_seed_data.py
-FLASK_APP=app.py FLASK_ENV=development flask run
+FLASK_APP=app.py FLASK_ENV=development flask db migrate
+FLASK_APP=app.py FLASK_ENV=development flask db upgrade
 FLASK_APP=app.py FLASK_ENV=development flask db migrate
 ```
 # Logging In
@@ -78,12 +79,11 @@ Accounts are auto populated with default passwords.  Accounts for federal office
 
 After making changes to one or more database models:
 
-`./refresh_model_migrate.sh`
+`./db_schema.sh`
+
+This script will do flask db migrate, then upgrade, then migrate.  See script for comments on why migrate done twice.
 
 This should work great for new tables and new columns but may be problematic if you are renaming/dropping tables or columns.
-If someone else has already run a `migrate` for any reason, then try to merge to their migration branch before doing any subsequent `migrate` otherwise you may get an alembic error about the migrations not matching when merging late.
-
-Database changes that need a migration should be pretty rare and clear to the team to avoid the alembic errors.
 
 # Security
 When fully implemented:
