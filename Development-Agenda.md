@@ -12,14 +12,18 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 ### Accomplished - Round Robin
 - Juan:
 - Rajinder:
-- Thad:
-- Ethan:
-- Terence:
+- Thad: Followed up with Ananda
+- Ethan: DB setup script adjustment: no major change in usage, fixes some error messages.
+- Terence: Testing the order log model, Ethan and T got it merged earlier. Positional argument errors/type errors on `order_status_id`.
 - Aaron:
-- Merritt: resolved conflicts between my PR another merged PRs, reviewed PR# 71 move frontend error handling to separate function, worked on handling time - should have a PR for next week
-- Rachel:
+- Merritt: resolved conflicts between my PR another merged PRs, reviewed PR# 71 move frontend error handling to separate function, worked on handling timeout for undo - should have a PR for next week
+- Rachel: out this week, working on first frontend for order log model while gone
 
 ### Agenda / Coding Topics
+- Changes to schema (incremental or complete)
+- Positional argument errors/type errors on `order_status_id` from Order log model.
+- Add test that logs into mailroom at status 5, 
+   - perhaps adjust grounding colors accordingly.
 - Round Robin suggestions
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
 
