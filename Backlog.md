@@ -37,6 +37,10 @@
 - [x] **Backend**: File structure (Terence/Ethan)
 - **Backend**: Log table (Terence)
 - **Backend**: Security on the backend for updating status for STATE office staff
+- **Backend**: toBeFlown key:value pair to be added to Order Model
+  - **Frontend**: ability to set toBeFlown at Order creation (add order)
+  - **Frontend**: ability to edit toBeFlown from Edit Order view
+  - **Frontend**: update Skip functionality to use toBeFlown to skip AOC all together instead of just AOC_FLOWN status (Merritt)
 
 - **Development Guide**: 
   - [ ] Configuring Local App to Use Heroku (section temporarily removed because it contained Heroku pwd information, section to be rewritten to hide sensitive information?) (Ethan)
