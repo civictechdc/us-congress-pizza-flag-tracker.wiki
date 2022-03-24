@@ -21,7 +21,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Agenda / Coding Topics
 - PRs
-- Changes to schema (incremental or complete)
+- New Script Options: 1) "regenerate schema and recreate data" or 2) "incremental schema change + data script to populate new columns" (with `flask db migrate`/alembic). Ethan recommends we continue to use #1 as we don't have actual data or need for data scripts.
 - Positional argument errors/type errors on `order_status_id` from Order log model.
 - Add test that logs into mailroom at status 5, 
    - perhaps adjust grounding colors accordingly.
