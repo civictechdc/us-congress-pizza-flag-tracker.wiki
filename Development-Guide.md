@@ -15,26 +15,23 @@
 
 ## Step 2 - Configure .env 
 
-### Step 2a - Configure .env for MySQL/sqlite
+### Step 2a - Configure .env for sqlite
 
-* If you have customized .env look to see if there are any changes to .env.example.sqlite (or postgres)
+* If you have customized .env look to see if there are any changes to .env.example.sqlite
 * If you have not customized .env then copy .env.example to .env
 
-    cp .env.example.mysql .env
-
-* If you want to recreate the db, remove flag.db
-
-    rm flag.db
+    `cp .env.example.sqlite .env`
 
 ### Step 2b - Configure .env for Postgres
 * If you have customized .env look to see if there are any changes to .env.example.postgres
 * If you have not customized .env then copy .env.example to .env
 
-    cp .env.example.postgres .env
+    `cp .env.example.postgres .env`
+
 
 * If you have not initialized the postgres database or want to recreate db:
 
-   psql postgres_setup.sql
+   `psql postgres_setup.sql`
 
 ## Step 3 - Set Permissions of Shell Scripts
 From the Mac or git bash terminal:
@@ -42,13 +39,7 @@ From the Mac or git bash terminal:
 
 ## Step 4 - Run Setup Script
 
-<br/>
-
-source run_setup.sh # preferred, so when you exit script, env is activated
-
-OR
-
-./run_setup.sh
+`source run_setup.sh`
 
 ### Manual Steps
 
@@ -66,6 +57,7 @@ conda activate myenv
 pip install -r requirements.txt
 DEBUG=True FLASK_APP=app.py flask db upgrade
 python3 populate_seed_data.py
+rm flag.db ## required if any schema changes
 FLASK_APP=app.py FLASK_ENV=development flask db migrate
 FLASK_APP=app.py FLASK_ENV=development flask db upgrade
 FLASK_APP=app.py FLASK_ENV=development flask db migrate
@@ -77,13 +69,24 @@ Accounts are auto populated with default passwords.  Accounts for federal office
 
 # Migrating/Making Model Changes
 
-After making changes to one or more database models:
+After making changes to one or more database models you have two optoins:
 
-`./db_schema.sh`
+1. Regenerate Schema from Scratch
+This is the preferred method until the application goes into development so that all schema is defined in a single file.
 
-This script will do flask db migrate, then upgrade, then migrate.  See script for comments on why migrate done twice.
+```
+rm -rf migrations
+source db_schema.sh 
+```
 
-This should work great for new tables and new columns but may be problematic if you are renaming/dropping tables or columns.
+2. Create Schema Upgrade Scripts
+Once the application is production you need to create schema upgrade scripts that upgrade the schema from the previous model to the current model.  You may also need to write scripts to populate the new columns, unless you can provide default values for the columns or make them optional.  Follow these steps
+  - `source db_schema.sh`
+  - if required:
+    - create scripts to populate new columns
+    - look in migrations/versions directory for most recent python script
+    - add call to those scripts from that script
+    - if you renamed or dropped tables or columns you may need to adjust the script to do this correctly
 
 # Security
 When fully implemented:
