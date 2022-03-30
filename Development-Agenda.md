@@ -10,20 +10,25 @@
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
+- Juan: Python variable question.
+- Thad: No major updates, email from Ananda in slack.
 - Ethan: 
   - Updated documentation for making schema changes
   - Renamed ...mysql to ...sqlite (and updated documentation)
-  - Entered enhancements
+  - Entered enhancements (issues)
   - Updated zenhub project plan 
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/283343/160945520-34494af7-4820-4ec9-8882-97e7c246f943.png">
+
 - Terence: Updated the order_log_model and fixed all known errors. The order lof model is ready for the main branch.
-- Aaron:
-- Merritt:
-- Rachel:
+- Aaron: 
+- Merritt: Polishing requests & suggestions submitted in the meeting last week on frontend in status advance PR.
+- Rachel: Made dummy data on order log (using column names) and made a demo of how it would look.
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
+  - Security
+  - order log UI wireframe demo
+  - Python variable question.
   - Review Ananda's requests
   - Review enhancement suggestions (white for menu, user on the right, query by status/state/office code, active orders)
   - Review Zenhub
