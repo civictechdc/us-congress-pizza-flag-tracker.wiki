@@ -35,7 +35,8 @@
 
 ## Step 3 - Set Permissions of Shell Scripts
 From the Mac or git bash terminal:
-    chmod 777 *.sh
+
+   `chmod -R 777 *.sh`
 
 ## Step 4 - Run Setup Script
 
