@@ -19,20 +19,26 @@ Previous Legitimate Status
     - enable all fields for update except status should be plain text, non-updateable
 3. If **can_manage_orders = Y** and **can_update_all_statusses =N ** (FED-HOSS, FED-HOSS-ADMIN), user can update all attributes except status
     - enable all fields for update except status should be plain text, non-updateable
-4. All users can only update the status to the next legitimate status or previous status using the Update and Revert status button,
-    - If next legitimate status match is not blank, Update Status button is displayed with the next legitimate status else it is hidden.
-    - If previous legitimate status is not blank, Revert Status is displayed (see exception below if status is COMPLETED), otherwise Revert Status is hidden.  For now, it can display the previous status from the status list.  Once logs are created, system should use previous status of order.
-    - If status is COMPLETED and office code of user and current order match and order was updated within the last hour, Revert Status is disabled.
+
+# Viewing All and Active Orders
+1. Users have a choice of either viewing all orders or "active" orders.  
+= Backend: Two routes, one for view all and one for view none
+2. All orders:
+   - If **can_view_all_orders = Y** (all FED users), users can view all orders
+   - If **can_view_all_orders = N** (all state users), all orders option displays records where office code of user and order match.
+3. Active orders:
+   - If **can_update_all_statusses = Y** (FED-ADMIN), active orders excludes only CLOSED and CANCELLED orders
+   - If **can_update_all_statusses = N** (all except FED-ADMIN), active orders are orders where there is a previous or a next legitimate status match
+4. Backend: separate route for active orders
+
+# Updating to Next Status
+1. If next legitimate status match is not blank, Update Status button is displayed with the next legitimate status else it is disabled.
+2. If previous legitimate status is not blank, Revert Status is displayed (see exception below if status is COMPLETED), otherwise Revert Status is hidden.  For now, it can display the previous status from the status list.  Once logs are created, system should use previous status of order.
+3. If status is COMPLETED and office code of user and current order match and order was updated within the last hour, Revert Status is disabled.
 
 Note: FED-ADMIN will never see Update or Revert Status
 
-6. If upadate_all_statusses = N (FED-HOSS/AOC/MAIL, FED-HOSS-ADMIN/AOC-ADMIN/MAIL-ADMIN, MA-01, MA-01-ADMIN), users have a choice of either viewing all orders or "active" orders.  
-= Backend: Two routes, one for view all and one for view none
-7. All orders:
-   - If **can_view_all_orders = Y** (all FED users), users can view all orders
-   - If **can_view_all_orders = N** (all state users), all orders option displays records where office code of user and order match.
-8. Active orders are orders where there is a previous or a next legitimate status match
-- Backend: separate route for active orders
+
 # Creating, Updating, Viewing Users
 Attributes: user.can_manage_all_users, user.can_manage_users
 
