@@ -25,10 +25,9 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 ### Agenda / Coding Topics
 - Round Robin suggestions
   - Review Ananda's requests
-  - Review enhancement suggestions (white for menu, user on the right, query by status/state/office code
+  - Review enhancement suggestions (white for menu, user on the right, query by status/state/office code, active orders)
   - Review Zenhub
-  
-- Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
+  - Coding
 
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
@@ -42,7 +41,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Aaron:
 - Rachel:
 - Juan:
-- Ethan: 
+- Ethan: Change over to new schema for users in UI and backend
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
