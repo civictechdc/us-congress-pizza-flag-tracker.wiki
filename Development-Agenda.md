@@ -17,7 +17,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
   - Renamed ...mysql to ...sqlite (and updated documentation)
   - Entered enhancements
   - Updated zenhub project plan 
-- Terence:
+- Terence: Updated the order_log_model and fixed all known errors. The order lof model is ready for the main branch.
 - Aaron:
 - Merritt:
 - Rachel:
