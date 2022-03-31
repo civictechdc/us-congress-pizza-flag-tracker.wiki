@@ -26,13 +26,14 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
+  - Review Ananda's requests
   - Security
   - order log UI wireframe demo
      - in schema and backend, let's collect user who made a change when order logging
      - in API, statuses spelled out using an object on the backend, not just a number
      - on UI, indicate `(current)`
   - Python variable question.
-  - Review Ananda's requests
+  - Merritt's PR.
   - Review enhancement suggestions (white for menu, user on the right, query by status/state/office code, active orders)
   - Review Zenhub
   - Coding
