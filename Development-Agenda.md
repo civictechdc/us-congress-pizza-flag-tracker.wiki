@@ -57,12 +57,12 @@ Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?
 
 - Thad:
 - Rajinder:
-- Terence:
-- Merritt:
+- Terence: Shared with friends and they're excited about this project. Great code reviews.
+- Merritt: Pretty excited about real close to things coming together.
 - Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
+- Rachel: Ananda email. Order log compoennt
+- Juan: Apr 18 starting new schedule at work. Was building in assembly, do a bit of javascript, learning python.
+- Ethan: Ditto what Rachel said, reviews on security doc, great demos.
 
 ### What to do differently next time (from above):
 
