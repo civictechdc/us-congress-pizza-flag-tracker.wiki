@@ -83,7 +83,7 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
 | FED-ADMIN | o Manage Orders<br/>o Update Status to Any Value| Y | Y | Y | 
 | FED-AOC-ADMIN |o Update / Revert Status<br/>| Y | N | N |
 | FED-HOSS-ADMIN |o Update / Revert Status<br/>o Manage Orders (excluding status)| Y | N | Y |
-| FED-MAIL-ADMIN |o Update / Revert Status<br/>o Manage Mail Users| Y | N | N |
+| FED-MAIL-ADMIN |o Update / Revert Status<br/>o Manage Mail Users| N | N | N |
 
 ## User Management
 
