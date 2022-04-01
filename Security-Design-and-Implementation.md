@@ -78,7 +78,7 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
 
 Fed Offices
 
-| User | Privileges| View All Orders | Update All Statuses | Manage Orders |
+| User | Privileges| View All Orders | Update All Statuses | Manage Orders (1) |
 |------|----------|--------|--------------|----------------|
 | FED-AOC |o View All Orders<br/>Update / Revert Status| Y | N | N | 
 | FED-HOSS |o View All Orders<br/>Update / Revert Status<br/>o Manage Orders| Y | N | Y |
@@ -95,11 +95,13 @@ State Offices
 | MA-02 | o Update/Revert Status | N | N | N |
 | MA-02-ADMIN | o Update/Revert Status<br/>| N | N | N |
 
+(1) If Manage Orders is Y, user can create, update, and delete orders.  When the system is integrated this ability may be taken away and users can only update statuses.
+
 ## User Management
 
 Fed Offices
 
-| User | Privileges | Manage All Users | Create, Update, Delete, and Change Passwords Of Office Users | Update Own Password (1) | 
+| User | Privileges | Manage All Users (1) | Manage Users (2) | Update Own Password (3) | 
 |------|----------|--------|--------------|----------------|
 | FED-AOC | None| N | N | N |
 | FED-HOSS | None| N | N | N |
@@ -113,13 +115,14 @@ State Offices
 
 Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would apply to all state offices.
 
-| User | Privileges | Manage  All Users| Manage Users | Update Own Password (1) |
+| User | Privileges | Manage  All Users (1)| Manage Users (2) | Update Own Password (3) |
 |------|----------|--------|--------------|----------------|
 | MA-02 | None | N | N | N |
 | MA-02-ADMIN | o Manage MA-02 users<br/>o Update MA-02 Passwords<br/>o Update Own Password<br/>| N | Y | Y |
 
-(1) Admin accounts can change their own password (as well as change password of non admins from the same office).  Non admins are not allowed to change their passwords since many people would share the same account.  
-
+(1) If Manage All Users is Y, user can add, update, delete, and change password of all users
+(2) If Manage Office Users is Y, user can add, update, delete, and change password of users from the same office.
+(3) Admin accounts can change their own password (as well as change password of non admins from the same office).  Non admins are not allowed to change their passwords since many people would share the same account.  
 
 # Appendix: Resources used for backend authentication
 
