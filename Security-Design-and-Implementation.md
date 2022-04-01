@@ -106,7 +106,7 @@ Fed Offices
 | FED-AOC | None| N | N | N |
 | FED-HOSS | None| N | N | N |
 | FED-MAIL | None| N | N | N |
-| FED-ADMIN | o Manage All Users<br/>Update All Passwords| Y | Y | Y |
+| FED-ADMIN | o Manage All Users<br/>o Update All Passwords| Y | Y | Y |
 | FED-AOC-ADMIN | o Mange AOC users | N | Y | Y |
 | FED-HOSS-ADMIN | o Update AOC Passwords<br/>o Update Own Password | N | Y | Y |
 | FED-MAIL-ADMIN | o Update MAIL Passwords<br/>o Update Own Password| Y | N | N | N | Y | Y |
