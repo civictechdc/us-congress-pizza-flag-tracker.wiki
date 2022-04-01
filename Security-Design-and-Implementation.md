@@ -74,20 +74,32 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
 - FED-MAIL can advance/reverted to next/previous legitimate status
 - FED-HOSS-ADMIN/AOC-ADMIN/MAIL-ADMIN can do same as non admin plus can manage users for their home office
 
-## Order Management
+# Order Management
+
+Fed Offices
+
 | User | Privileges| View All Orders | Update All Statuses | Manage Orders |
 |------|----------|--------|--------------|----------------|
-| FED-AOC |o Update / Revert Status| Y | N | N | 
-| FED-HOSS |o Update / Revert Status<br/>o Manage Orders| Y | N | Y |
-| FED-MAIL |o Update / Revert Status| Y | N | N | N | N | N |
-| FED-ADMIN | o Manage Orders<br/>o Update Status to Any Value| Y | Y | Y | 
-| FED-AOC-ADMIN |o Update / Revert Status<br/>| Y | N | N |
-| FED-HOSS-ADMIN |o Update / Revert Status<br/>o Manage Orders (excluding status)| Y | N | Y |
-| FED-MAIL-ADMIN |o Update / Revert Status<br/>o Manage Mail Users| N | N | N |
+| FED-AOC |o View All Orders<br/>Update / Revert Status| Y | N | N | 
+| FED-HOSS |o View All Orders<br/>Update / Revert Status<br/>o Manage Orders| Y | N | Y |
+| FED-MAIL |o View All Orders<br/>pdate / Revert Status| Y | N | N |
+| FED-ADMIN | o Create/Update/Delete Orders<br/>o Update Status to Any Value| Y | Y | Y | 
+| FED-AOC-ADMIN |o View All Orders<br/>Update / Revert Status<br/>| Y | N | N |
+| FED-HOSS-ADMIN |o View All Orders<br/>Update / Revert Status<br/>o Manage Orders (excluding status)| Y | N | Y |
+| FED-MAIL-ADMIN |o View All Orders<br/>Update / Revert Status<br/>o Manage Mail Users| Y | N | N |
+
+State Offices
+
+| User | Privileges | View All Orders | Update All Status | Manage Orders | 
+|------|----------|--------|--------------|----------------|
+| MA-02 | o Update/Revert Status | N | N | N |
+| MA-02-ADMIN | o Update/Revert Status<br/>| N | N | N |
 
 ## User Management
 
-| User | Privileges | Manage All Users | Manage Office Users | Update Own Password | 
+Fed Offices
+
+| User | Privileges | Manage All Users | Create, Update, Delete, and Change Passwords Of Office Users | Update Own Password (1) | 
 |------|----------|--------|--------------|----------------|
 | FED-AOC | None| N | N | N |
 | FED-HOSS | None| N | N | N |
@@ -97,22 +109,17 @@ By default, all ADMIN users can change their own password and non ADMIN users ca
 | FED-HOSS-ADMIN | o Update AOC Passwords<br/>o Update Own Password | N | Y | Y |
 | FED-MAIL-ADMIN | o Update MAIL Passwords<br/>o Update Own Password| Y | N | N | N | Y | Y |
 
+State Offices
 
-# State Staff Security
+Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would apply to all state offices.
 
-Below shows security for MA-02 and MA-02-ADMIN state staff, same concept would apply to all state staff. 
-
-## Order Management
-| User | Privileges | View All Orders | Update All Status | Manage Orders | 
-|------|----------|--------|--------------|----------------|
-| MA-02 | o Update/Revert Status | N | N | N |
-| MA-02-ADMIN | o Update/Revert Status<br/>| N | N | N |
-
-## User Management
-| User | Privileges | Manage  All Users| Manage Users | Update Own Password |
+| User | Privileges | Manage  All Users| Manage Users | Update Own Password (1) |
 |------|----------|--------|--------------|----------------|
 | MA-02 | None | N | N | N |
 | MA-02-ADMIN | o Manage MA-02 users<br/>o Update MA-02 Passwords<br/>o Update Own Password<br/>| N | Y | Y |
+
+(1) Admin accounts can change their own password (as well as change password of non admins from the same office).  Non admins are not allowed to change their passwords since many people would share the same account.  
+
 
 # Appendix: Resources used for backend authentication
 
