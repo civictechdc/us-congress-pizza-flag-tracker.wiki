@@ -76,8 +76,7 @@ After making changes to one or more database models you have two optoins:
 This is the preferred method until the application goes into development so that all schema is defined in a single file.
 
 ```
-rm -rf migrations
-source db_schema.sh 
+source setup/init_schema.sh 
 ```
 
 2. Create Schema Upgrade Scripts
