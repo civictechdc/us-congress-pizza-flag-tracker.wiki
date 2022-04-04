@@ -1,5 +1,50 @@
 =================================================================
 
+## April 6, 2022
+
+### Review Pull Requests xxx
+- https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
+- https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls
+
+### Review Zenhub In Progress
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+
+### Accomplished - Round Robin
+- Juan:
+- Thad:
+- Ethan:
+- Terence:
+- Aaron:
+- Merritt:
+- Rachel:
+
+### Agenda / Coding Topics
+- Round Robin suggestions
+  - correct the colors
+  - add user that updated to the order log
+  - add user name, email, and phone on the Order list page
+  - add username, email, and address on detail page,
+  - query by status, active state, and office
+  - query by active or not.  For FED-AOC, FED-MAIL, FED-HOSS, order is inactive once the next office receives it.  For FED-ADMIN and state offices, orders with status of closed or deleted are inactive.
+- Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
+
+### Review Zenhub Assigned and Needs Assignments
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+
+### Plans for the upcoming week (round-robin)
+
+- Thad:
+- Terence:
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan:
+- Ethan: 
+
+### Retro (round-robin, but not separate sections for each person)
+Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+=================================================================
+
 ## Mar 30, 2022
 
 ### Review Pull Requests xxx
