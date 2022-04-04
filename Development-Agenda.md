@@ -20,12 +20,13 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
-  - correct the colors
-  - add user that updated to the order log
-  - add user name, email, and phone on the Order list page
-  - add username, email, and address on detail page,
-  - query by status, active state, and office
-  - query by active or not.  For FED-AOC, FED-MAIL, FED-HOSS, order is inactive once the next office receives it.  For FED-ADMIN and state offices, orders with status of closed or deleted are inactive.
+  - Features discussed with Ananda
+    - correct the colors
+    - add user that updated to the order log
+    - add user name, email, and phone on the Order list page
+    - add username, email, and address on detail page,
+    - query by status, active state, and office
+    - query by active or not.  For FED-AOC, FED-MAIL, FED-HOSS, order is inactive once the next office receives it.  For FED-ADMIN and state offices, orders with status of closed or deleted are inactive.
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
 
 ### Review Zenhub Assigned and Needs Assignments
