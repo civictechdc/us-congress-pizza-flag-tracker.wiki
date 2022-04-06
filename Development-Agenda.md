@@ -20,13 +20,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
-  - Features discussed with Ananda
-    - correct the colors
-    - add user that updated to the order log
-    - add user name, email, and phone on the Order list page
-    - add username, email, and address on detail page,
-    - query by status, active state, and office
-    - query by active or not.  For FED-AOC, FED-MAIL, FED-HOSS, order is inactive once the next office receives it.  For FED-ADMIN and state offices, orders with status of closed or deleted are inactive.
+ 
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
 
 ### Review Zenhub Assigned and Needs Assignments
@@ -73,11 +67,14 @@ other groups, not attended by Terence, included cybersecurity and communications
 - Round Robin suggestions
   - Features discussed with Ananda (mtg w Terence, Thad, Ethan)
     - correct the colors (MAIL and cong. staff are currently represented by the same color, but should be separate. 5 should be separate from 6, but 6 should be same as 7)
-    - add user that updated to the order log (this is on the agenda already)
-    - add constituent name, email, and phone on the Order list page 
-    - add  constituent name, email, and address on detail page
+    - *add user that updated to the order log (this is on the agenda already)
+    - *add constituent name, email, and phone on the Order list page 
+    - *add  constituent name, email, and address on detail page
     - query by status, and office (needs UI discussion but probably omni-search but with option to do advanced search w/ multiple fields)
     - query/filter by active or not.  For FED-AOC, FED-MAIL, FED-HOSS, order is inactive once the next office receives it.  For FED-ADMIN and state offices, orders with status of closed or deleted are inactive.
+
+ (* denotes backend work/changes to the db model)
+
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
 
 ### Review Zenhub Assigned and Needs Assignments
