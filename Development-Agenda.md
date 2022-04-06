@@ -1,6 +1,6 @@
 =================================================================
 
-## April 6, 2022
+## April 13, 2022
 
 ### Review Pull Requests xxx
 - https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
@@ -27,6 +27,57 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
     - add username, email, and address on detail page,
     - query by status, active state, and office
     - query by active or not.  For FED-AOC, FED-MAIL, FED-HOSS, order is inactive once the next office receives it.  For FED-ADMIN and state offices, orders with status of closed or deleted are inactive.
+- Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
+
+### Review Zenhub Assigned and Needs Assignments
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+
+### Plans for the upcoming week (round-robin)
+
+- Thad:
+- Terence:
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan:
+- Ethan: 
+
+### Retro (round-robin, but not separate sections for each person)
+Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+=================================================================
+
+=================================================================
+
+## April 6, 2022
+
+### Review Pull Requests xxx
+- https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
+- https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls
+
+### Review Zenhub In Progress
+https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+
+### Accomplished - Round Robin
+- Juan: nothing to report this week
+- Thad: corresponded with ananda
+- Ethan: working on implementing new security fields for the user, not ready yet
+- Terence: merged log into main (Ethan); only thing not done is populate log when populate script runs. it will have forthcoming changes: how to sort orders when they are pulled to the frontend? when you get previous order UUID, while it works in dev, might not work in postgres. so will need to implement sort order to get most recent UUID. another table forthcoming.
+
+Also attended hackathon (with Merritt?). it's not a real hackathon, it's more of an ideathon. but a lot of ideas at previous hackathons have in fact been adopted. 15 groups presented during lightning round. Ananda presented flag app. Ken went up and mentioned us <3 then breakout groups --Terence went to the constituent casework group. that group settled on looking at who owns the data for the casework once that congressperson leaves office. currently, all open cases are closed as the outgoing congressperson leaves, but the default is no. also suggested developing a "handshake" between the 7 different CMSes that congressional offices are allowed to use.
+other groups, not attended by Terence, included cybersecurity and communications. Met Ananda & re-met Ken. 
+- Aaron: Not much last week.
+- Merritt: Not here
+- Rachel: Updated Cypress tests, recorded new video & shared w/Terence
+
+### Agenda / Coding Topics
+- Round Robin suggestions
+  - Features discussed with Ananda (mtg w Terence, Thad, Ethan)
+    - correct the colors (MAIL and cong. staff are currently represented by the same color, but should be separate. 5 should be separate from 6, but 6 should be same as 7)
+    - add user that updated to the order log (this is on the agenda already)
+    - add constituent name, email, and phone on the Order list page 
+    - add  constituent name, email, and address on detail page
+    - query by status, and office (needs UI discussion but probably omni-search but with option to do advanced search w/ multiple fields)
+    - query/filter by active or not.  For FED-AOC, FED-MAIL, FED-HOSS, order is inactive once the next office receives it.  For FED-ADMIN and state offices, orders with status of closed or deleted are inactive.
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
 
 ### Review Zenhub Assigned and Needs Assignments
