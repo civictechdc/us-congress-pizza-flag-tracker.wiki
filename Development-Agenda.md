@@ -70,7 +70,7 @@ other groups, not attended by Terence, included cybersecurity and communications
     - *add user that updated to the order log (this is on the agenda already)
     - *add constituent name, email, and phone on the Order list page 
     - *add  constituent name, email, and address on detail page
-    - query by status, and office (needs UI discussion but probably omni-search but with option to do advanced search w/ multiple fields)
+    - *query by status, and office (needs UI discussion but probably omni-search but with option to do advanced search w/ multiple fields)
     - query/filter by active or not.  For FED-AOC, FED-MAIL, FED-HOSS, order is inactive once the next office receives it.  For FED-ADMIN and state offices, orders with status of closed or deleted are inactive.
 
  (* denotes backend work/changes to the db model)
