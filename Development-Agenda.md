@@ -66,7 +66,7 @@ other groups, not attended by Terence, included cybersecurity and communications
 ### Agenda / Coding Topics
 - Round Robin suggestions
   - Features discussed with Ananda (mtg w Terence, Thad, Ethan)
-    - correct the colors (MAIL and cong. staff are currently represented by the same color, but should be separate. 5 should be separate from 6, but 6 should be same as 7)
+    - correct the colors (MAIL and cong. staff are currently represented by the same color, but should be separate. 5 should be separate from 6, but 6 should be same as 7) COMPLETED
     - *add user that updated to the order log (this is on the agenda already)
     - *add constituent name, email, and phone on the Order list page 
     - *add  constituent name, email, and address on detail page
