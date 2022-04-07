@@ -82,16 +82,19 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
+- Thad: not here, 
+- Terence: new things for order log model, will also look at implementations for backend. will work w/ethan on new columns
+- Merritt: not here.
+- Aaron: working on detail errors and will make PR for updated colors. 
+- Rachel: work on frontend for order log model
+- Juan: transitioning to a diff job and going on vacation. see you in 2 weeks!
+- Ethan: will work w/Terence on new db columns. and maybe work on queries for filtering
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+Rachel: liked that we got coding in. Ethan +1
+Terence: The hackathon was awesome. glad that we are able to send the order logs to the frontend.
+
 =================================================================
 
 ## Mar 30, 2022
