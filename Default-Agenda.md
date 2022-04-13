@@ -12,7 +12,6 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Accomplished - Round Robin
 - Juan:
-- Rajinder:
 - Thad:
 - Ethan:
 - Terence:
@@ -30,7 +29,6 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 ### Plans for the upcoming week (round-robin)
 
 - Thad:
-- Rajinder:
 - Terence:
 - Merritt:
 - Aaron:
@@ -42,7 +40,6 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
 - Thad:
-- Rajinder:
 - Terence:
 - Merritt:
 - Aaron:
