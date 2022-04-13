@@ -22,6 +22,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Terence:
 - Aaron:
 - Merritt:
+  - attended Congressional Hackathon https://www.youtube.com/watch?v=HRuhWhPu5oY&t=12550s
 - Rachel:
 
 ### Agenda / Coding Topics
