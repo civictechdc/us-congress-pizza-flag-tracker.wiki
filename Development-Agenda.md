@@ -28,7 +28,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
   - attended Congressional Hackathon https://www.youtube.com/watch?v=HRuhWhPu5oY&t=12550s
   - [PR# 94 - updated Scan view to align w/ security document, plus readability polish](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/94)
   - reviewed [Frontend Issue Revert status should revert status based on log #91](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/issues/91)
-  - reviewed PR #82 Frontend logging
+  - reviewed [PR #82 Frontend logging](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/82)
 - Rachel:
 
 ### Agenda / Coding Topics
