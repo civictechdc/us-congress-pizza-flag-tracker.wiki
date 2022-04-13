@@ -10,8 +10,8 @@
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
+- Juan: not here
+- Thad: nothing major to report, we have to decide on the date of presentation to Ken. Ethan can't make suggested time.
 - Ethan (see note in Slack for details):
   - modified backend response for orders to include mock constituent info
   - fixed bug in the backend when scanning (found when running Cypress tests)
@@ -23,13 +23,13 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
   - refactored order_log_model and submitted a pull request
     - The refactor implements a new table order_count that records the number of times an order has been updated. 
     - The refactor also includes a function call to return sorted order_logs by order_number to the frontend
-- Aaron:
+- Aaron: got started on some of the UI suggestions from Ethan, looking for feedback from the group today
 - Merritt:
   - attended Congressional Hackathon https://www.youtube.com/watch?v=HRuhWhPu5oY&t=12550s
   - [PR# 94 - updated Scan view to align w/ security document, plus readability polish](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/94)
   - reviewed [Frontend Issue Revert status should revert status based on log #91](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/issues/91)
   - reviewed [PR #82 Frontend logging](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/82)
-- Rachel:
+- Rachel: [PR #82 Frontend logging](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/82)
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
