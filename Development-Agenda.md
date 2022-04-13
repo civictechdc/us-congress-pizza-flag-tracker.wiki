@@ -21,7 +21,8 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
   - reviewed PRs
 - Terence: 
   - refactored order_log_model and submitted a pull request
-    - the refactor includes a function call to return sorted order_logs by order_number to the frontend
+    - The refactor implements a new table order_count that records the number of times an order has been updated. 
+    - The refactor also includes a function call to return sorted order_logs by order_number to the frontend
 - Aaron:
 - Merritt:
   - attended Congressional Hackathon https://www.youtube.com/watch?v=HRuhWhPu5oY&t=12550s
