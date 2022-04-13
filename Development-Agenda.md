@@ -28,6 +28,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
   - attended Congressional Hackathon https://www.youtube.com/watch?v=HRuhWhPu5oY&t=12550s
   - PR# 94 - updated Scan view to align w/ security document, plus readability polish
   - reviewed Issue #136 Revert based on log
+  - reviewed PR #82 Frontend logging
 - Rachel:
 
 ### Agenda / Coding Topics
