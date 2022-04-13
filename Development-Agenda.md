@@ -12,7 +12,13 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 ### Accomplished - Round Robin
 - Juan:
 - Thad:
-- Ethan:
+- Ethan (see note in Slack for details):
+  - modified backend response for orders to include mock constituent info
+  - fixed bug in backend when scanning (found when ran Cypress tests)
+  - modified Cypress check for change to wording on button (found when ran Cypress tests)
+  - added Ananda's issues and UI suggestions into GitHub
+  - prioritized on Zenhub
+  - reviewed PRs
 - Terence:
 - Aaron:
 - Merritt:
