@@ -14,12 +14,14 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Thad:
 - Ethan (see note in Slack for details):
   - modified backend response for orders to include mock constituent info
-  - fixed bug in backend when scanning (found when ran Cypress tests)
-  - modified Cypress check for change to wording on button (found when ran Cypress tests)
-  - added Ananda's issues and UI suggestions into GitHub
+  - fixed bug in the backend when scanning (found when running Cypress tests)
+  - modified Cypress check for change to the wording on the button (found when running Cypress tests)
+  - added Ananda's issues and UI suggestions to GitHub
   - prioritized on Zenhub
   - reviewed PRs
-- Terence:
+- Terence: 
+  - refactored order_log_model and submitted a pull request
+    - the refactor includes a function call to return sorted order_logs by order_number to the frontend
 - Aaron:
 - Merritt:
   - attended Congressional Hackathon https://www.youtube.com/watch?v=HRuhWhPu5oY&t=12550s
