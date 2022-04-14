@@ -22,7 +22,7 @@ Previous Legitimate Status
 
 # Viewing All and Active Orders
 1. Users have a choice of either viewing all orders or "active" orders.  
-= Backend: Two routes, one for view all and one for view active/actionable
+= Backend: Two routes, one for view all and one for view active/actionable orders
 2. All orders:
    - If **can_view_all_orders = Y** (all FED users), users can view all orders
    - If **can_view_all_orders = N** (all state users), all orders option displays records where office code of user and order match.
