@@ -25,9 +25,9 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 ### Agenda / Coding Topics
 - Round Robin suggestions
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
-- Review Zenhub to make sure TODO tasks are complete.
-- Check for order_log data in the Heroku branch
--  
+- Review Zenhub to make sure TODO tasks are complete. (1)
+- Check for order_log data in the Heroku branch (2)
+- Upcoming presentation (3)
 
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
