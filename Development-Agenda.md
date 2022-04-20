@@ -16,6 +16,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Terence:
 - Aaron:
 - Merritt:
+  - approved [PR 101 add loading status](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/101)
 - Rachel:
 
 ### Agenda / Coding Topics
