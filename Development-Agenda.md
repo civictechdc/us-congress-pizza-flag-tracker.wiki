@@ -10,17 +10,17 @@
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
-- Ethan:
+- Juan: Not here
+- Thad: Confirmed meeting for next Tuesday 4/26 from 12:30 pm to 1:30 pm
+- Ethan: Worked on active and not active queries.
 - Terence:
-  - Created queries for state, status and office and pull request
-  - working on active orders
-- Aaron:
+  - Created queries for usa_state, status, and office and pull request
+  - working on active orders (Ethan is working on this)
+- Aaron: Submitted a pull request for changes discussed last week.
 - Merritt:
   - approved [PR 101 add loading status](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/101)
   - worked on Reversion Timeout limit for orders being incremented to Complete on Scan Page. 
-- Rachel:
+- Rachel: Added loaded status indicators, list of orders, and order log.
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
