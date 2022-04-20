@@ -17,6 +17,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Aaron:
 - Merritt:
   - approved [PR 101 add loading status](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/101)
+  - worked on Reversion Timeout limit for orders being incremented to Complete on Scan Page. 
 - Rachel:
 
 ### Agenda / Coding Topics
