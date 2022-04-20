@@ -14,8 +14,8 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Thad:
 - Ethan:
 - Terence:
- - Created queries for state, status and office.
- - working on active orders
+  - Created queries for state, status and office.
+  - working on active orders
 - Aaron:
 - Merritt:
   - approved [PR 101 add loading status](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/101)
