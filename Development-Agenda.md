@@ -14,7 +14,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Thad:
 - Ethan:
 - Terence:
-  - Created queries for state, status and office.
+  - Created queries for state, status and office and pull request
   - working on active orders
 - Aaron:
 - Merritt:
