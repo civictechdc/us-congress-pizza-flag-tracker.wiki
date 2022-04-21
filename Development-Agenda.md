@@ -34,24 +34,24 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
+- Thad: Tuesday's presentation
+- Terence: Tuesday's presentation, code review with Ethan on queries, and update status scan issue with order_log.
+- Merritt: Tuesday's presentation, also wrap-up the completion, reversion timeout.
+- Aaron: Tuesday's presentation, add the names of the constituents to orders, log in from scan page bug. (issue #87 on frontend)
+- Rachel: Rerun Cyris test, fix order_log bug, and toggle
+- Juan: Not here
+- Ethan: Tuesday's presentation code review and active status query
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
-- Thad:
+- Thad: 
 - Terence:
 - Merritt:
-- Aaron:
+- Aaron: Excited about the presentation on Tuesday +1 -Rachel
 - Rachel:
 - Juan:
-- Ethan: 
+- Ethan: Good meeting, the agenda worked well
 
 ### What to do differently next time (from above):
 
