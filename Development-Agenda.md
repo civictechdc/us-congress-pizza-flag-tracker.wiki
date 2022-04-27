@@ -17,7 +17,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Aaron:
 - Merritt:
   - meeting with Ken
-  - [PR 106 time limit on orders incrementing to complete] (https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/106) 
+  - [PR 106 time limit on orders incrementing to complete](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/106) 
 - Rachel:
 
 ### Agenda / Coding Topics
