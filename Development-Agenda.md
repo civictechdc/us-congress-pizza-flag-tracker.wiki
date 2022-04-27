@@ -16,6 +16,8 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Terence:
 - Aaron:
 - Merritt:
+  - meeting with Ken
+  - PR 106 time limit on orders incrementing to complete 
 - Rachel:
 
 ### Agenda / Coding Topics
