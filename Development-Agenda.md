@@ -10,15 +10,25 @@
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Accomplished - Round Robin
-- Juan:
+- Juan: new job!
 - Thad:
+  - meeting with Ken
+  - environment set up
 - Ethan:
-- Terence:
+  - meeting with Ken
+- Terence: 
+  - meeting with Ken
+  - working/debugging on the scan issue -> not updating log
+  - simplifying queries for state, office, status
 - Aaron:
+  - meeting with Ken
+  - got last PR in, style review
+  - fix logging in an out - in progress  
 - Merritt:
   - meeting with Ken
   - [PR 106 time limit on orders incrementing to complete](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/106) 
 - Rachel:
+  - 2 PRs, fix cypress tests w/ data attribs and fixed show order log table
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
