@@ -44,21 +44,30 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
+- Thad: emailing Ananda/Ken with questions re:feedback
 - Terence:
+  - working/debugging on the scan issue -> not updating log
+  - simplifying queries for state, office, status
 - Merritt:
+  - review https://github.com/you-dont-need/You-Dont-Need-Momentjs#difference
+  - Lighthouse web app analysis/rate testing
 - Aaron:
+  - gauge issue scan privileges work regardless of user
+  - ideas for presentation
 - Rachel:
+  - on vacation, be back in May
 - Juan:
+  - connect on Slack for collaboration
 - Ethan: 
+  - PAX conference
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
-- Thad:
-- Terence:
-- Merritt:
-- Aaron:
+- Thad: the potential that they'll run with our project
+- Terence: +1 w/ Aaron
+- Merritt: love to get feedback from Ken
+- Aaron: feel great about the progress
 - Rachel:
 - Juan:
 - Ethan: 
