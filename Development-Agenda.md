@@ -12,11 +12,11 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 ### Accomplished - Round Robin
 - Juan: No updates this week, but has joined
 - Thad: informal 30m meeting with ken & Ananda, see notes in next section
-- Ethan:
-- Terence:
-- Aaron:
+- Ethan: out, moving to new house this week
+- Terence: return
+- Aaron: out this week
 - Merritt: polished PR 106 frontend
-- Rachel:
+- Rachel: thinking about mocks & fixtures (& going forward)
 
 ### May 3 Informal Meeting with Ken & Ananda
 Ken would welcome anything to facilitate demos
