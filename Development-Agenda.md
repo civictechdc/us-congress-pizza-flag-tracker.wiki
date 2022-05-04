@@ -10,13 +10,26 @@
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
+- Juan: No updates this week, but has joined
+- Thad: informal 30m meeting with ken & Ananda, see notes in next section
 - Ethan:
 - Terence:
 - Aaron:
 - Merritt: polished PR 106 frontend
 - Rachel:
+
+### May 3 Informal Meeting with Ken & Ananda
+Ken would welcome anything to facilitate demos
+- direct sign in links could be helpful.
+- UI change.
+- important to not break heroku & its data
+- development vs. production servers?
+
+Shoot a note to them with things in progress. 
+- Please document changes going forward in a changelog.
+-  Demos could be in 2 weeks or 2 months: not clear yet
+- how to capitalize on all the team's time and work, show it in the best light.
+- Conversations internally on House Digital Service hiring, onboarding some people to work on these kinds of things. This is one of the things for House Digital Service to run with.
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
