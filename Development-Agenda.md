@@ -13,7 +13,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Juan: No updates this week, but has joined
 - Thad: informal 30m meeting with ken & Ananda, see notes in next section
 - Ethan: out, moving to new house this week
-- Terence: return
+- Terence: last week's work still in progress
 - Aaron: out this week
 - Merritt: polished PR 106 frontend
 - Rachel: thinking about mocks & fixtures (& going forward)
@@ -40,22 +40,22 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
+- Thad: new changelog file
+- Terence: working on refactor routes for officeState and Status, figuring out why updating Status from frontend won't update orderlogmodel
+- Merritt: clean up the PR, run analysis using Lighthouse, review the Issue file
+- Aaron: 
+- Rachel: research into cypress testing integration into full stack app
+- Juan: reach out to team on slack to pair with, schedule permitting
 - Ethan: 
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
-- Thad:
-- Terence:
-- Merritt:
+- Thad: 
+- Terence: cool to watch
+- Merritt: was good to do ensemble programming again
 - Aaron:
-- Rachel:
+- Rachel: zoom remote control better than anydesk (ensemble programming)
 - Juan:
 - Ethan: 
 
