@@ -27,6 +27,11 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Plans for the upcoming week (round-robin)
 
+Gauges Ideas:
+1. remove the "1.", "2.", etc. from gauges
+2. padding so even when centered earlier gauge text is tight, it look okay.
+3. Font size of earlier gauges
+
 - Thad:
 - Terence:
 - Merritt:
