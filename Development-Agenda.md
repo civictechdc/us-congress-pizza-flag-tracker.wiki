@@ -10,13 +10,13 @@
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
-- Ethan:
-- Terence:
-- Aaron:
-- Merritt:
-- Rachel:
+- Juan: out
+- Thad:  No updates
+- Ethan: Birthday
+- Terence: Team identified scan issue
+- Aaron: We looked at PR and made https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/issues/110 as new bug appeared on scan page.
+- Merritt: out
+- Rachel: out
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
