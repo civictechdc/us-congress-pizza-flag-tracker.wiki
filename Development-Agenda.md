@@ -1,4 +1,4 @@
-=================================================================
+================================================================
 
 ## May 18, 2022
 (Thad's birthday!)
@@ -26,7 +26,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
 - Discussion of FE testing strategy
 - Discussion of demo links
-- status of [Issue 83](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/issues/83)
+- status of [Issue 83](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/issues/83) and possible coding 
 
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
