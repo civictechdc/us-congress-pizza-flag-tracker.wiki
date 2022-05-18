@@ -13,7 +13,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Juan:
 - Thad:
 - Ethan:
-- Terence:
+- Terence: Nothing New: Closing Activities at Work had been priority
 - Aaron:
 - Merritt: 
   - submitted [PR #111 componentize getOrder and retrieveStatuses](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/111)
