@@ -15,7 +15,8 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Ethan:
 - Terence:
 - Aaron:
-- Merritt: submitted PR [componentize getOrder and retrieveStatuses](#111 https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/111)
+- Merritt: 
+  - submitted [PR #111 componentize getOrder and retrieveStatuses](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/111)
 - Rachel:
 
 ### Agenda / Coding Topics
