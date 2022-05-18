@@ -1,6 +1,7 @@
 =================================================================
 
 ## May 18, 2022
+(Thad's birthday!)
 
 ### Review Pull Requests xxx
 - https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
@@ -10,19 +11,22 @@
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
-- Ethan:
+- Juan: nothing this week
+- Thad: busy meeting w/Ananda etc
+- Ethan: nothing this week
 - Terence: Nothing New: Closing Activities at Work had been priority
 - Aaron:
 - Merritt: 
   - submitted [PR #111 componentize getOrder and retrieveStatuses](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/111)
   - merged [PR #108 fixed header reload issue and simplified layout](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/108)
-- Rachel:
+- Rachel: Nothing!
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
+- Discussion of FE testing strategy
+- Discussion of demo links
+- status of [Issue 83](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/issues/83)
 
 ### Review Zenhub Assigned and Needs Assignments
 https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
