@@ -33,13 +33,21 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 ### Plans for the upcoming week (round-robin)
 
+(See relevant issues)
+- UI that alters the query params,  (https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/issues/83)
+- fetch to backend from the query params  (https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/issues/83)
+- backend that responds to the request that includes the 4 or 5 specific search terms.  (https://github.com/codefordc/us-congress-pizza-flag-tracker/issues/143)
+- demo auto-login links (UI)
+- [refresh button](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/issues/109)
+
 - Thad:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
+- Terence: and Terence  (controller) #143
+- Merritt: https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/issues/109
+- Aaron: 
+- Rachel: #83 first part, mb second
+- Juan: message team on slack to shadow.
+- Ethan:  Ethan (parameters + router) #143
+ #109
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
