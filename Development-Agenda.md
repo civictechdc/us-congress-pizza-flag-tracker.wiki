@@ -42,8 +42,8 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 - Thad:
 - Terence: and Terence  (controller) #143
-- Merritt: https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/issues/109
-- Aaron: 
+- Merritt: work with Juan cleaning up error handling
+- Aaron: https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/issues/109
 - Rachel: #83 first part, mb second
 - Juan: message team on slack to shadow.
 - Ethan:  Ethan (parameters + router) #143
