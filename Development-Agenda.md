@@ -9,7 +9,7 @@
 ### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Accomplished - Round Robin
-- Juan:
+- Juan: worked on Frontend PR #114 w/ Merritt
 - Thad:
 - Ethan:
 - Terence: Created two pull requests (Fixed order_log_model update when scan is used on Frontend). Currently working on issue #143
