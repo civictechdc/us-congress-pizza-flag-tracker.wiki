@@ -14,13 +14,14 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Juan:
 - Thad:
 - Ethan:
-- Terence:
+- Terence: Created two pull requests (Fixed order_log_model update when scan is used on Frontend). Currently working on issue #143
 - Aaron:
 - Merritt:
 - Rachel:
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
+  - get_states in office_actions throws an attribute error when called.
   - Multi-select for status?
   - Naming of query parameters
     - keyword
