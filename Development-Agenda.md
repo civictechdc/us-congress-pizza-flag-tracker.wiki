@@ -21,13 +21,13 @@
 - Round Robin suggestions
   - get_states in office_actions throws an attribute error when called.
   - Multi-select for status?
-  - Naming of query parameters
+  - Naming of query parameters (Both Front and Back end)
     - keyword
     - state
     - office_code
     - status_codes (previously status)
     - Forget about active (since can do multi-select)?
-  - pointers to implement search button
+  - pointers to implement search button (Frontend)
   - questions for Rachel regarding UI tests
   - review PRs
 
