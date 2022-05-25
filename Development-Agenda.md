@@ -16,7 +16,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 - Ethan:
 - Terence: Created two pull requests (Fixed order_log_model update when scan is used on Frontend). Currently working on issue #143
 - Aaron:
-- Merritt:
+- Merritt: worked on Frontend PR #114 w/ Juan, initial review of Frontend PR #113 (issue #83)
 - Rachel:
 
 ### Agenda / Coding Topics
