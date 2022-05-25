@@ -1,4 +1,3 @@
-```
 =================================================================
 
 ## May 25, 2022
@@ -7,8 +6,7 @@
 - https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
 - https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls
 
-### Review Zenhub In Progress
-https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Accomplished - Round Robin
 - Juan:
@@ -33,8 +31,7 @@ https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81
 
 
 
-### Review Zenhub Assigned and Needs Assignments
-https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802
+### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Plans for the upcoming week (round-robin)
 
@@ -60,7 +57,6 @@ Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?
 ### What to do differently next time (from above):
 
  - 
-```
 ================================================================
 
 ## May 18, 2022
