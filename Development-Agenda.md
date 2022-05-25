@@ -27,8 +27,10 @@
     - office_code
     - status_codes (previously status)
     - Forget about active (since can do multi-select)?
-  - review PRs
+  - pointers to implement search button
   - questions for Rachel regarding UI tests
+  - review PRs
+
 
 ### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
