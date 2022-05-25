@@ -10,12 +10,12 @@
 
 ### Accomplished - Round Robin
 - Juan: worked on Frontend PR #114 w/ Merritt
-- Thad:
-- Ethan:
+- Thad: nothing specific, have not heard from Cong. team
+- Ethan: 3 PRs (reset route, add query param processing (will query by office code), ) and updated stable orders to incrementally update records to engage the log table, issue updates
 - Terence: Created two pull requests (Fixed order_log_model update when scan is used on Frontend). Currently working on issue #143
-- Aaron:
+- Aaron: 
 - Merritt: worked on Frontend PR #114 w/ Juan, initial review of Frontend PR #113 (issue #83)
-- Rachel:
+- Rachel: Frontend PR #113
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
@@ -27,13 +27,14 @@
     - office_code
     - status_codes (previously status)
     - Forget about active (since can do multi-select)?
-
-
-
+  - review PRs
+  - questions for Rachel regarding UI tests
 
 ### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Plans for the upcoming week (round-robin)
+
+ - log in link, good progress point
 
 - Thad:
 - Terence:
