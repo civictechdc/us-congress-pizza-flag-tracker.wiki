@@ -48,13 +48,13 @@
     - log in menu design cleaned up, current user listed in top right corner (used to be inconsistent)
 
 
-- Thad:
-- Terence:
-- Merritt:
+- Thad: send email and update heroku, play with add order bug on backend, trial w/ postgress
+- Terence: pair with Ethan re: params search feature
+- Merritt: yup npm and put warnings on bottom of Edit and remove QR code from Edit and stack forms with bootstrap
 - Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
+- Rachel: make the status select into multi select and trigger new getOrder route
+- Juan: pair on Slack
+- Ethan: pair with Terrance and finish status conflict resolution
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
