@@ -37,6 +37,11 @@
 ### Plans for the upcoming week (round-robin)
 
  - log in link, good progress point
+ - parse status codes using contains on backend
+ - update Cong staff
+    - un tilt
+    - drop downs not yet functional
+    - reset link (needs to be pushed to heroku)
 
 - Thad:
 - Terence:
