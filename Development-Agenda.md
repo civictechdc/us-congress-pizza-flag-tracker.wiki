@@ -38,10 +38,15 @@
 
  - log in link, good progress point
  - parse status codes using contains on backend
+
+
  - update Cong staff
-    - un tilt
-    - drop downs not yet functional
+    - un tilt the design
+    - search/filter drop downs added to screen but not yet functional
     - reset link (needs to be pushed to heroku)
+    - refactoring on the front end to make statuses show up clearer (gauges adjusted: status names instead of numbers)
+    - log in menu design cleaned up, current user listed in top right corner (used to be inconsistent)
+
 
 - Thad:
 - Terence:
