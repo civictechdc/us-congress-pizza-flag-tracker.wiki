@@ -40,7 +40,7 @@
  - parse status codes using contains on backend
 
 
- - update Cong staff
+ - push to heroku then update Cong staff
     - un tilt the design
     - search/filter drop downs added to screen but not yet functional
     - reset link (needs to be pushed to heroku)
