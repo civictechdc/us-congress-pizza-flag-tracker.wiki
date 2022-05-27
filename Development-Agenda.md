@@ -14,7 +14,7 @@
 - Ethan:
 - Terence:
 - Aaron:
-- Merritt:
+- Merritt: Refresh [PR #116](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/116)
 - Rachel:
 
 ### Agenda / Coding Topics
