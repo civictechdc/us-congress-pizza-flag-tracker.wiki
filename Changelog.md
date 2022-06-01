@@ -1,3 +1,8 @@
+June 1, 2022
+===
+
+The demo database can now be refreshed by visiting codefordc-flag.netlify.app/refresh .
+
 May 25, 2022
 ===
 We’ve made a few updates over the last few weeks to tweak and fix some things at https://codefordc-flag.netlify.app/
