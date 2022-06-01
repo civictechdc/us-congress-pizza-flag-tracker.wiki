@@ -1,3 +1,12 @@
+May 25, 2022
+===
+We’ve made a few updates over the last few weeks to tweak and fix some things at https://codefordc-flag.netlify.app/
+
+	• un tilt the design
+	• search/filter drop downs added to screen but not yet functional
+	• Link to reset the demo database: `api/reset`
+	• refactoring on the front end to make statuses show up clearer (gauges adjusted: status names instead of numbers)
+	• log in menu design cleaned up, current user listed in top right corner (used to be inconsistent)
 
 May 4, 2022
 ===
