@@ -16,7 +16,7 @@
 - Aaron:
 - Merritt: 
   - Refresh [PR #116](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/116) w/ Juan
-  - Merged [# 119](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/119)
+  - Merged [PR #119](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/119)
 - Rachel:
 
 ### Agenda / Coding Topics
