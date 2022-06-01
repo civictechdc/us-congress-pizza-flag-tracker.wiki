@@ -35,10 +35,10 @@
 
 - Thad:
 - Terence:
-- Merritt:
+- Merritt: Add confirmation/fail safe button for page refresh.
 - Aaron:
 - Rachel:
-- Juan:
+- Juan: Sort by: Improve appearance in the html. Modify buttons?
 - Ethan: 
 
 ### Retro (round-robin, but not separate sections for each person)
