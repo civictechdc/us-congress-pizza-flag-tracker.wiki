@@ -1,7 +1,8 @@
 June 1, 2022
 ===
 
-The demo database can now be refreshed by visiting https://codefordc-flag.netlify.app/refresh .
+-The demo database can now be refreshed by visiting https://codefordc-flag.netlify.app/refresh .
+-We continue to add functionality to the search/filter drop-downs--you should be able to search by state, office, or single status code. (Still to come: searching by multiple statuses, searching by keyword)
 
 May 25, 2022
 ===
