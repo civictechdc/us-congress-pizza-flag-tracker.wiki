@@ -1,6 +1,6 @@
 =================================================================
 
-## June 2, 2022
+## June 1, 2022
 
 ### Review Pull Requests xxx
 - https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
@@ -14,7 +14,9 @@
 - Ethan:
 - Terence:
 - Aaron:
-- Merritt: Refresh [PR #116](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/116) w/ Juan
+- Merritt: 
+  - Refresh [PR #116](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/116) w/ Juan
+  - Merged [# 119](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/119)
 - Rachel:
 
 ### Agenda / Coding Topics
