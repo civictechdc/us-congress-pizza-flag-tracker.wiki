@@ -9,18 +9,20 @@
 ### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
-- Ethan:
-- Terence:
+- Juan: Worked with Merritt.
+- Thad: Updated Heroku. Refreshed the tables.
+- Ethan: Fixed state route. Each state lists all offices. 
+         Worked w/Terence on adding state queries. Fixed issues on backend tests and removed "Delete all status codes".
+- Terence: Worked on adding state query.
 - Aaron:
 - Merritt: 
   - Submitted [PR #116](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/116) w/ Juan
   - Merged [PR #119](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/119)
-- Rachel:
+- Rachel: Submitted PR #119 for querying the backend. Opened new issues 115 and 117.
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
+-Removed "Delete All" button from the bottom of the UI.
   - Are these issues done?
 ![image](https://user-images.githubusercontent.com/32078396/170500804-d124d065-8812-4237-b040-3a9f42e74e63.png)
   - Cypress
