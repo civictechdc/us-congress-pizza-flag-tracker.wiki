@@ -23,7 +23,7 @@
 ### Agenda / Coding Topics
 - Round Robin suggestions
 -Removed "Delete All" button from the bottom of the UI.
-  - Are these issues done?
+  - Are these issues done? (Yes!)
 ![image](https://user-images.githubusercontent.com/32078396/170500804-d124d065-8812-4237-b040-3a9f42e74e63.png)
   - Cypress
     - Fix Cypress issue (for learning purposes)
@@ -33,24 +33,24 @@
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
-- Terence:
-- Merritt: Add confirmation/fail safe button for page refresh.
-- Aaron:
-- Rachel:
-- Juan: Sort by: Improve appearance in the html. Modify buttons?
-- Ethan: 
+- Thad: Probably something cool (we don't know, he left)
+- Terence: Work w/Ethan on backend work on search by multiple statuses
+- Merritt: Add confirmation/fail safe button for page refresh. ‼️ also might work on auto-login route
+- Aaron: not here
+- Rachel: Work on FE issue #120
+- Juan: Sort by: Improve appearance in the html. Modify buttons? 
+- Ethan: Work with Terence on search by multiple statuses, change reset to send response only after success, review commented out test case
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
 - Thad:
-- Terence:
+- Terence: +2 on mob coding / cypress
 - Merritt:
 - Aaron:
-- Rachel:
+- Rachel: agreed on mob coding
 - Juan:
-- Ethan: 
+- Ethan: mob coding on cypress, let's do more of that, really enjoyed cypress work
 
 ### What to do differently next time (from above):
 
