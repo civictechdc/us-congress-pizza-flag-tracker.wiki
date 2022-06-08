@@ -15,7 +15,8 @@
 - Terence:
 - Aaron:
 - Merritt: 
-  - Submitted [PR #122](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/122)
+  - Submitted [PR #122](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/122) refresh component tweaks
+  - Submitted [PR #124](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/124) auto login URLS for issue #109
 - Rachel:
 
 ### Agenda / Coding Topics
