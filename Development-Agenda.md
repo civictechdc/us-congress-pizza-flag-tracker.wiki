@@ -9,19 +9,22 @@
 ### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
-- Ethan:
-- Terence:
+- Juan: working on [PR #117](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/117) to add sort button and UI
+- Thad: no updates
+- Ethan: nothing until next week (pairing w. Terence). Merritt approved the code.
+- Terence: nothing until next week
 - Aaron:
 - Merritt: 
   - Submitted [PR #122](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/122) refresh component tweaks
   - Submitted [PR #124](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/124) auto login URLS for issue #109
-- Rachel:
+- Rachel: [PR #123](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/123)  keyword in search bar, potential issues with dropdown (keyword works well).  
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
+- Tests to finish from last week (frontend)
+- Think about how to send the demo links
+- Rachel PR
 
 ### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
