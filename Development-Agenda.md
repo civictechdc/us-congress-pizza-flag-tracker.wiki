@@ -30,13 +30,13 @@
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
-- Terence:
-- Merritt:
+- Thad: Maybe send demo login link? Figure out which bookmarks are needed. Email them a link on their behalf.
+- Terence: Meeting with Ethan
+- Merritt: Want to do small UI and edit button going away when not admin. Edit UI is chunky. Simply figure out what's going on with React-Select.
 - Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
+- Rachel: Out next week
+- Juan: #117
+- Ethan: Meeting with Terence 
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
