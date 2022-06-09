@@ -1,3 +1,16 @@
+June 8, 2022
+===
+
+* Refresh page now has a button to make sure you know it is resetting the database [Reset database confirmation page](http://codefordc-flag.netlify.app/demoLogin?q=FED-AOC)
+* Demo login links:
+
+Fed Offices
+
+| User | Privileges | Manage All Users (1) | Manage Users (2) | Update Own Password (3) | Demo login| 
+|------|-----------|-----------------------|------------------|-------------------------|-----------|
+| FED-AOC | None| N | N | N |  |
+
+
 June 1, 2022
 ===
 
