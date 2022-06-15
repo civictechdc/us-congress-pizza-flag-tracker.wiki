@@ -21,8 +21,6 @@
 - Round Robin suggestions
 - Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
 
-- (not highest priority) [update user attributes to include (user.can_manage_all_users, user.can_manage_users)?](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Security-Design-and-Implementation#creating-updating-viewing-users)
-
 ### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Plans for the upcoming week (round-robin)
