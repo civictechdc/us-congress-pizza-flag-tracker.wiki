@@ -14,7 +14,7 @@
 - Ethan:
 - Terence:
 - Aaron:
-- Merritt:
+- Merritt: submitted [PR # 127 suggested code for consideration for branch RK/sync-query-string-and-form](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/127)
 - Rachel:
 
 ### Agenda / Coding Topics
