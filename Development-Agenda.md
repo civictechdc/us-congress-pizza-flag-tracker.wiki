@@ -10,20 +10,21 @@
 
 ### Accomplished - Round Robin
 - Juan: sort button UI adjustments
-- Thad:
+- Thad: n/a
 - Ethan: started work on keyword query
 - Terence: n/a
-- Aaron:
+- Aaron: 
 - Merritt: submitted [PR # 127 suggested code for consideration for branch RK/sync-query-string-and-form](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pull/127)
 - Rachel: vacation
 
 ### Agenda / Coding Topics
 - Round Robin suggestions
-- Coding ([Click here](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Coding-Options) for some coding options.)
+
 - look at Juan's button work
-- debug keyword query
 - review zenhub
 - PR 127
+- cypress test PR
+- debug keyword query
 
 
 ### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
