@@ -11,6 +11,10 @@ Previous Legitimate Status
 
 # Creating, Updating, Deleting, Viewing Orders
 
+**update user attributes to include (user.can_manage_orders, can_update_all_statusses)?**
+
+![image](https://user-images.githubusercontent.com/73559781/173945401-ca32a7f2-c56f-4a93-910b-335e2cc06929.png)
+
 1. If **can_manage_orders = N** (FED-AOC/MAIL, FED-AOC-ADMIN/MAIL-ADMIN, MA-01, MA-01-ADMIN ), user cannot manage orders:
     - Add Order menu option: Hide
     - Delete button on Order detail screen: Hide  
@@ -41,10 +45,6 @@ Note: FED-ADMIN will never see Update or Revert Status
 
 # Creating, Updating, Viewing Users
 Attributes: user.can_manage_all_users, user.can_manage_users
-
-update user attributes to include (user.can_manage_all_users, user.can_manage_users)?
-
-![image](https://user-images.githubusercontent.com/73559781/173945401-ca32a7f2-c56f-4a93-910b-335e2cc06929.png)
 
 1. If **can_manage_users = N**, all options for managing users should be disabled
 - hide Users menu option 
