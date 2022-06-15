@@ -22,7 +22,7 @@
 
 - look at Juan's button work
 - review zenhub
-- PR 127
+- review PRs
 - cypress test PR
 - debug keyword query
 
