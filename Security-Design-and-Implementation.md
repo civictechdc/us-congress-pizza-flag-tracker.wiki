@@ -11,10 +11,6 @@ Previous Legitimate Status
 
 # Creating, Updating, Deleting, Viewing Orders
 
-**update user attributes to include (user.can_manage_orders, can_update_all_statusses)?**
-
-![image](https://user-images.githubusercontent.com/73559781/173945401-ca32a7f2-c56f-4a93-910b-335e2cc06929.png)
-
 1. If **can_manage_orders = N** (FED-AOC/MAIL, FED-AOC-ADMIN/MAIL-ADMIN, MA-01, MA-01-ADMIN ), user cannot manage orders:
     - Add Order menu option: Hide
     - Delete button on Order detail screen: Hide  
