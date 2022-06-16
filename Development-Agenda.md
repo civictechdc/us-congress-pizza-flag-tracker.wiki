@@ -31,13 +31,13 @@
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
+- Thad: open ended
+- Terence: quesy - multiple statuses query w/ Ethan
+- Merritt: fix react-select label accessibility
+- Aaron: issue 76 - gauge display
+- Rachel: back from vacation
+- Juan: work on sort button
+- Ethan: work on keyword query
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
