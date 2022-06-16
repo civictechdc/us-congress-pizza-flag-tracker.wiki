@@ -1,6 +1,6 @@
 =================================================================
 
-## Mon dd, yyyy
+## Jun 22, 2022
 
 ### Review Pull Requests xxx
 - https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
@@ -92,12 +92,12 @@ Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
 - Thad: look out for other projects
-- Terence:
+- Terence: peer coding flew by
 - Merritt: good to have Aaron back
 - Aaron: good to be back
-- Rachel:
-- Juan:
-- Ethan: 
+- Rachel: was missed
+- Juan: 
+- Ethan: mob programing was great and great to have Aaron back
 
 ### What to do differently next time (from above):
 
