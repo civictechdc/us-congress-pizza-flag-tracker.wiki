@@ -31,7 +31,7 @@
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad: open ended
+- Thad: think about -> make a splash landing page, put recording of cypress tests with button to run on splash page, write up
 - Terence: quesy - multiple statuses query w/ Ethan
 - Merritt: fix react-select label accessibility
 - Aaron: issue 76 - gauge display
@@ -42,10 +42,10 @@
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
-- Thad:
+- Thad: look out for other projects
 - Terence:
-- Merritt:
-- Aaron:
+- Merritt: good to have Aaron back
+- Aaron: good to be back
 - Rachel:
 - Juan:
 - Ethan: 
