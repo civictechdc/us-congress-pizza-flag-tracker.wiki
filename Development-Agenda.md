@@ -14,7 +14,7 @@
 - Ethan:
 - Terence:
 - Aaron:
-- Merritt:
+- Merritt: worked on PR #126
 - Rachel:
 
 ### Agenda / Coding Topics (Round Robin suggestions)
