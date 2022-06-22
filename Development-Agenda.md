@@ -9,16 +9,21 @@
 ### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
-- Ethan:
-- Terence:
-- Aaron:
+- Juan: working on Merritt flexbox idea to keep the toggle button of "sort by" on top.
+- Thad: Just got the email from Ananda confirming receipt of the gist login link sheet.
+- Ethan: Keyword search implementation
+- Terence: Worked on multi-statuses query with Ethan, still needs some tweaking. Want to deliver PR before Friday. 
+- Aaron: Gauge hover update
 - Merritt: worked on PR #126
-- Rachel:
+- Rachel: coming
 
 ### Agenda / Coding Topics (Round Robin suggestions)
-- make a splash landing page, put recording of cypress tests with button to run on splash page, write up
+- Review PRs
+- Aaron's gauge hover arrangement on mobile.
+- Demo the keyword search implementation (ethan)
+- make a splash landing page, put recording of cypress tests with button to run on splash page, write up,  or other showcase of our work
+- cypress test - team code (catch up from Merritt's PR)
+- Review tests
 
 ### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
