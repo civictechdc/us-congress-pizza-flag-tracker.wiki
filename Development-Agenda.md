@@ -11,10 +11,10 @@
 ### Accomplished - Round Robin
 - Juan:
 - Thad:
-- Ethan: Submitted PR to make keyword search case insensitive, should be easy to review.  Wrote code ton frontend o wait for user to stop typing for 0.5 seconds.  I noticed it has conflicsts with Merrit's pull request so I will wait until that is merged and redo.
+- Ethan: Submitted PR to make keyword search case insensitive, should be easy to review.  Wrote code ton frontend to wait for user to stop typing for 0.5 seconds.  I noticed it has conflicts with Merritt's pull request so I will wait until that is merged and redo.
 - Terence:
 - Aaron:
-- Merritt:
+- Merritt: PR #134 Login Routing
 - Rachel:
 
 ### Agenda / Coding Topics (Round Robin suggestions)
@@ -30,7 +30,7 @@
 - Aaron:
 - Rachel:
 - Juan:
-- Ethan: Merge changes for waiting until user stops typing after Merrit does his changes.  Review error handing in front end - noticed places where errors will silently do a console.log without a pop up box.
+- Ethan: Merge changes for waiting until user stops typing after Merritt does his changes.  Review error handing in front end - noticed places where errors will silently do a console.log without a pop up box.
  
 
 ### Retro (round-robin, but not separate sections for each person)
