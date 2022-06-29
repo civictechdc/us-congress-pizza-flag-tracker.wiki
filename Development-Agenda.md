@@ -9,16 +9,18 @@
 ### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
+- Juan: minor update on sort button, 
+- Thad: nothing to report today. did reach out to Ananda last week who suggested we reach back out when status filtering is finished. (should be next week)
 - Ethan: Submitted PR to make keyword search case insensitive, should be easy to review.  Wrote code ton frontend to wait for user to stop typing for 0.5 seconds.  I noticed it has conflicts with Merritt's pull request so I will wait until that is merged and redo.
-- Terence:
+- Terence: still working on the multiple status queries. single status queries work but multiple don't. should be done in the next few days.
 - Aaron:
-- Merritt: PR #134 Login Routing
-- Rachel:
+- Merritt: PR #134 Login Routing 
+- Rachel: made good progress on [FE issue 86](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/issues/86)
 
 ### Agenda / Coding Topics (Round Robin suggestions)
-- 
+- mob program on multiple statuses? (Team)
+- demo improvements to user flow (Rachel)
+- demo improvements to sort button (Juan)
 
 ### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
