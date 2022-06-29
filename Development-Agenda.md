@@ -1,5 +1,51 @@
 =================================================================
 
+## Mon dd, yyyy
+
+### Review Pull Requests xxx
+- https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
+- https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls
+
+### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
+
+### Accomplished - Round Robin
+- Juan:
+- Thad:
+- Ethan: Submitted PR to make keyword search case insensitive, should be easy to review.  Wrote code ton frontend o wait for user to stop typing for 0.5 seconds.  I noticed it has conflicsts with Merrit's pull request so I will wait until that is merged and redo.
+- Terence:
+- Aaron:
+- Merritt:
+- Rachel:
+
+### Agenda / Coding Topics (Round Robin suggestions)
+- 
+
+### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
+
+### Plans for the upcoming week (round-robin)
+
+- Thad:
+- Terence:
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan:
+- Ethan: Merge changes for waiting until user stops typing after Merrit does his changes.  Review error handing in front end - noticed places where errors will silently do a console.log without a pop up box.
+ 
+
+### Retro (round-robin, but not separate sections for each person)
+Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+
+- Thad:
+- Terence:
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan:
+- Ethan: 
+
+=================================================================
+
 ## Jun 22, 2022
 
 ### Review Pull Requests xxx
