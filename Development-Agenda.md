@@ -9,7 +9,7 @@
 ### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Accomplished - Round Robin
-- Juan: minor update on sort button, 
+- Juan: minor update on sort button 
 - Thad: nothing to report today. did reach out to Ananda last week who suggested we reach back out when status filtering is finished. (should be next week)
 - Ethan: Submitted PR to make keyword search case insensitive, should be easy to review.  Wrote code ton frontend to wait for user to stop typing for 0.5 seconds.  I noticed it has conflicts with Merritt's pull request so I will wait until that is merged and redo.
 - Terence: still working on the multiple status queries. single status queries work but multiple don't. should be done in the next few days.
@@ -26,12 +26,12 @@
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
+- Thad: schedule with Ananda to demo improvements
+- Terence: Will look for new issue to work on!
+- Merritt: will look into react hooks resets (Thad to share details)
+- Aaron: not here
+- Rachel: squashing bugs on new edit order page
+- Juan: will work on sort interface
 - Ethan: Merge changes for waiting until user stops typing after Merritt does his changes.  Review error handing in front end - noticed places where errors will silently do a console.log without a pop up box.
  
 
