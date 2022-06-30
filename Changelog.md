@@ -1,3 +1,9 @@
+June 29, 2022
+===
+Implemented all the filters for searching orders by status, state, office, and keyword
+Reworked login system so that it retains the filters after logging in and is a better user experience overall
+
+
 June 8, 2022
 ===
 
