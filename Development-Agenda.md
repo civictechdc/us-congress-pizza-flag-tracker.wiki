@@ -38,12 +38,12 @@
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
-- Thad:
-- Terence:
-- Merritt:
+- Thad: stoked+4
+- Terence: stoked+3
+- Merritt: happy, the polish is getting better, stoked
 - Aaron:
-- Rachel:
-- Juan:
+- Rachel: also stoked, thrilled that we solved the multi-status search
+- Juan: good, maybe next time will make a draft PR
 - Ethan: 
 
 =================================================================
