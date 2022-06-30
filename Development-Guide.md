@@ -33,6 +33,9 @@
 
    `psql postgres_setup.sql`
 
+### Step 3b - Configure frontend .env for the db
+* REACT_APP_BACKEND_API=http://127.0.0.1:5000 or https://codefordc-flag.herokuapp.com/
+
 ## Step 3 - Set Permissions of Shell Scripts
 From the Mac or git bash terminal:
 
