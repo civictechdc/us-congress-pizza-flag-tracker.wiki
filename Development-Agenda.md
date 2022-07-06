@@ -14,7 +14,9 @@
 - Ethan:
 - Terence: Working on a landing page for the flag app.
 - Aaron:
-- Merritt:
+- Merritt: 
+  - Submitted Frontend PR: 139, 140.
+  - Reviewed Frontend PR: 138
 - Rachel:
 
 ### Agenda / Coding Topics (Round Robin suggestions)
