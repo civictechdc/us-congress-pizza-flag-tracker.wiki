@@ -9,15 +9,15 @@
 ### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Accomplished - Round Robin
-- Juan:
+- Juan: n/a
 - Thad:
-- Ethan:
+- Ethan: worked on understanding messages
 - Terence: Working on a landing page for the flag app.
 - Aaron:
 - Merritt: 
   - Submitted Frontend PR: 139, 140.
   - Reviewed Frontend PR: 138
-- Rachel:
+- Rachel: vacation, plan on finishing revamp
 
 ### Agenda / Coding Topics (Round Robin suggestions)
 - Address alert (Protect this Branch) on the backend main branch for protection. 
