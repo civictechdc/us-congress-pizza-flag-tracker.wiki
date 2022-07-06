@@ -30,12 +30,12 @@
 ### Plans for the upcoming week (round-robin)
 
 - Thad:
-- Terence:
-- Merritt:
+- Terence: travelling but accessable
+- Merritt: silent error messages
 - Aaron:
-- Rachel:
+- Rachel: finishing revamp
 - Juan:
-- Ethan: 
+- Ethan: silent error messages
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
