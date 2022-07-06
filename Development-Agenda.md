@@ -20,7 +20,10 @@
 - Rachel: vacation, plan on finishing revamp
 
 ### Agenda / Coding Topics (Round Robin suggestions)
-- Address alert (Protect this Branch) on the backend main branch for protection. 
+- review PRs
+- Address alert (Protect this Branch) on the backend main branch for protection.
+- know policy on new contributors (save for Thad)
+
 
 ### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
