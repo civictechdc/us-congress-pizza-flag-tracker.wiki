@@ -17,7 +17,7 @@
 - Merritt:
   - Submitted Frontend PR: 141, 143.
   - Reviewed Frontend PR: 144
-- Rachel:
+- Rachel: Submitted Frontend Draft PR: 144
 
 ### Agenda / Coding Topics (Round Robin suggestions)
 - Search by Order Number gives unexpected behavoir
