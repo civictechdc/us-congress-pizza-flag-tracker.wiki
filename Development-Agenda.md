@@ -9,9 +9,9 @@
 ### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
-- Ethan:
+- Juan: minor changes for the Sort button
+- Thad: news article during Code for America, asked us if we want to make a summary for project -> use summary with landing page
+- Ethan: worked on error messaging
 - Terence: on vacation
 - Aaron:
 - Merritt:
@@ -20,13 +20,15 @@
 - Rachel: Submitted Frontend Draft PR: 144
 
 ### Agenda / Coding Topics (Round Robin suggestions)
-- Search by Order Number gives unexpected behavoir
+- Search by Order Number gives unexpected behavior
+- go over committing with Juan's PR
+- discuss two ways to error handle
 
 ### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
+- Thad: ping Loralei on Code Support
 - Terence:
 - Merritt:
 - Aaron:
