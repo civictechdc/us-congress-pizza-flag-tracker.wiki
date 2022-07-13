@@ -3,7 +3,7 @@
 
 ## Mon dd, yyyy
 
-### Review Pull Requests xxx
+### Review Pull Requests
 - https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
 - https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls
 
