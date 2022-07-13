@@ -15,6 +15,8 @@
 - Terence:
 - Aaron:
 - Merritt:
+  - Submitted Frontend PR: 141, 143.
+  - Reviewed Frontend PR: 144
 - Rachel:
 
 ### Agenda / Coding Topics (Round Robin suggestions)
