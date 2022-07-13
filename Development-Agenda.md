@@ -12,7 +12,7 @@
 - Juan:
 - Thad:
 - Ethan:
-- Terence:
+- Terence: on vacation
 - Aaron:
 - Merritt:
   - Submitted Frontend PR: 141, 143.
