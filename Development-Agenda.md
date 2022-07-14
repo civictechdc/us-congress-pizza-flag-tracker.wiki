@@ -29,23 +29,23 @@
 ### Plans for the upcoming week (round-robin)
 
 - Thad: ping Loralei on Code Support
-- Terence:
-- Merritt:
+- Terence: welcome page content
+- Merritt: fix welcome revise PR, change function to =>, upgrade react-router library, npm audit fix
 - Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
+- Rachel: continuing her PR
+- Juan: add more padding, consider column layout
+- Ethan: error handling refactor maybe
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
-- Thad:
+- Thad: excited re: welcome page brainstorm
 - Terence:
-- Merritt:
+- Merritt: relieved to make progress on erroring, > in progress but good progress
 - Aaron:
 - Rachel:
-- Juan:
-- Ethan: 
+- Juan: 
+- Ethan: liked that Juan did his first PR
 
 ### What to do differently next time (from above):
 
