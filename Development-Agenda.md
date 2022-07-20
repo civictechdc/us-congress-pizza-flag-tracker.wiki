@@ -9,22 +9,23 @@
 ### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
+- Juan: nothing this week
+- Thad: not here
 - Ethan:
-  - worked on overhauling error handly with Merritt
-- Terence:
-- Aaron:
+  - worked on overhauling error handling with Merritt - backend is done probably. draft PR is not yet ready to look at.
+- Terence: sick
+- Aaron: not here
 - Merritt:
   - fixed welcome page bug
   - changed function to => syntax on error handling
   - updated packages to resolve vulnerability errors
   - part 1 updating react-router-dom to v6
-  - worked on overhauling error handly with Ethan
-- Rachel:
+  - worked on overhauling error handling with Ethan
+- Rachel: nothing this week, still working on finishing up order page
 
 ### Agenda / Coding Topics (Round Robin suggestions)
-- 
+- error handling
+- order page overhaul
 
 ### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
