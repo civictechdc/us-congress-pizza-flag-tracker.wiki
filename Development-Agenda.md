@@ -1,5 +1,58 @@
 =================================================================
 
+## July 20, 2022
+
+### Review Pull Requests
+- https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
+- https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls
+
+### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
+
+### Accomplished - Round Robin
+- Juan:
+- Thad:
+- Ethan:
+  - worked on overhauling error handly with Merritt
+- Terence:
+- Aaron:
+- Merritt:
+  - fixed welcome page bug
+  - changed function to => syntax on error handling
+  - updated packages to resolve vulnerability errors
+  - part 1 updating react-router-dom to v6
+  - worked on overhauling error handly with Ethan
+- Rachel:
+
+### Agenda / Coding Topics (Round Robin suggestions)
+- 
+
+### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
+
+### Plans for the upcoming week (round-robin)
+
+- Thad:
+- Terence:
+- Merritt: continue updating react-router-dom to v6
+- Aaron:
+- Rachel:
+- Juan:
+- Ethan: 
+
+### Retro (round-robin, but not separate sections for each person)
+Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+
+- Thad:
+- Terence:
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan:
+- Ethan: 
+
+### What to do differently next time (from above)
+
+=================================================================
+
 ## July 13, 2022
 
 ### Review Pull Requests
