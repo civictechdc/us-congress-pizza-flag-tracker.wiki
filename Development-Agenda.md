@@ -31,26 +31,28 @@
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
+- Thad: review react router PR to understand it
 - Terence:
 - Merritt: continue updating react-router-dom to v6
 - Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
+- Rachel: will break monster PR into smaller chunks and try to fix last district dropdown bug
+- Juan: might shadow/pair with Merritt
+- Ethan: work on friendly error messages when order is duplicate (integrityerror)
 
-### Update changelog
+### [Update changelog](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Changelog)
 
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
-- Thad:
+- Thad: Was curious what is happening with landing page, but Terence is on vacay. Will do 2-3 mockups.
 - Terence:
-- Merritt:
+- Merritt: Liked formik, think it will make things easier, buttons are good.
 - Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
+- Rachel: I liked that we got some programming in, will remember to start timer earlier. Also, s/o to Merritt for react router dom PR
+- Juan: Finds Merritt's humility amusing :)
+- Ethan: Enjoyed discussing error handling
+
+CfA press person wants to showcase our project <3
 
 ### What to do differently next time (from above)
 
