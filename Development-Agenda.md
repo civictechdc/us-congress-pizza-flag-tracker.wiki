@@ -44,7 +44,7 @@
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
-- Thad: Was curious what is happening with landing page, but Terence is on vacay. Will do 2-3 mockups.
+- Thad: Was curious what is happening with landing page, but Terence is on vacay. Will do 2-3 mockups. Will be meeting with Congress soon-ish.
 - Terence:
 - Merritt: Liked formik, think it will make things easier, buttons are good.
 - Aaron:
