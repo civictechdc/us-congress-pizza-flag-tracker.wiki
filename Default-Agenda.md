@@ -33,6 +33,8 @@
 - Juan:
 - Ethan: 
 
+### [Update changelog](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Changelog)
+
 ### Retro (round-robin, but not separate sections for each person)
 Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
 
