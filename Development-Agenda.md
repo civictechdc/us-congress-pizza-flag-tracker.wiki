@@ -28,7 +28,7 @@
 
 - Thad:
 - Terence:
-- Merritt:
+- Merritt: https://reactjs.org/docs/legacy-context.html
 - Aaron:
 - Rachel:
 - Juan:
