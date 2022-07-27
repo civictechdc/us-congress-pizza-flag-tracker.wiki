@@ -15,7 +15,8 @@
 - Terence:
 - Aaron:
 - Merritt:
-  - Frontend PR error overhaul #151 in conjunction with Ethan's Backend PR Error handling #169
+  - worked on Frontend PR error overhaul #151 in conjunction with Ethan's Backend PR Error handling #169
+  - submitted Frontend PR react router v6 #157
 - Rachel:
 
 ### Agenda / Coding Topics (Round Robin suggestions)
