@@ -9,18 +9,19 @@
 ### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
-- Ethan:
-- Terence:
-- Aaron:
+- Juan: Not present
+- Thad: Set up meeting with Ananda, reviewed pull request
+- Ethan: Nothing
+- Terence: Vacation
+- Aaron: No info
 - Merritt:
   - worked on Frontend PR error overhaul #151 in conjunction with Ethan's Backend PR Error handling #169
   - submitted Frontend PR react router v6 #157
 - Rachel:
+  - Did a small PR for links
 
 ### Agenda / Coding Topics (Round Robin suggestions)
-- 
+- Review Merritt's PRs
 
 ### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
@@ -28,11 +29,11 @@
 
 - Thad:
 - Terence:
-- Merritt: https://reactjs.org/docs/legacy-context.html
+- Merritt: Investigate https://reactjs.org/docs/legacy-context.html
 - Aaron:
-- Rachel:
+- Rachel: Update Cypress tests.  Will write tests for any suggested tests.
 - Juan:
-- Ethan: 
+- Ethan: No plans
 
 ### [Update changelog](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Changelog)
 
@@ -46,6 +47,7 @@ Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?
 - Rachel:
 - Juan:
 - Ethan: 
+
 
 ### What to do differently next time (from above):
 
