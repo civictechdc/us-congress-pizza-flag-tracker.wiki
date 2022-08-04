@@ -9,29 +9,32 @@
 ### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
-- Ethan:
-- Terence:
-- Aaron:
+- Juan: Nothing to report
+- Thad: Met with Ananda last Friday and showed new features
+- Ethan: Not present  
+- Terence: Nothing to report
+- Aaron: Not present
 - Merritt:
   - submitted Frontend PR --> Mobile UI improvements - Issue #162
   - condensed Login and LoginSubComponent into one file -> Login
-- Rachel:
+- Rachel: PR for Cyprus tests UI. Also added a couple of issues
 
 ### Agenda / Coding Topics (Round Robin suggestions)
-- 
+- Frontpage (Credit the MSA / Staffer's Association)
+- Backend (reset possibly every 24 hours) - automated maybe
+- Meeting with Ananda
+- Pushed to Heroku reset scheduler
 
 ### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
-- Terence:
-- Merritt:
+- Thad: 
+- Terence: Frontpage
+- Merritt: Mobility features
 - Aaron:
-- Rachel:
-- Juan:
+- Rachel: vacation
+- Juan: 
 - Ethan: 
 
 ### [Update changelog](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Changelog)
