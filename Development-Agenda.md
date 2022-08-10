@@ -12,7 +12,7 @@
 - Juan:
 - Thad:
 - Ethan:
-- Terence:
+- Terence: Took photos at the Capitol on Sunday. Working on the copy/text for the welcome page.
 - Aaron:
 - Merritt: submitted frontend PR #165 continued mobile view refinement
 - Rachel:
