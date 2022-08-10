@@ -18,7 +18,7 @@
 - Rachel: vaycay
 
 ### Agenda / Coding Topics (Round Robin suggestions)
-- photos of capitol
+- photos of capitol / went down Sunday. Back of capitol where congresspeople enter. Wide-angle shots. Senate and house side. Senate side at 3/4 angle toward front of the building.
 - Merritt PR
 
 ### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
