@@ -25,13 +25,13 @@
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
+- Thad: na
+- Terence: Text for frontpage and post photos.
+- Merritt: Keyword vs. by Order_num search toggle 
+- Aaron: na
+- Rachel: na
+- Juan: na
+- Ethan: na
 
 ### [Update changelog](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Changelog)
 
