@@ -9,13 +9,13 @@
 ### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
-- Ethan:
+- Juan: no major updates
+- Thad: no major updates
+- Ethan: n/p
 - Terence: Took photos at the Capitol on Sunday. Working on the copy/text for the welcome page.
-- Aaron:
+- Aaron: n/p
 - Merritt: submitted frontend PR #165 continued mobile view refinement
-- Rachel:
+- Rachel: vaycay
 
 ### Agenda / Coding Topics (Round Robin suggestions)
 - 
