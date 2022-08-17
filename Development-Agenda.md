@@ -14,7 +14,7 @@
 - Ethan:
 - Terence:
 - Aaron:
-- Merritt:
+- Merritt: submitted frontend PR #166: Search option for Order Number only
 - Rachel:
 
 ### Agenda / Coding Topics (Round Robin suggestions)
