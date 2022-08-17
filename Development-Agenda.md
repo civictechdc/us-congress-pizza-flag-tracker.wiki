@@ -1,5 +1,55 @@
 =================================================================
 
+## Aug 17, 2022
+
+### Review Pull Requests
+- https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
+- https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/pulls
+
+### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
+
+### Accomplished - Round Robin
+- Juan:
+- Thad:
+- Ethan:
+- Terence:
+- Aaron:
+- Merritt:
+- Rachel:
+
+### Agenda / Coding Topics (Round Robin suggestions)
+- 
+
+### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
+
+### Plans for the upcoming week (round-robin)
+
+- Thad:
+- Terence:
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan:
+- Ethan: 
+
+### [Update changelog](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Changelog)
+
+### Retro (round-robin, but not separate sections for each person)
+Round robin wrap-up: Possible topics - How do you feel? What did you like/learn?  What would you do differently next time? 
+
+- Thad:
+- Terence:
+- Merritt:
+- Aaron:
+- Rachel:
+- Juan:
+- Ethan: 
+
+### What to do differently next time (from above):
+
+
+=================================================================
+
 ## Aug 10, 2022
 
 ### Review Pull Requests
