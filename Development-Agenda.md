@@ -9,13 +9,13 @@
 ### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
-- Ethan:
-- Terence:
-- Aaron:
+- Juan: n/a
+- Thad: n/a
+- Ethan: n/a
+- Terence: working on welcome page, pictures and text to be updated
+- Aaron: n/a
 - Merritt: submitted frontend PR #166: Search option for Order Number only
-- Rachel:
+- Rachel: on vacation
 
 ### Agenda / Coding Topics (Round Robin suggestions)
 - 
