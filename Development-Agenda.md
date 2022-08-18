@@ -22,12 +22,16 @@
 - public demo
 - review backlog
 
+Notes from discussion:
+- Cron option pg:reset
+- Password lockdown flag in environment variables
+
 ### [Review Zenhub Assigned and Needs Assignments](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
-- Terence:
+- Thad: cron?
+- Terence:  working on welcome page, pictures and text to be updated
 - Merritt: unified search UI pending adding order_numbers to get_orders query_params
 - Aaron:
 - Rachel: cypress test
