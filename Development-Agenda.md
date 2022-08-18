@@ -28,11 +28,11 @@
 
 - Thad:
 - Terence:
-- Merritt:
+- Merritt: unified search UI pending adding order_numbers to get_orders query_params
 - Aaron:
-- Rachel:
+- Rachel: cypress test
 - Juan:
-- Ethan: 
+- Ethan: vacation
 
 ### [Update changelog](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Changelog)
 
