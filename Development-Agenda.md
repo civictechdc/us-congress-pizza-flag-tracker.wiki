@@ -22,7 +22,7 @@
 - public demo
 - review backlog
 
-Notes from discussion:
+Notes from discussion on public demo mode to make it relatively safe:
 - Cron option pg:reset
 - Password lockdown flag in environment variables
 
