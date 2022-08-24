@@ -1,6 +1,6 @@
 =================================================================
 
-## Mon dd, yyyy
+## Aug 24, 2022
 
 ### Review Pull Requests
 - https://github.com/codefordc/us-congress-pizza-flag-tracker/pulls
@@ -14,7 +14,7 @@
 - Ethan:
 - Terence:
 - Aaron:
-- Merritt:
+- Merritt: submitted frontend PR #166 Search option for Order Number only 
 - Rachel:
 
 ### Agenda / Coding Topics (Round Robin suggestions)
