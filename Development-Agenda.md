@@ -25,7 +25,7 @@
 ### Plans for the upcoming week (round-robin)
 
 - Thad:
-- Terence:
+- Terence: Modifying the Welcome page.
 - Merritt:
 - Aaron:
 - Rachel:
