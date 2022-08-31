@@ -12,7 +12,7 @@
 - Juan:
 - Thad:
 - Ethan:
-- Terence:
+- Terence: Passed the welcome page content to a writer and waiting for feedback.
 - Aaron:
 - Merritt: submitted frontend PR #169 Order page css polish
 - Rachel:
