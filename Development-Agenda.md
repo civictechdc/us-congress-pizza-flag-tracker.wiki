@@ -14,7 +14,7 @@
 - Ethan: Pull request for numeric keyword and create run_start.sh
 - Terence:
 - Aaron:
-- Merritt:
+- Merritt: pr 171
 - Rachel:
 
 ### Agenda / Coding Topics (Round Robin suggestions)
