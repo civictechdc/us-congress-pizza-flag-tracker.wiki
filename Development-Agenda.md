@@ -1,4 +1,6 @@
 Future agenda item: When Ethan returns: Do live coding to support archiving and not actually deleting? Solve: https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/issues/163
+
+
 =================================================================
 
 ## Sep 14, 2022
@@ -10,13 +12,13 @@ Future agenda item: When Ethan returns: Do live coding to support archiving and 
 ### [Review Zenhub In Progress](https://app.zenhub.com/workspaces/congressional-flag-tracking-project-614e323e81232a000f81df5e/board?repos=360739354,319492802)
 
 ### Accomplished - Round Robin
-- Juan:
-- Thad:
+- Juan: na
+- Thad: Away
 - Ethan: Pull request for numeric keyword and create run_start.sh
-- Terence:
-- Aaron:
+- Terence: na
+- Aaron:na
 - Merritt: pr 171
-- Rachel:
+- Rachel: na
 
 ### Agenda / Coding Topics (Round Robin suggestions)
 - Review 2 PRs
