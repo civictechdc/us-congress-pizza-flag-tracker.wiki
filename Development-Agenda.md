@@ -27,13 +27,14 @@ Future agenda item: When Ethan returns: Do live coding to support archiving and 
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
-- Terence:
-- Merritt:
-- Aaron:
-- Rachel:
-- Juan:
-- Ethan: 
+- Thad: continue to look for next project.
+- Terence:  na
+- Merritt: use MDN img tips (e.g. breakpoint sizes=) for carousel, resize images, [172](https://github.com/codefordc/us-congress-pizza-flag-tracker-frontend/issues/172)
+- Aaron: na
+- Rachel: na
+- Juan: meet merritt for pairing
+- Ethan: please think about the archiving not deleting
+- Rajinder: thinking of you
 
 ### [Update changelog](https://github.com/codefordc/us-congress-pizza-flag-tracker/wiki/Changelog)
 
