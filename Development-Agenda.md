@@ -26,7 +26,7 @@
 
 Next week lets' try to make a video of the tests as a showcase on the front page.
 
-- Thad: Talk to CfA, check out new project in 2 weeks.
+- Thad: Talk to CfA, check out new project in 2 weeks. Consider writing a constituent letter via my brother to Rep. Kilmer referencing his points in the modernization cmtte Meeting on July 14, 2022. https://modernizecongress.house.gov/committee-activity/hearings/constituent-services-building-a-more-customer-friendly-congress
 - Terence:
 - Merritt: Mentioned misc. minor items outstanding on the frontend. Heroku update.
 - Aaron:
