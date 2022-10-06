@@ -24,7 +24,9 @@
 
 ### Plans for the upcoming week (round-robin)
 
-- Thad:
+Next week lets' try to make a video of the tests as a showcase on the front page.
+
+- Thad: Talk to CfA, check out new project in 2 weeks.
 - Terence:
 - Merritt:
 - Aaron:
