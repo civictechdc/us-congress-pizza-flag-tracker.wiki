@@ -28,7 +28,7 @@ Next week lets' try to make a video of the tests as a showcase on the front page
 
 - Thad: Talk to CfA, check out new project in 2 weeks.
 - Terence:
-- Merritt:
+- Merritt: Mentioned misc. minor items outstanding on the frontend. Heroku update.
 - Aaron:
 - Rachel:
 - Juan:
